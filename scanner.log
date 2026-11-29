@@ -1,7 +1,3 @@
-2026-11-29 19:25:28 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1795949702
-2026-11-29 19:25:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-29 19:25:32 IST fit 1.2/10 'Photocatalytic Water Splitting Lab Analysis' matched=['ai']
-2026-11-29 19:25:49 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 19:25:49 IST scan done: 64 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Photocatalytic Water Splitting Lab Analy=1.2
 2026-11-29 19:27:30 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1795949822
 2026-11-29 19:27:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-11-29 23:27:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 23:27:57 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 23:27:57 IST scan done: 53 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 23:29:40 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1795964355
+2026-11-29 23:29:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 23:29:57 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 23:29:57 IST scan done: 52 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
