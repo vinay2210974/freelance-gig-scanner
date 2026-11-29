@@ -1,8 +1,3 @@
-2026-11-28 21:38:59 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1795871312
-2026-11-28 21:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-28 21:39:20 IST webhook: pending empty (fit_alert 5.0)
-2026-11-28 21:39:20 IST scan done: 60 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-28 21:40:59 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1795871432
 2026-11-28 21:40:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-28 21:41:20 IST webhook: pending empty (fit_alert 5.0)
 2026-11-28 21:41:20 IST scan done: 62 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-11-29 09:41:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 09:41:34 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 09:41:34 IST scan done: 26 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 09:43:24 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1795914777
+2026-11-29 09:43:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 09:43:27 IST fit 0.9/10 'Bulk Job Application Assistant -- 2' matched=[]
+2026-11-29 09:43:38 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 09:43:38 IST scan done: 28 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bulk Job Application Assistant -- 2=0.9
