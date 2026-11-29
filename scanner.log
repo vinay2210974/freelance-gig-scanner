@@ -1,7 +1,3 @@
-2026-11-29 12:51:47 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 12:51:47 IST scan done: 58 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-29 12:53:25 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1795926179
-2026-11-29 12:53:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 12:53:29 IST fit 0.0/10 'Plan and profile design Engineer ' matched=[]
 2026-11-29 12:53:53 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 12:53:53 IST scan done: 58 fetched, 18 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Plan and profile design Engineer =0.0
@@ -498,3 +494,7 @@
 2026-11-29 16:55:37 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 16:55:58 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 16:55:58 IST scan done: 59 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 16:57:38 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1795940832
+2026-11-29 16:57:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 16:57:59 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 16:57:59 IST scan done: 58 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
