@@ -1,7 +1,3 @@
-2026-11-28 22:19:18 IST scan done: 68 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-28 22:20:58 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1795873832
-2026-11-28 22:20:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-28 22:21:00 IST fit 0.0/10 'Data Center Water Treatment Consultation' matched=[]
 2026-11-28 22:21:17 IST webhook: pending empty (fit_alert 5.0)
 2026-11-28 22:21:17 IST scan done: 66 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Data Center Water Treatment Consultation=0.0
 2026-11-28 22:22:58 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1795873952
@@ -498,3 +494,7 @@
 2026-11-29 10:25:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 10:25:42 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 10:25:42 IST scan done: 36 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 10:27:23 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1795917417
+2026-11-29 10:27:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 10:27:44 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 10:27:44 IST scan done: 38 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
