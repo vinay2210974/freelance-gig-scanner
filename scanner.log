@@ -1,7 +1,3 @@
-2026-11-29 18:55:28 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1795947903
-2026-11-29 18:55:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-29 18:55:41 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 18:55:41 IST scan done: 56 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-29 18:57:28 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1795948023
 2026-11-29 18:57:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 18:57:41 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-11-29 22:57:43 IST fit 0.0/10 'Capital Region Noticeboard Promo Video' matched=[]
 2026-11-29 22:57:55 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 22:57:55 IST scan done: 49 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Capital Region Noticeboard Promo Video=0.0
+2026-11-29 22:59:40 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1795962555
+2026-11-29 22:59:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 22:59:54 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 22:59:54 IST scan done: 51 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
