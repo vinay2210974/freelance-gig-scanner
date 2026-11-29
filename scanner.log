@@ -1,10 +1,3 @@
-2026-11-28 21:17:55 IST webhook: pending empty (fit_alert 5.0)
-2026-11-28 21:17:55 IST scan done: 61 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-28 21:19:40 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1795870153
-2026-11-28 21:19:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-28 21:19:58 IST webhook: pending empty (fit_alert 5.0)
-2026-11-28 21:19:58 IST scan done: 60 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-28 21:21:40 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1795870274
 2026-11-28 21:21:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-28 21:21:57 IST webhook: pending empty (fit_alert 5.0)
 2026-11-28 21:21:57 IST scan done: 59 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-11-29 09:25:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 09:25:33 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 09:25:33 IST scan done: 23 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 09:27:24 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1795913818
+2026-11-29 09:27:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 09:27:27 IST fit 3.0/10 'Travel & Fashion Social Media Manager with AI content ' matched=['automation', 'ai']
+2026-11-29 09:27:28 IST fit 2.0/10 'Marketplace Launch Ads Designer Needed' matched=['ai', 'whatsapp']
+2026-11-29 09:27:30 IST fit 1.2/10 'DPDP Act 2023 review of a parent consent notice for a school-bus tracking app (India)' matched=[]
+2026-11-29 09:27:39 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 09:27:39 IST scan done: 26 fetched, 9 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Travel & Fashion Social Media Manager wi=3.0, Marketplace Launch Ads Designer Needed=2.0, DPDP Act 2023 review of a parent consent=1.2
