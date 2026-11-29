@@ -1,8 +1,3 @@
-2026-11-29 18:35:54 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 18:35:54 IST scan done: 53 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-29 18:37:29 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1795946823
-2026-11-29 18:37:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-29 18:37:38 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 18:37:38 IST scan done: 52 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-29 18:39:28 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1795946942
 2026-11-29 18:39:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-11-29 22:39:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 22:39:54 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 22:39:54 IST scan done: 50 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-29 22:41:41 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1795961475
+2026-11-29 22:41:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-29 22:41:43 IST fit 1.6/10 'History YouTube Video Creator Wanted' matched=['website', 'ai']
+2026-11-29 22:41:57 IST webhook: pending empty (fit_alert 5.0)
+2026-11-29 22:41:57 IST scan done: 51 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: History YouTube Video Creator Wanted=1.6
