@@ -1,7 +1,3 @@
-2026-11-30 15:06:26 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796020560
-2026-11-30 15:06:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 15:06:51 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 15:06:51 IST scan done: 94 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 15:08:25 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796020679
 2026-11-30 15:08:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 15:08:27 IST fit 0.0/10 '200-500k US Accounting Leads' matched=[]
@@ -498,3 +494,7 @@
 2026-11-30 19:04:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 19:05:03 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 19:05:03 IST scan done: 72 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 19:06:46 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796034980
+2026-11-30 19:06:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 19:07:06 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 19:07:06 IST scan done: 72 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
