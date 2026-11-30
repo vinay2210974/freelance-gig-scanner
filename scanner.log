@@ -1,7 +1,3 @@
-2026-11-30 09:52:14 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796001707
-2026-11-30 09:52:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 09:52:43 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 09:52:43 IST scan done: 45 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 09:54:13 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796001827
 2026-11-30 09:54:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 09:54:15 IST fit 2.7/10 'AI Futuristic Sci-Fi Short Film' matched=['ai', 'prompt engineering']
@@ -498,3 +494,7 @@
 2026-11-30 13:52:26 IST fit 1.5/10 'Remote Rexroth SERCOS Motion Control Expert' matched=['automation']
 2026-11-30 13:52:49 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 13:52:49 IST scan done: 82 fetched, 16 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote Rexroth SERCOS Motion Control Exp=1.5
+2026-11-30 13:54:25 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796016239
+2026-11-30 13:54:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 13:54:48 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 13:54:48 IST scan done: 81 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
