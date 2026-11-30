@@ -1,7 +1,3 @@
-2026-11-30 18:12:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 18:12:28 IST fit 0.0/10 'Daily Outreach Messaging Assistant' matched=[]
-2026-11-30 18:12:50 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 18:12:50 IST scan done: 74 fetched, 15 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Daily Outreach Messaging Assistant=0.0
 2026-11-30 18:14:25 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796031839
 2026-11-30 18:14:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 18:14:46 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-11-30 22:12:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 22:13:12 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 22:13:12 IST scan done: 87 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 22:14:46 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796046261
+2026-11-30 22:14:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 22:15:10 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 22:15:10 IST scan done: 89 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
