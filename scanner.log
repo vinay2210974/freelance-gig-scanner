@@ -1,8 +1,3 @@
-2026-11-30 13:44:53 IST scan done: 81 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 13:46:26 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796015760
-2026-11-30 13:46:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 13:46:54 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 13:46:54 IST scan done: 81 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 13:48:28 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796015880
 2026-11-30 13:48:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 13:48:54 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-11-30 17:38:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 17:38:48 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 17:38:48 IST scan done: 87 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 17:40:27 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1796029800
+2026-11-30 17:40:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 17:40:28 IST fit 0.0/10 'Indian App Store gift card' matched=[]
+2026-11-30 17:40:52 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 17:40:52 IST scan done: 88 fetched, 16 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indian App Store gift card=0.0
