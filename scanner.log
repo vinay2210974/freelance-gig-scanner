@@ -1,7 +1,3 @@
-2026-11-30 17:12:26 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796028119
-2026-11-30 17:12:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 17:12:27 IST fit 1.2/10 'File UK Small Company Accounts' matched=[]
-2026-11-30 17:12:53 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 17:12:53 IST scan done: 89 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: File UK Small Company Accounts=1.2
 2026-11-30 17:14:26 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796028240
 2026-11-30 17:14:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-11-30 21:10:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 21:11:21 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 21:11:21 IST scan done: 84 fetched, 22 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 21:12:45 IST freelancer.in API: 22/22 queries ok, 84 unique projects since 1796042539
+2026-11-30 21:12:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 21:13:20 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 21:13:20 IST scan done: 84 fetched, 22 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
