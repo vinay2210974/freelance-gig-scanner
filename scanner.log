@@ -1,4 +1,3 @@
-2026-11-30 19:46:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 19:47:14 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 19:47:14 IST scan done: 73 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 19:48:46 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796037499
@@ -498,3 +497,4 @@
 2026-12-01 03:30:46 IST outside scan window (now 2026-12-01 03:30 IST), skipping
 2026-12-01 03:40:45 IST outside scan window (now 2026-12-01 03:40 IST), skipping
 2026-12-01 03:50:45 IST outside scan window (now 2026-12-01 03:50 IST), skipping
+2026-12-01 04:00:46 IST outside scan window (now 2026-12-01 04:00 IST), skipping
