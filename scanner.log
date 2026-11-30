@@ -1,8 +1,3 @@
-2026-11-29 22:15:41 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1795959916
-2026-11-29 22:15:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-29 22:15:51 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 22:15:51 IST scan done: 56 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-29 22:17:40 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1795960035
 2026-11-29 22:17:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 22:17:51 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 22:17:51 IST scan done: 55 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-11-30 10:24:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 10:24:40 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 10:24:40 IST scan done: 52 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 10:26:12 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796003746
+2026-11-30 10:26:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 10:26:15 IST fit 0.0/10 'Global Startup Funding Data Research' matched=[]
+2026-11-30 10:26:39 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 10:26:39 IST scan done: 53 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Startup Funding Data Research=0.0
