@@ -1,10 +1,3 @@
-2026-11-30 18:16:26 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1796031959
-2026-11-30 18:16:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 18:16:46 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 18:16:46 IST scan done: 76 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 18:18:26 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1796032079
-2026-11-30 18:18:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 18:18:27 IST fit 0.0/10 'Mechanical Part CAD Drawing' matched=[]
 2026-11-30 18:18:46 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 18:18:46 IST scan done: 74 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mechanical Part CAD Drawing=0.0
 2026-11-30 18:20:25 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796032199
@@ -498,3 +491,10 @@
 2026-11-30 22:16:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 22:17:09 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 22:17:09 IST scan done: 90 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 22:18:46 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796046500
+2026-11-30 22:18:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 22:18:49 IST fit 8.7/10 'Build Secure Crypto Support Chatbot' matched=['rag', 'llm', 'openai', 'chatbot', 'python', 'vector db', 'embeddings', 'api integration', 'api', 'website', 'react+ai', 'ai']
+2026-11-30 22:19:11 IST pending: added 1, queue 1
+2026-11-30 22:19:11 IST webhook: drop ai-chatbot-development/Build-Secure-Crypto-Support-Chatbot live bids 18 status active
+2026-11-30 22:19:11 IST webhook: nothing biddable after live recheck
+2026-11-30 22:19:11 IST scan done: 89 fetched, 15 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build Secure Crypto Support Chatbot=8.7
