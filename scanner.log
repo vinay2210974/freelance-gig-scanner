@@ -1,8 +1,3 @@
-2026-11-30 15:58:53 IST scan done: 92 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 16:00:26 IST freelancer.in API: 22/22 queries ok, 90 unique projects since 1796023799
-2026-11-30 16:00:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 16:00:52 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 16:00:52 IST scan done: 90 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 16:02:26 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796023919
 2026-11-30 16:02:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 16:02:52 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-11-30 20:00:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 20:01:14 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 20:01:14 IST scan done: 69 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 20:02:45 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796038339
+2026-11-30 20:02:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 20:02:47 IST fit 1.8/10 'Premium CGI Real Estate Video Campaigns' matched=['ai']
+2026-11-30 20:03:13 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 20:03:13 IST scan done: 71 fetched, 18 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium CGI Real Estate Video Campaigns=1.8
