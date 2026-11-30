@@ -1,7 +1,3 @@
-2026-11-29 19:53:58 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 19:53:58 IST scan done: 65 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-29 19:55:40 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1795951515
-2026-11-29 19:55:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 19:55:59 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 19:55:59 IST scan done: 66 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-29 19:57:40 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1795951635
@@ -498,3 +494,7 @@
 2026-11-30 08:02:51 IST fit 0.0/10 'Pre-Employment Certificate Verification needed in Charlotte, NC, United States' matched=['website']
 2026-11-30 08:02:51 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 08:02:51 IST scan done: 105 fetched, 20 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Secure DA50+ Travel Backlink from your c=0.0, Convert NXP EVK Design to Altium=0.0, Pre-Employment Certificate Verification =0.0
+2026-11-30 08:04:13 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1795995226
+2026-11-30 08:04:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 08:04:25 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 08:04:25 IST scan done: 36 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
