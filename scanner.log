@@ -1,7 +1,3 @@
-2026-11-29 20:19:55 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 20:19:55 IST scan done: 62 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-29 20:21:40 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1795953075
-2026-11-29 20:21:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 20:21:42 IST fit 0.0/10 'Google Ads Expert Required – Genuine B2B Lead Generation (Australia)' matched=['website']
 2026-11-29 20:21:57 IST webhook: pending empty (fit_alert 5.0)
 2026-11-29 20:21:57 IST scan done: 62 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Ads Expert Required – Genuine B2B=0.0
@@ -498,3 +494,7 @@
 2026-11-30 08:28:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 08:28:27 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 08:28:27 IST scan done: 33 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 08:30:13 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1795996786
+2026-11-30 08:30:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 08:30:27 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 08:30:27 IST scan done: 32 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
