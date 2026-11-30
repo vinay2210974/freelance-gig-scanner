@@ -1,7 +1,3 @@
-2026-11-30 13:18:25 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1796014079
-2026-11-30 13:18:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 13:18:50 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 13:18:50 IST scan done: 80 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 13:20:26 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1796014199
 2026-11-30 13:20:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 13:20:27 IST fit 0.0/10 'Site Verifier Needed in Vinh Long, Vietnam' matched=[]
@@ -498,3 +494,7 @@
 2026-11-30 17:12:27 IST fit 1.2/10 'File UK Small Company Accounts' matched=[]
 2026-11-30 17:12:53 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 17:12:53 IST scan done: 89 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: File UK Small Company Accounts=1.2
+2026-11-30 17:14:26 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796028240
+2026-11-30 17:14:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 17:14:51 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 17:14:51 IST scan done: 89 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
