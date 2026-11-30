@@ -1,7 +1,3 @@
-2026-11-30 12:40:31 IST scan done: 71 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 12:42:26 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796011920
-2026-11-30 12:42:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 12:42:29 IST fit 2.3/10 'Mexico Consumer Insights Partner Needed - 30/11/2026 02:07 EST' matched=['python']
 2026-11-30 12:42:48 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 12:42:48 IST scan done: 73 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mexico Consumer Insights Partner Needed =2.3
 2026-11-30 12:44:26 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796012040
@@ -498,3 +494,7 @@
 2026-11-30 16:36:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 16:36:51 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 16:36:51 IST scan done: 92 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 16:38:26 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796026079
+2026-11-30 16:38:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 16:38:52 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 16:38:52 IST scan done: 94 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
