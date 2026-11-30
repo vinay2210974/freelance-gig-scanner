@@ -1,7 +1,3 @@
-2026-11-29 20:29:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-29 20:29:42 IST fit 0.0/10 'Imitation Jewellery Photography and E-commerce Management (Shopify & Meesho)' matched=['ai']
-2026-11-29 20:29:55 IST webhook: pending empty (fit_alert 5.0)
-2026-11-29 20:29:55 IST scan done: 59 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Imitation Jewellery Photography and E-co=0.0
 2026-11-29 20:31:40 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1795953675
 2026-11-29 20:31:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-29 20:31:57 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-11-30 08:38:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 08:38:26 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 08:38:26 IST scan done: 33 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-11-30 08:40:12 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1795997386
+2026-11-30 08:40:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-11-30 08:40:27 IST webhook: pending empty (fit_alert 5.0)
+2026-11-30 08:40:27 IST scan done: 32 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
