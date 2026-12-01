@@ -1,7 +1,3 @@
-2026-12-01 16:39:53 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 16:39:53 IST scan done: 76 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Review Medical Device Italian Copy=0.0
-2026-12-01 16:41:46 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1796112679
-2026-12-01 16:41:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 16:41:47 IST fit 0.0/10 'Education Service Product Manager' matched=[]
 2026-12-01 16:41:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 16:41:54 IST scan done: 77 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Education Service Product Manager=0.0
@@ -498,3 +494,7 @@
 2026-12-01 20:42:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 20:42:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 20:42:25 IST scan done: 80 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 20:44:00 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1796127214
+2026-12-01 20:44:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 20:44:27 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 20:44:27 IST scan done: 82 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
