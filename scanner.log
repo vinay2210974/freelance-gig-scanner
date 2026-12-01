@@ -1,8 +1,3 @@
-2026-12-01 14:01:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 14:02:04 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 14:02:04 IST scan done: 72 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 14:03:46 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796103200
-2026-12-01 14:03:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 14:03:47 IST fit 0.0/10 'US Organic Traffic Growth Campaign' matched=['website']
 2026-12-01 14:04:07 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 14:04:07 IST scan done: 72 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Organic Traffic Growth Campaign=0.0
@@ -498,3 +493,8 @@
 2026-12-01 17:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 17:56:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 17:56:14 IST scan done: 81 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 17:58:00 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796117254
+2026-12-01 17:58:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 17:58:02 IST fit 0.0/10 'Sales Representative Needed for Music Production Studio' matched=[]
+2026-12-01 17:58:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 17:58:14 IST scan done: 81 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales Representative Needed for Music Pr=0.0
