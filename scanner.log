@@ -1,24 +1,3 @@
-2026-11-30 19:58:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 19:59:15 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 19:59:15 IST scan done: 68 fetched, 19 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 20:00:46 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796038219
-2026-11-30 20:00:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 20:01:14 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 20:01:14 IST scan done: 69 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 20:02:45 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796038339
-2026-11-30 20:02:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 20:02:47 IST fit 1.8/10 'Premium CGI Real Estate Video Campaigns' matched=['ai']
-2026-11-30 20:03:13 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 20:03:13 IST scan done: 71 fetched, 18 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium CGI Real Estate Video Campaigns=1.8
-2026-11-30 20:04:45 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796038459
-2026-11-30 20:04:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 20:05:12 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 20:05:12 IST scan done: 69 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 20:06:46 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796038579
-2026-11-30 20:06:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 20:07:13 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 20:07:13 IST scan done: 69 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 20:08:46 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796038700
 2026-11-30 20:08:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 20:08:52 IST fit 1.9/10 'Bulk Claude Subscriptions for Vietnam' matched=['api']
 2026-11-30 20:09:17 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +477,24 @@
 2026-12-01 07:31:00 IST outside scan window (now 2026-12-01 07:31 IST), skipping
 2026-12-01 07:41:00 IST outside scan window (now 2026-12-01 07:41 IST), skipping
 2026-12-01 07:51:01 IST outside scan window (now 2026-12-01 07:51 IST), skipping
+2026-12-01 08:01:27 IST freelancer.in API: 22/22 queries ok, 135 unique projects since 1796061321
+2026-12-01 08:01:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 08:01:33 IST fit 0.9/10 'Ancient Temple Poster Design' matched=['ai']
+2026-12-01 08:01:34 IST fit 0.0/10 'Desktop Vector Design Tool Prototype' matched=[]
+2026-12-01 08:01:47 IST fit 0.9/10 'Private Investor Fundraising Support' matched=[]
+2026-12-01 08:01:49 IST fit 0.0/10 'Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)' matched=[]
+2026-12-01 08:01:50 IST fit 1.4/10 'Role-Based HRM Portal Testing' matched=['automation']
+2026-12-01 08:01:55 IST fit 0.8/10 'Partenaire bien connecté pour présenter des créateurs (commission seule)' matched=[]
+2026-12-01 08:01:58 IST fit 0.0/10 'User-Focused 3D App Testing' matched=[]
+2026-12-01 08:02:00 IST fit 0.0/10 'Amazon UAE – Technical Validation of 3 Products Using Helium 10' matched=[]
+2026-12-01 08:02:02 IST fit 0.7/10 'Federal Complaint Filing Package Revamp' matched=[]
+2026-12-01 08:02:07 IST fit 0.0/10 'Socio bien conectado para presentar creadores de contenido (solo comisión)' matched=[]
+2026-12-01 08:02:08 IST fit 0.0/10 'Well-Connected Partner to Introduce Content Creators (Commission Only)' matched=[]
+2026-12-01 08:02:10 IST fit 1.9/10 'B2B Sales Team for Digital Services' matched=['website', 'automation']
+2026-12-01 08:02:12 IST fit 1.7/10 'Sales Executive / BDE Required for CRM & Billing SaaS Software – 40% Commission' matched=['website', 'automation']
+2026-12-01 08:02:18 IST fit 8.0/10 'English AI Training Knowledge Interview -- 2' matched=['llm', 'machine learning', 'nlp', 'ai']
+2026-12-01 08:02:19 IST pending: added 1, queue 1
+2026-12-01 08:02:20 IST webhook: flushing 1 (queue had 1)
+2026-12-01 08:02:20 IST webhook HTTP 200 (1 gig(s))
+2026-12-01 08:02:20 IST webhook flushed 1, 0 still pending
+2026-12-01 08:02:20 IST scan done: 135 fetched, 28 page-checked, 14 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Ancient Temple Poster Design=0.9, Desktop Vector Design Tool Prototype=0.0, Private Investor Fundraising Support=0.9, Organic Traffic & UGC Promoter for Audio=0.0, Role-Based HRM Portal Testing=1.4, Partenaire bien connecté pour présenter =0.8, User-Focused 3D App Testing=0.0, Amazon UAE – Technical Validation of 3 P=0.0, Federal Complaint Filing Package Revamp=0.7, Socio bien conectado para presentar crea=0.0, Well-Connected Partner to Introduce Cont=0.0, B2B Sales Team for Digital Services=1.9, Sales Executive / BDE Required for CRM &=1.7, English AI Training Knowledge Interview =8.0
