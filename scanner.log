@@ -1,7 +1,3 @@
-2026-11-30 21:14:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 21:15:21 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 21:15:21 IST scan done: 85 fetched, 23 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 21:16:46 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796042779
 2026-11-30 21:16:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 21:16:48 IST fit 0.0/10 'Engaging Services Brochure Design' matched=['website']
 2026-11-30 21:17:26 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-01 09:09:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 09:09:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 09:09:39 IST scan done: 40 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 09:11:26 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796085660
+2026-12-01 09:11:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 09:11:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 09:11:37 IST scan done: 40 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
