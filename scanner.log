@@ -1,7 +1,3 @@
-2026-12-01 09:21:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 09:21:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 09:21:38 IST scan done: 41 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 09:23:26 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796086380
 2026-12-01 09:23:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 09:23:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 09:23:35 IST scan done: 40 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-01 13:21:48 IST fit 1.2/10 'Delhi Chinese-English Booth Interpreter' matched=[]
 2026-12-01 13:22:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 13:22:02 IST scan done: 59 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Delhi Chinese-English Booth Interpreter=1.2
+2026-12-01 13:23:45 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796100799
+2026-12-01 13:23:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 13:23:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 13:23:59 IST scan done: 58 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
