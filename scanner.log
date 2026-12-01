@@ -1,7 +1,3 @@
-2026-12-01 17:58:14 IST scan done: 81 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales Representative Needed for Music Pr=0.0
-2026-12-01 18:00:00 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1796117374
-2026-12-01 18:00:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 18:00:13 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 18:00:13 IST scan done: 80 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-01 18:02:01 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796117495
 2026-12-01 18:02:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-01 22:02:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 22:02:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 22:02:27 IST scan done: 76 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 22:04:01 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1796132015
+2026-12-01 22:04:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 22:04:27 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 22:04:27 IST scan done: 76 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
