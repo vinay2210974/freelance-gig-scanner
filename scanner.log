@@ -1,7 +1,3 @@
-2026-12-01 08:01:47 IST fit 0.9/10 'Private Investor Fundraising Support' matched=[]
-2026-12-01 08:01:49 IST fit 0.0/10 'Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)' matched=[]
-2026-12-01 08:01:50 IST fit 1.4/10 'Role-Based HRM Portal Testing' matched=['automation']
-2026-12-01 08:01:55 IST fit 0.8/10 'Partenaire bien connecté pour présenter des créateurs (commission seule)' matched=[]
 2026-12-01 08:01:58 IST fit 0.0/10 'User-Focused 3D App Testing' matched=[]
 2026-12-01 08:02:00 IST fit 0.0/10 'Amazon UAE – Technical Validation of 3 Products Using Helium 10' matched=[]
 2026-12-01 08:02:02 IST fit 0.7/10 'Federal Complaint Filing Package Revamp' matched=[]
@@ -498,3 +494,7 @@
 2026-12-01 11:55:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 11:56:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 11:56:00 IST scan done: 56 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 11:57:46 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796095640
+2026-12-01 11:57:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 11:58:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 11:58:01 IST scan done: 56 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
