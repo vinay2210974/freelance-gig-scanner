@@ -1,7 +1,3 @@
-2026-12-01 08:01:27 IST freelancer.in API: 22/22 queries ok, 135 unique projects since 1796061321
-2026-12-01 08:01:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 08:01:33 IST fit 0.9/10 'Ancient Temple Poster Design' matched=['ai']
-2026-12-01 08:01:34 IST fit 0.0/10 'Desktop Vector Design Tool Prototype' matched=[]
 2026-12-01 08:01:47 IST fit 0.9/10 'Private Investor Fundraising Support' matched=[]
 2026-12-01 08:01:49 IST fit 0.0/10 'Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)' matched=[]
 2026-12-01 08:01:50 IST fit 1.4/10 'Role-Based HRM Portal Testing' matched=['automation']
@@ -498,3 +494,7 @@
 2026-12-01 11:53:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 11:53:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 11:53:56 IST scan done: 55 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 11:55:45 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796095520
+2026-12-01 11:55:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 11:56:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 11:56:00 IST scan done: 56 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
