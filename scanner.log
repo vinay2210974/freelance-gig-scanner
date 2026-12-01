@@ -1,7 +1,3 @@
-2026-12-01 11:13:34 IST scan done: 54 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 11:15:27 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796093100
-2026-12-01 11:15:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 11:15:28 IST fit 0.0/10 'App Store Launch Support' matched=[]
 2026-12-01 11:15:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 11:15:36 IST scan done: 55 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: App Store Launch Support=0.0
 2026-12-01 11:17:27 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796093221
@@ -498,3 +494,7 @@
 2026-12-01 15:11:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 15:11:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 15:11:54 IST scan done: 82 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 15:13:46 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1796107399
+2026-12-01 15:13:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 15:13:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 15:13:55 IST scan done: 82 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
