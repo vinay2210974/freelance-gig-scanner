@@ -1,4 +1,3 @@
-2026-12-01 19:34:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 19:34:03 IST fit 0.0/10 'Realistic 3D Electric Bike Frame' matched=[]
 2026-12-01 19:34:22 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 19:34:22 IST scan done: 78 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Realistic 3D Electric Bike Frame=0.0
@@ -498,3 +497,4 @@
 2026-12-02 01:01:50 IST outside scan window (now 2026-12-02 01:01 IST), skipping
 2026-12-02 01:11:51 IST outside scan window (now 2026-12-02 01:11 IST), skipping
 2026-12-02 01:21:51 IST outside scan window (now 2026-12-02 01:21 IST), skipping
+2026-12-02 01:31:51 IST outside scan window (now 2026-12-02 01:31 IST), skipping
