@@ -1,7 +1,3 @@
-2026-11-30 21:20:46 IST freelancer.in API: 22/22 queries ok, 91 unique projects since 1796043020
-2026-11-30 21:20:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 21:21:23 IST webhook: pending empty (fit_alert 5.0)
-2026-11-30 21:21:23 IST scan done: 91 fetched, 24 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 21:22:46 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796043139
 2026-11-30 21:22:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-11-30 21:22:49 IST fit 7.6/10 'Redacción de Documentación Técnica y Reporte de Resultados: Servidor MCP para Auditoría de Redes con IA y Control Human-in-the-Loop (HITL)' matched=['llm', 'python', 'automation', 'ai', 'ai integration']
@@ -498,3 +494,7 @@
 2026-12-01 09:15:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 09:15:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 09:15:39 IST scan done: 42 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 09:17:26 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796086021
+2026-12-01 09:17:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 09:17:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 09:17:37 IST scan done: 42 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
