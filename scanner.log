@@ -1,7 +1,3 @@
-2026-12-01 07:21:01 IST outside scan window (now 2026-12-01 07:21 IST), skipping
-2026-12-01 07:31:00 IST outside scan window (now 2026-12-01 07:31 IST), skipping
-2026-12-01 07:41:00 IST outside scan window (now 2026-12-01 07:41 IST), skipping
-2026-12-01 07:51:01 IST outside scan window (now 2026-12-01 07:51 IST), skipping
 2026-12-01 08:01:27 IST freelancer.in API: 22/22 queries ok, 135 unique projects since 1796061321
 2026-12-01 08:01:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 08:01:33 IST fit 0.9/10 'Ancient Temple Poster Design' matched=['ai']
@@ -498,3 +494,7 @@
 2026-12-01 11:51:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 11:51:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 11:51:56 IST scan done: 55 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 11:53:45 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796095399
+2026-12-01 11:53:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 11:53:56 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 11:53:56 IST scan done: 55 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
