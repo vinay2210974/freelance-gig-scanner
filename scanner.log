@@ -1,7 +1,3 @@
-2026-11-30 23:01:05 IST scan done: 85 fetched, 11 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Residential Solar Lead Generation & Smal=0.8, Vectorización Ilustrada de Personajes=1.2
-2026-11-30 23:02:47 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1796049141
-2026-11-30 23:02:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 23:02:50 IST fit 0.0/10 'On-Site Ecommerce Order Packing' matched=['dashboard']
 2026-11-30 23:03:06 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 23:03:06 IST scan done: 88 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: On-Site Ecommerce Order Packing=0.0
 2026-11-30 23:04:46 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1796049260
@@ -498,3 +494,7 @@
 2026-12-01 10:57:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 10:57:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 10:57:41 IST scan done: 57 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 10:59:26 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796092140
+2026-12-01 10:59:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 10:59:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 10:59:37 IST scan done: 56 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
