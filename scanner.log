@@ -1,7 +1,3 @@
-2026-11-30 21:22:46 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796043139
-2026-11-30 21:22:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 21:22:49 IST fit 7.6/10 'Redacción de Documentación Técnica y Reporte de Resultados: Servidor MCP para Auditoría de Redes con IA y Control Human-in-the-Loop (HITL)' matched=['llm', 'python', 'automation', 'ai', 'ai integration']
-2026-11-30 21:23:27 IST pending: added 1, queue 1
 2026-11-30 21:23:28 IST webhook: drop technical-writing/Redacci-Documentaci-cnica-Reporte live bids 24 status active
 2026-11-30 21:23:28 IST webhook: nothing biddable after live recheck
 2026-11-30 21:23:28 IST scan done: 94 fetched, 26 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Redacción de Documentación Técnica y Rep=7.6
@@ -498,3 +494,7 @@
 2026-12-01 09:17:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 09:17:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 09:17:37 IST scan done: 42 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 09:19:27 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796086141
+2026-12-01 09:19:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 09:19:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 09:19:37 IST scan done: 42 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
