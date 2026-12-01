@@ -1,7 +1,3 @@
-2026-12-01 09:29:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 09:29:34 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 09:29:34 IST scan done: 39 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 09:31:26 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796086861
 2026-12-01 09:31:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 09:31:28 IST fit 5.1/10 'Exceptional Problem Solver Wanted – Think Beyond AI - 30/11/2026 23:00 EST' matched=['python', 'machine learning', 'data science', 'ai']
 2026-12-01 09:31:36 IST pending: added 1, queue 1
@@ -498,3 +494,7 @@
 2026-12-01 13:29:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 13:30:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 13:30:01 IST scan done: 62 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 13:31:45 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796101280
+2026-12-01 13:31:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 13:32:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 13:32:03 IST scan done: 63 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
