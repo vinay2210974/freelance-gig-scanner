@@ -1,8 +1,3 @@
-2026-12-01 09:59:40 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 09:59:40 IST scan done: 51 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 10:01:26 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796088660
-2026-12-01 10:01:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 10:01:28 IST fit 0.0/10 'Conversational Nigerian Pidgin Coaching' matched=[]
 2026-12-01 10:01:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 10:01:41 IST scan done: 52 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Conversational Nigerian Pidgin Coaching=0.0
 2026-12-01 10:03:26 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796088780
@@ -498,3 +493,8 @@
 2026-12-01 14:01:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 14:02:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 14:02:04 IST scan done: 72 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-01 14:03:46 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796103200
+2026-12-01 14:03:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 14:03:47 IST fit 0.0/10 'US Organic Traffic Growth Campaign' matched=['website']
+2026-12-01 14:04:07 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 14:04:07 IST scan done: 72 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Organic Traffic Growth Campaign=0.0
