@@ -1,7 +1,3 @@
-2026-11-30 23:13:03 IST scan done: 90 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-11-30 23:14:46 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1796049860
-2026-11-30 23:14:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-11-30 23:15:00 IST webhook: pending empty (fit_alert 5.0)
 2026-11-30 23:15:00 IST scan done: 88 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-11-30 23:16:47 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1796049981
 2026-11-30 23:16:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-01 11:09:29 IST fit 0.0/10 'GMB SEO Specialist for Delhi Mumbai' matched=['website']
 2026-12-01 11:09:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 11:09:40 IST scan done: 55 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: GMB SEO Specialist for Delhi Mumbai=0.0
+2026-12-01 11:11:26 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796092860
+2026-12-01 11:11:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-01 11:11:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-01 11:11:36 IST scan done: 55 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
