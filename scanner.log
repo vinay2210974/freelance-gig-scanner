@@ -1,8 +1,3 @@
-2026-12-02 15:41:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 15:41:02 IST fit 1.2/10 '3D Animator / Motion Graphics Specialist' matched=[]
-2026-12-02 15:41:15 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 15:41:15 IST scan done: 68 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 3D Animator / Motion Graphics Specialist=1.2
-2026-12-02 15:43:01 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796195556
 2026-12-02 15:43:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 15:43:03 IST fit 2.5/10 'YouTube Publishing Automation Integration' matched=['automation']
 2026-12-02 15:43:13 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-02 19:39:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 19:39:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 19:39:30 IST scan done: 77 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 19:41:18 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796209851
+2026-12-02 19:41:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 19:41:19 IST fit 1.2/10 'Australian Import Setup for Amazon FBA' matched=[]
+2026-12-02 19:41:30 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 19:41:30 IST scan done: 78 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Australian Import Setup for Amazon FBA=1.2
