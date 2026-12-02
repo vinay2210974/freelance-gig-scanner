@@ -1,7 +1,3 @@
-2026-12-02 17:33:21 IST fit 3.7/10 'Electrical code section lookup: map 16 requirements to Saudi Electrical Code SBC 401 (IEC 60364-based) — English' matched=['chatbot', 'ai']
-2026-12-02 17:33:23 IST fit 3.7/10 'Fire code section lookup: map 30 requirements to Saudi Fire Code SBC 801 (IFC-based) — English' matched=['chatbot', 'ai']
-2026-12-02 17:33:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 17:33:31 IST scan done: 68 fetched, 8 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mechanical/plumbing code section lookup:=3.7, Electrical code section lookup: map 16 r=3.7, Fire code section lookup: map 30 require=3.7
 2026-12-02 17:35:17 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796202292
 2026-12-02 17:35:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 17:35:25 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-02 21:31:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 21:31:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:31:39 IST scan done: 94 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 21:33:33 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796216585
+2026-12-02 21:33:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 21:33:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 21:33:55 IST scan done: 94 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
