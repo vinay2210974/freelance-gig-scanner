@@ -1,7 +1,3 @@
-2026-12-02 14:23:21 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 14:23:21 IST scan done: 78 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 14:25:01 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1796190876
-2026-12-02 14:25:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 14:25:02 IST fit 0.0/10 'LinkedIn Ban and Verification, Now Need new account and verification' matched=[]
 2026-12-02 14:25:22 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 14:25:22 IST scan done: 79 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: LinkedIn Ban and Verification, Now Need =0.0
@@ -498,3 +494,7 @@
 2026-12-02 18:21:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 18:21:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 18:21:25 IST scan done: 70 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 18:23:17 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796205172
+2026-12-02 18:23:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 18:23:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 18:23:25 IST scan done: 69 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
