@@ -1,8 +1,3 @@
-2026-12-02 12:32:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 12:33:07 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:33:07 IST scan done: 69 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 12:34:43 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796184258
-2026-12-02 12:34:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:34:48 IST fit 0.0/10 'Global Sales Agency / Sales Consultant for eCommerce, SaaS & Development – 100% Commission / performance Based' matched=[]
 2026-12-02 12:35:10 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:35:10 IST scan done: 73 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Sales Agency / Sales Consultant f=0.0
@@ -498,3 +493,8 @@
 2026-12-02 16:29:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 16:29:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:29:26 IST scan done: 64 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 16:31:17 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796198451
+2026-12-02 16:31:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:31:19 IST fit 0.0/10 'Website & Social Presence Setup' matched=['website']
+2026-12-02 16:31:29 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:31:29 IST scan done: 63 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website & Social Presence Setup=0.0
