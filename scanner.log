@@ -1,7 +1,3 @@
-2026-12-02 18:05:30 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 18:05:30 IST scan done: 72 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: India Personal Loan App Research Study=0.7
-2026-12-02 18:07:18 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796204212
-2026-12-02 18:07:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 18:07:29 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 18:07:29 IST scan done: 72 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-02 18:09:17 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796204331
@@ -498,3 +494,7 @@
 2026-12-02 22:03:36 IST fit 0.0/10 'Adult Memoir Editing & Organization' matched=[]
 2026-12-02 22:04:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 22:04:00 IST scan done: 98 fetched, 18 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Adult Memoir Editing & Organization=0.0
+2026-12-02 22:05:32 IST freelancer.in API: 22/22 queries ok, 96 unique projects since 1796218506
+2026-12-02 22:05:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 22:05:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 22:05:55 IST scan done: 96 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
