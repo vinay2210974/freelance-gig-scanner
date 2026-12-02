@@ -1,9 +1,3 @@
-2026-12-02 08:18:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 08:18:45 IST scan done: 46 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 08:20:30 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796169004
-2026-12-02 08:20:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 08:20:44 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 08:20:44 IST scan done: 46 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-02 08:22:30 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796169124
 2026-12-02 08:22:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 08:22:43 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-02 12:20:47 IST fit 0.0/10 'Global Sales Agency / Sales Consultant for eCommerce, SaaS & Development – 100% Commission Based -- 2' matched=[]
 2026-12-02 12:21:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:21:06 IST scan done: 64 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Sales Agency / Sales Consultant f=0.0
+2026-12-02 12:22:43 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796183539
+2026-12-02 12:22:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 12:22:45 IST fit 4.9/10 'News Websites Data Scraper Needed' matched=['python', 'website', 'scraping']
+2026-12-02 12:22:46 IST fit 0.0/10 '2D/3D Wiring Harness Design' matched=[]
+2026-12-02 12:23:06 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 12:23:06 IST scan done: 66 fetched, 15 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: News Websites Data Scraper Needed=4.9, 2D/3D Wiring Harness Design=0.0
