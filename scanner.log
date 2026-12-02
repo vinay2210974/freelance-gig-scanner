@@ -1,7 +1,3 @@
-2026-12-02 12:45:12 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:45:12 IST scan done: 75 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 12:46:43 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796184978
-2026-12-02 12:46:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:46:44 IST fit 0.0/10 'Android 50-Game Playtest Review' matched=[]
 2026-12-02 12:47:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:47:15 IST scan done: 78 fetched, 20 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android 50-Game Playtest Review=0.0
@@ -498,3 +494,7 @@
 2026-12-02 16:41:21 IST fit 0.0/10 'Build GroundRealty PropTech Website' matched=['website', 'ai']
 2026-12-02 16:41:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:41:32 IST scan done: 65 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build GroundRealty PropTech Website=0.0
+2026-12-02 16:43:17 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796199171
+2026-12-02 16:43:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:43:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:43:28 IST scan done: 65 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
