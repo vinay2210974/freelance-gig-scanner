@@ -1,8 +1,3 @@
-2026-12-02 12:42:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 12:43:10 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:43:10 IST scan done: 74 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 12:44:44 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796184859
-2026-12-02 12:44:44 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:45:12 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:45:12 IST scan done: 75 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-02 12:46:43 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796184978
@@ -498,3 +493,8 @@
 2026-12-02 16:39:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 16:39:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:39:28 IST scan done: 65 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 16:41:18 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796199052
+2026-12-02 16:41:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:41:21 IST fit 0.0/10 'Build GroundRealty PropTech Website' matched=['website', 'ai']
+2026-12-02 16:41:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:41:32 IST scan done: 65 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build GroundRealty PropTech Website=0.0
