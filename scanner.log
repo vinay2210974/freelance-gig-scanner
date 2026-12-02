@@ -1,7 +1,3 @@
-2026-12-01 21:10:24 IST scan done: 74 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 21:12:01 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1796128894
-2026-12-01 21:12:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 21:12:02 IST fit 0.0/10 'Site Verifier Needed in Wisconsin, USA -- 3' matched=[]
 2026-12-01 21:12:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 21:12:28 IST scan done: 76 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verifier Needed in Wisconsin, USA -=0.0
 2026-12-01 21:14:01 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796129015
@@ -498,3 +494,7 @@
 2026-12-02 09:16:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 09:16:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 09:16:43 IST scan done: 45 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 09:18:30 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796172484
+2026-12-02 09:18:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 09:18:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 09:18:39 IST scan done: 45 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
