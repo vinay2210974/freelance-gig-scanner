@@ -1,7 +1,3 @@
-2026-12-02 12:20:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 12:20:47 IST fit 0.0/10 'Global Sales Agency / Sales Consultant for eCommerce, SaaS & Development – 100% Commission Based -- 2' matched=[]
-2026-12-02 12:21:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:21:06 IST scan done: 64 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Sales Agency / Sales Consultant f=0.0
 2026-12-02 12:22:43 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796183539
 2026-12-02 12:22:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:22:45 IST fit 4.9/10 'News Websites Data Scraper Needed' matched=['python', 'website', 'scraping']
@@ -498,3 +494,7 @@
 2026-12-02 16:15:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 16:15:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:15:26 IST scan done: 67 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 16:17:18 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796197612
+2026-12-02 16:17:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:17:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:17:28 IST scan done: 67 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
