@@ -1,9 +1,3 @@
-2026-12-02 17:45:18 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796202892
-2026-12-02 17:45:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 17:45:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 17:45:24 IST scan done: 70 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 17:47:17 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796203011
-2026-12-02 17:47:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 17:47:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 17:47:24 IST scan done: 69 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-02 17:49:18 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796203131
@@ -498,3 +492,9 @@
 2026-12-02 21:43:33 IST fit 0.4/10 'CRM Tab Restructure & Optimization and test every feature is working or not' matched=['web app', 'ai']
 2026-12-02 21:43:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:43:55 IST scan done: 98 fetched, 15 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: CRM Tab Restructure & Optimization and t=0.4
+2026-12-02 21:45:32 IST freelancer.in API: 22/22 queries ok, 99 unique projects since 1796217305
+2026-12-02 21:45:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 21:45:33 IST fit 0.0/10 'Emotional Wedding Mashup With Speech Audio - 02/12/2026 11:11 EST' matched=[]
+2026-12-02 21:45:35 IST fit 0.0/10 'UGC Story Video' matched=[]
+2026-12-02 21:45:57 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 21:45:57 IST scan done: 99 fetched, 16 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Emotional Wedding Mashup With Speech Aud=0.0, UGC Story Video=0.0
