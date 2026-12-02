@@ -1,7 +1,3 @@
-2026-12-02 17:19:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 17:19:28 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 17:19:28 IST scan done: 65 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 17:21:18 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796201452
 2026-12-02 17:21:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 17:21:20 IST fit 0.3/10 'Craft Heartfelt Balanced Eulogy' matched=[]
 2026-12-02 17:21:29 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-02 21:15:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 21:15:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:15:38 IST scan done: 90 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 21:17:18 IST freelancer.in API: 22/22 queries ok, 92 unique projects since 1796215611
+2026-12-02 21:17:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 21:17:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 21:17:38 IST scan done: 92 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
