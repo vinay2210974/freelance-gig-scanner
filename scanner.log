@@ -1,7 +1,3 @@
-2026-12-02 17:31:26 IST scan done: 65 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Chicago Site Verification Visit=0.0
-2026-12-02 17:33:17 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796202171
-2026-12-02 17:33:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 17:33:19 IST fit 3.7/10 'Mechanical/plumbing code section lookup: map 23 requirements to Saudi codes SBC 501/701/601 (IMC/IPC/ASHRAE 90.1-based) — English' matched=['chatbot', 'ai']
 2026-12-02 17:33:21 IST fit 3.7/10 'Electrical code section lookup: map 16 requirements to Saudi Electrical Code SBC 401 (IEC 60364-based) — English' matched=['chatbot', 'ai']
 2026-12-02 17:33:23 IST fit 3.7/10 'Fire code section lookup: map 30 requirements to Saudi Fire Code SBC 801 (IFC-based) — English' matched=['chatbot', 'ai']
 2026-12-02 17:33:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-02 21:29:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 21:29:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:29:38 IST scan done: 96 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 21:31:18 IST freelancer.in API: 22/22 queries ok, 94 unique projects since 1796216451
+2026-12-02 21:31:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 21:31:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 21:31:39 IST scan done: 94 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
