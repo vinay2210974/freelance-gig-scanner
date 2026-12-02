@@ -1,7 +1,3 @@
-2026-12-02 09:08:42 IST scan done: 41 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 09:10:30 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796172005
-2026-12-02 09:10:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 09:10:32 IST fit 0.0/10 'Extract Bloomberg Company Data (YOU NEED TO HAVE BLOOMBERG TERMINAL ACCESS)' matched=[]
 2026-12-02 09:10:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 09:10:41 IST scan done: 41 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Extract Bloomberg Company Data (YOU NEED=0.0
 2026-12-02 09:12:30 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796172124
@@ -498,3 +494,7 @@
 2026-12-02 13:06:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 13:07:13 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 13:07:13 IST scan done: 75 fetched, 19 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 13:08:43 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1796186298
+2026-12-02 13:08:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 13:09:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 13:09:15 IST scan done: 79 fetched, 20 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
