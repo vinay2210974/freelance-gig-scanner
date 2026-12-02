@@ -1,8 +1,3 @@
-2026-12-02 08:22:30 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796169124
-2026-12-02 08:22:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 08:22:43 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 08:22:43 IST scan done: 44 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 08:24:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796169245
 2026-12-02 08:24:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 08:24:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 08:24:44 IST scan done: 44 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-02 12:22:46 IST fit 0.0/10 '2D/3D Wiring Harness Design' matched=[]
 2026-12-02 12:23:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:23:06 IST scan done: 66 fetched, 15 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: News Websites Data Scraper Needed=4.9, 2D/3D Wiring Harness Design=0.0
+2026-12-02 12:24:43 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796183658
+2026-12-02 12:24:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 12:24:44 IST fit 0.0/10 'Instagram Brand Intro Reel' matched=['website']
+2026-12-02 12:25:04 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 12:25:04 IST scan done: 67 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram Brand Intro Reel=0.0
