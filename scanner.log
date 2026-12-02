@@ -1,7 +1,3 @@
-2026-12-02 12:23:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:23:06 IST scan done: 66 fetched, 15 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: News Websites Data Scraper Needed=4.9, 2D/3D Wiring Harness Design=0.0
-2026-12-02 12:24:43 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796183658
-2026-12-02 12:24:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:24:44 IST fit 0.0/10 'Instagram Brand Intro Reel' matched=['website']
 2026-12-02 12:25:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:25:04 IST scan done: 67 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram Brand Intro Reel=0.0
@@ -498,3 +494,7 @@
 2026-12-02 16:19:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 16:19:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:19:25 IST scan done: 66 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 16:21:17 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796197851
+2026-12-02 16:21:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:21:26 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:21:26 IST scan done: 67 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
