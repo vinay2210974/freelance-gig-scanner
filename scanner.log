@@ -1,8 +1,3 @@
-2026-12-01 20:08:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-01 20:08:22 IST webhook: pending empty (fit_alert 5.0)
-2026-12-01 20:08:22 IST scan done: 77 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-01 20:10:01 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1796125174
-2026-12-01 20:10:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-01 20:10:03 IST fit 0.0/10 'Emotional Healing Narration - 01/12/2026 09:37 EST' matched=[]
 2026-12-01 20:10:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-01 20:10:25 IST scan done: 77 fetched, 15 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Emotional Healing Narration - 01/12/2026=0.0
@@ -498,3 +493,8 @@
 2026-12-02 08:14:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 08:14:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 08:14:47 IST scan done: 45 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 08:16:30 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796168765
+2026-12-02 08:16:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 08:16:34 IST fit 0.0/10 'QuickBooks Invoice PDF Compilation 2 Hours. Review freelancer for future needs long term' matched=[]
+2026-12-02 08:16:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 08:16:48 IST scan done: 46 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: QuickBooks Invoice PDF Compilation 2 Hou=0.0
