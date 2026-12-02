@@ -1,10 +1,3 @@
-2026-12-02 13:33:08 IST scan done: 81 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 13:34:43 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1796187858
-2026-12-02 13:34:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 13:35:07 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 13:35:07 IST scan done: 79 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 13:37:00 IST query 'agent' failed: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
-2026-12-02 13:37:31 IST query 'voice' failed: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
 2026-12-02 13:38:11 IST freelancer.in API: 20/22 queries ok, 79 unique projects since 1796187978
 2026-12-02 13:38:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 13:38:34 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +491,10 @@
 2026-12-02 17:31:18 IST fit 0.0/10 'Chicago Site Verification Visit' matched=[]
 2026-12-02 17:31:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 17:31:26 IST scan done: 65 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Chicago Site Verification Visit=0.0
+2026-12-02 17:33:17 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796202171
+2026-12-02 17:33:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 17:33:19 IST fit 3.7/10 'Mechanical/plumbing code section lookup: map 23 requirements to Saudi codes SBC 501/701/601 (IMC/IPC/ASHRAE 90.1-based) — English' matched=['chatbot', 'ai']
+2026-12-02 17:33:21 IST fit 3.7/10 'Electrical code section lookup: map 16 requirements to Saudi Electrical Code SBC 401 (IEC 60364-based) — English' matched=['chatbot', 'ai']
+2026-12-02 17:33:23 IST fit 3.7/10 'Fire code section lookup: map 30 requirements to Saudi Fire Code SBC 801 (IFC-based) — English' matched=['chatbot', 'ai']
+2026-12-02 17:33:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 17:33:31 IST scan done: 68 fetched, 8 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mechanical/plumbing code section lookup:=3.7, Electrical code section lookup: map 16 r=3.7, Fire code section lookup: map 30 require=3.7
