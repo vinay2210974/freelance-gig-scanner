@@ -1,7 +1,3 @@
-2026-12-02 12:28:47 IST fit 1.8/10 'Design Premium Pathra Cookware Packaging' matched=['website', 'ai']
-2026-12-02 12:29:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 12:29:06 IST scan done: 70 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Design Premium Pathra Cookware Packaging=1.8
-2026-12-02 12:30:43 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796184019
 2026-12-02 12:30:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 12:31:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 12:31:04 IST scan done: 69 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-02 16:25:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 16:25:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 16:25:26 IST scan done: 66 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-02 16:27:17 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796198211
+2026-12-02 16:27:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-02 16:27:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-02 16:27:25 IST scan done: 66 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
