@@ -1,8 +1,3 @@
-2026-12-03 15:54:14 IST fit 1.2/10 'Australian CA/CPA Statement Certification Reg' matched=[]
-2026-12-03 15:54:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 15:54:31 IST scan done: 68 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Australian CA/CPA Statement Certificatio=1.2
-2026-12-03 15:56:12 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796282748
-2026-12-03 15:56:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 15:56:15 IST fit 2.7/10 'Save website pages - Worker F' matched=['website', 'scraping']
 2026-12-03 15:56:16 IST fit 2.2/10 'Save website pages - Worker E' matched=['website', 'scraping']
 2026-12-03 15:56:34 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-03 19:52:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 19:52:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 19:52:35 IST scan done: 75 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 19:54:14 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1796297030
+2026-12-03 19:54:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 19:54:16 IST fit 0.7/10 'Modern PDF Technical Report - 03/12/2026 09:22 EST' matched=[]
+2026-12-03 19:54:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 19:54:33 IST scan done: 77 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern PDF Technical Report - 03/12/2026=0.7
