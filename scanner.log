@@ -1,7 +1,3 @@
-2026-12-02 20:01:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 20:01:39 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 20:01:39 IST scan done: 101 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 20:03:18 IST freelancer.in API: 22/22 queries ok, 101 unique projects since 1796211172
 2026-12-02 20:03:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 20:03:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 20:03:40 IST scan done: 101 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-03 08:02:29 IST fit 2.8/10 'Sales & Marketing Expert Wanted to Sell an Advanced Social Media Platform – 10% Commission' matched=['dashboard', 'website', 'ai']
 2026-12-03 08:02:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 08:02:31 IST scan done: 119 fetched, 22 page-checked, 11 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Friend Impersonation Call Handler=0.0, Multi-Channel Sales Growth Campaign for =0.0, Dual-Modem RTU with ST MCU,RS232,RS485,U=0.7, Experienced CPA Accountant & Bookkeeper =1.5, India Gym Email Database Needed=0.0, Marathi Video & Shorts Editing=0.0, Healthcare recruiter: find radiology tec=0.0, Australian CA/CPA Statement Certificatio=1.2, Jamovi Statistics Expert Needed=0.7, LinkedIn Recruiter Job Posting...must ha=1.6, Sales & Marketing Expert Wanted to Sell =2.8
+2026-12-03 08:03:48 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796254402
+2026-12-03 08:03:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 08:03:54 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 08:03:54 IST scan done: 46 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
