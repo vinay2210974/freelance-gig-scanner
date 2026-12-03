@@ -1,7 +1,3 @@
-2026-12-03 15:58:13 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796282868
-2026-12-03 15:58:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 15:58:14 IST fit 0.4/10 'Save website pages - Worker G' matched=['website', 'scraping']
-2026-12-03 15:58:29 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 15:58:29 IST scan done: 71 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Save website pages - Worker G=0.4
 2026-12-03 16:00:12 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796282988
 2026-12-03 16:00:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-03 19:56:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 19:56:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 19:56:31 IST scan done: 77 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 19:58:14 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796297269
+2026-12-03 19:58:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 19:58:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 19:58:31 IST scan done: 78 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
