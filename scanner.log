@@ -1,7 +1,3 @@
-2026-12-03 16:34:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 16:34:38 IST scan done: 79 fetched, 15 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Client Acquisition Specialist Req=0.0
-2026-12-03 16:36:13 IST freelancer.in API: 22/22 queries ok, 83 unique projects since 1796285148
-2026-12-03 16:36:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 16:36:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 16:36:38 IST scan done: 83 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 16:38:13 IST freelancer.in API: 22/22 queries ok, 83 unique projects since 1796285268
@@ -498,3 +494,7 @@
 2026-12-03 20:34:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 20:34:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 20:34:39 IST scan done: 74 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 20:36:28 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1796299562
+2026-12-03 20:36:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 20:36:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 20:36:39 IST scan done: 74 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
