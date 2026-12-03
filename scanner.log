@@ -1,4 +1,3 @@
-2026-12-03 19:38:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 19:38:16 IST fit 0.0/10 'Referral Partner for Online Services Studio — 25% Commission per Client You Bring' matched=['automation workflow', 'automation']
 2026-12-03 19:38:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 19:38:30 IST scan done: 67 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Referral Partner for Online Services Stu=0.0
@@ -498,3 +497,4 @@
 2026-12-04 02:42:23 IST outside scan window (now 2026-12-04 02:42 IST), skipping
 2026-12-04 02:52:23 IST outside scan window (now 2026-12-04 02:52 IST), skipping
 2026-12-04 03:02:24 IST outside scan window (now 2026-12-04 03:02 IST), skipping
+2026-12-04 03:12:23 IST outside scan window (now 2026-12-04 03:12 IST), skipping
