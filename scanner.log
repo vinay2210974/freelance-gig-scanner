@@ -1,7 +1,3 @@
-2026-12-02 21:53:53 IST scan done: 94 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 21:55:32 IST freelancer.in API: 22/22 queries ok, 93 unique projects since 1796217906
-2026-12-02 21:55:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 21:55:52 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:55:52 IST scan done: 93 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-02 21:57:31 IST freelancer.in API: 22/22 queries ok, 92 unique projects since 1796218025
 2026-12-02 21:57:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-03 09:54:05 IST fit 0.0/10 'Recruit Ontario Amazon Delivery Partners' matched=[]
 2026-12-03 09:54:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 09:54:14 IST scan done: 52 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit Ontario Amazon Delivery Partners=0.0
+2026-12-03 09:56:00 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796261134
+2026-12-03 09:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 09:56:13 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 09:56:13 IST scan done: 51 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
