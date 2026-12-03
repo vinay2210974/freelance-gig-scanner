@@ -1,7 +1,3 @@
-2026-12-02 21:27:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 21:27:19 IST fit 1.3/10 'Roblox Boss Auto-Shooting Macro' matched=['automation']
-2026-12-02 21:27:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 21:27:38 IST scan done: 95 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Roblox Boss Auto-Shooting Macro=1.3
 2026-12-02 21:29:18 IST freelancer.in API: 22/22 queries ok, 96 unique projects since 1796216332
 2026-12-02 21:29:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 21:29:38 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-03 09:25:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 09:26:10 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 09:26:10 IST scan done: 47 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 09:28:00 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796259455
+2026-12-03 09:28:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 09:28:10 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 09:28:10 IST scan done: 47 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
