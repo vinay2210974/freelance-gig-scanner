@@ -1,7 +1,3 @@
-2026-12-03 19:22:14 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796295109
-2026-12-03 19:22:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 19:22:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 19:22:32 IST scan done: 69 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 19:24:14 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796295230
 2026-12-03 19:24:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 19:24:17 IST fit 0.7/10 'CRM Contact Management Overhaul' matched=['api', 'website']
@@ -498,3 +494,7 @@
 2026-12-03 23:24:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 23:24:52 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 23:24:52 IST scan done: 84 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 23:26:30 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1796309764
+2026-12-03 23:26:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 23:26:52 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 23:26:52 IST scan done: 85 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
