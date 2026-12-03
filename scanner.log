@@ -1,9 +1,3 @@
-2026-12-03 14:03:59 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796276014
-2026-12-03 14:03:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 14:04:23 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 14:04:23 IST scan done: 72 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 14:05:59 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796276134
-2026-12-03 14:05:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 14:06:22 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 14:06:22 IST scan done: 71 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 14:07:59 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796276254
@@ -498,3 +492,9 @@
 2026-12-03 17:58:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 17:58:23 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 17:58:23 IST scan done: 73 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 18:00:13 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1796290188
+2026-12-03 18:00:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 18:00:15 IST fit 0.0/10 'YouTube Movie Explainer Editor' matched=[]
+2026-12-03 18:00:17 IST fit 2.8/10 'AI Social Media Shorts Creation' matched=['ai', 'prompt engineering']
+2026-12-03 18:00:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 18:00:31 IST scan done: 76 fetched, 10 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: YouTube Movie Explainer Editor=0.0, AI Social Media Shorts Creation=2.8
