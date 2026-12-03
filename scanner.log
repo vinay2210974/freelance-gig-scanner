@@ -1,8 +1,3 @@
-2026-12-02 21:21:17 IST freelancer.in API: 22/22 queries ok, 91 unique projects since 1796215851
-2026-12-02 21:21:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 21:21:37 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 21:21:37 IST scan done: 91 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 21:23:17 IST freelancer.in API: 22/22 queries ok, 91 unique projects since 1796215971
 2026-12-02 21:23:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 21:23:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 21:23:38 IST scan done: 91 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-03 09:19:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 09:20:10 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 09:20:10 IST scan done: 44 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 09:21:59 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796259095
+2026-12-03 09:21:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 09:22:02 IST fit 1.5/10 'Maintenance and Remodeling Meta Ads Leads' matched=['api', 'website']
+2026-12-03 09:22:10 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 09:22:10 IST scan done: 45 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Maintenance and Remodeling Meta Ads Lead=1.5
