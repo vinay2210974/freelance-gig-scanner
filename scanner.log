@@ -1,7 +1,3 @@
-2026-12-03 18:06:26 IST scan done: 77 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 18:08:12 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1796290668
-2026-12-03 18:08:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 18:08:16 IST fit 0.0/10 'Residential Steel Frame Design' matched=[]
 2026-12-03 18:08:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 18:08:30 IST scan done: 77 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Residential Steel Frame Design=0.0
 2026-12-03 18:10:13 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1796290789
@@ -498,3 +494,7 @@
 2026-12-03 22:10:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 22:10:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 22:10:50 IST scan done: 85 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 22:12:29 IST freelancer.in API: 22/22 queries ok, 87 unique projects since 1796305323
+2026-12-03 22:12:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 22:12:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 22:12:51 IST scan done: 87 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
