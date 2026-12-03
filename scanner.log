@@ -1,8 +1,3 @@
-2026-12-03 11:20:20 IST scan done: 58 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 11:21:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796266294
-2026-12-03 11:21:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 11:22:01 IST fit 0.0/10 'Italian Google Review Boost' matched=['website']
-2026-12-03 11:22:21 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 11:22:21 IST scan done: 59 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Italian Google Review Boost=0.0
 2026-12-03 11:23:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796266415
 2026-12-03 11:23:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-03 15:20:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 15:20:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 15:20:37 IST scan done: 73 fetched, 15 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 15:22:13 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796280708
+2026-12-03 15:22:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 15:22:14 IST fit 1.2/10 'Complete Brand Kit Refresh' matched=['ai']
+2026-12-03 15:22:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 15:22:36 IST scan done: 73 fetched, 15 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Complete Brand Kit Refresh=1.2
