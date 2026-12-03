@@ -1,8 +1,3 @@
-2026-12-03 18:58:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 18:58:31 IST scan done: 70 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 19:00:14 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796293790
-2026-12-03 19:00:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 19:00:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 19:00:31 IST scan done: 71 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 19:02:14 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796293909
 2026-12-03 19:02:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-03 23:02:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 23:02:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 23:02:50 IST scan done: 80 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 23:04:30 IST freelancer.in API: 22/22 queries ok, 84 unique projects since 1796308444
+2026-12-03 23:04:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 23:04:32 IST fit 0.0/10 'Publish Permanent Pakistani Website Backlink' matched=['website']
+2026-12-03 23:04:52 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 23:04:52 IST scan done: 84 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Publish Permanent Pakistani Website Back=0.0
