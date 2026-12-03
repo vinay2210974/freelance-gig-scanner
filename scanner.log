@@ -1,8 +1,3 @@
-2026-12-03 13:52:27 IST scan done: 79 fetched, 18 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 13:54:00 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796275415
-2026-12-03 13:54:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 13:54:29 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 13:54:29 IST scan done: 81 fetched, 19 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 13:55:59 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1796275535
 2026-12-03 13:55:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 13:56:29 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-03 17:48:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 17:48:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 17:48:25 IST scan done: 70 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 17:50:13 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796289589
+2026-12-03 17:50:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 17:50:16 IST fit 0.0/10 'Luxury Trip Itinerary PDF Design (Beutify already made pdf)' matched=[]
+2026-12-03 17:50:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 17:50:28 IST scan done: 72 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury Trip Itinerary PDF Design (Beutif=0.0
