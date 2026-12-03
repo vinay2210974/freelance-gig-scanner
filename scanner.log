@@ -1,8 +1,3 @@
-2026-12-02 22:39:32 IST freelancer.in API: 22/22 queries ok, 95 unique projects since 1796220545
-2026-12-02 22:39:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-02 22:39:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-02 22:39:49 IST scan done: 95 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-02 22:41:31 IST freelancer.in API: 22/22 queries ok, 91 unique projects since 1796220665
 2026-12-02 22:41:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-02 22:41:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-02 22:41:49 IST scan done: 91 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-03 10:39:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 10:40:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 10:40:16 IST scan done: 53 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-03 10:41:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796263894
+2026-12-03 10:41:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-03 10:42:03 IST fit 0.7/10 'Affiliate Marketers for Home Improvement' matched=['website']
+2026-12-03 10:42:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-03 10:42:14 IST scan done: 53 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affiliate Marketers for Home Improvement=0.7
