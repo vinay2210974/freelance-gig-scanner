@@ -1,7 +1,3 @@
-2026-12-03 20:42:40 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 20:42:40 IST scan done: 76 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 20:44:28 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796300042
-2026-12-03 20:44:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-03 20:44:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 20:44:41 IST scan done: 78 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 20:46:29 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1796300163
@@ -498,3 +494,7 @@
 2026-12-04 08:51:07 IST fit 0.0/10 'SaaS Support Specialist Needed' matched=[]
 2026-12-04 08:51:12 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 08:51:12 IST scan done: 37 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SaaS Support Specialist Needed=0.0
+2026-12-04 08:53:04 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1796343758
+2026-12-04 08:53:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 08:53:09 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 08:53:09 IST scan done: 36 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
