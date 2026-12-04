@@ -1,7 +1,3 @@
-2026-12-04 19:19:58 IST scan done: 67 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 19:21:40 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796381474
-2026-12-04 19:21:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 19:21:43 IST fit 1.2/10 'Commission-Based Music Sales' matched=[]
 2026-12-04 19:21:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 19:21:59 IST scan done: 66 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Music Sales=1.2
 2026-12-04 19:23:41 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796381594
@@ -498,3 +494,7 @@
 2026-12-04 23:19:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 23:19:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 23:19:51 IST scan done: 63 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 23:21:41 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796395875
+2026-12-04 23:21:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 23:21:53 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 23:21:53 IST scan done: 65 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
