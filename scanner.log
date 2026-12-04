@@ -1,7 +1,3 @@
-2026-12-04 09:23:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 09:23:04 IST fit 0.0/10 'Alibaba Supplier Vetting Assistant Needed' matched=[]
-2026-12-04 09:23:09 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 09:23:09 IST scan done: 37 fetched, 4 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Alibaba Supplier Vetting Assistant Neede=0.0
 2026-12-04 09:25:03 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796345677
 2026-12-04 09:25:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 09:25:10 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-04 13:23:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 13:23:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 13:23:33 IST scan done: 84 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 13:25:14 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1796360088
+2026-12-04 13:25:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 13:25:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 13:25:33 IST scan done: 85 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
