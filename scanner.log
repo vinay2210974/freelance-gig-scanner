@@ -1,8 +1,3 @@
-2026-12-04 10:47:14 IST scan done: 52 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 10:49:03 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796350717
-2026-12-04 10:49:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 10:49:17 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 10:49:17 IST scan done: 53 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 10:51:04 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796350837
 2026-12-04 10:51:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 10:51:16 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-04 14:47:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 14:47:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 14:47:40 IST scan done: 89 fetched, 17 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 14:49:14 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1796365128
+2026-12-04 14:49:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 14:49:15 IST fit 0.0/10 'Site Verification in Hyderabad, Telangana, India' matched=[]
+2026-12-04 14:49:41 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 14:49:41 IST scan done: 89 fetched, 17 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Hyderabad, Telangan=0.0
