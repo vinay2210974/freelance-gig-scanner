@@ -1,8 +1,3 @@
-2026-12-04 18:45:29 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 18:45:29 IST scan done: 62 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enterprise Website UI Overhaul=1.8
-2026-12-04 18:47:14 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796379408
-2026-12-04 18:47:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 18:47:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 18:47:27 IST scan done: 63 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 18:49:14 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796379529
 2026-12-04 18:49:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-04 22:47:43 IST fit 0.0/10 'Budget Education Consultancy Website' matched=['web app', 'website']
 2026-12-04 22:47:52 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 22:47:52 IST scan done: 67 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Budget Education Consultancy Website=0.0
+2026-12-04 22:49:40 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796393954
+2026-12-04 22:49:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 22:49:42 IST fit 2.5/10 'PLC Automation for High-Speed Carton Labeller' matched=['automation']
+2026-12-04 22:49:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 22:49:51 IST scan done: 67 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: PLC Automation for High-Speed Carton Lab=2.5
