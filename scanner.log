@@ -1,7 +1,3 @@
-2026-12-04 12:31:03 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796356837
-2026-12-04 12:31:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 12:31:19 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 12:31:19 IST scan done: 73 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 12:33:03 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1796356957
 2026-12-04 12:33:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 12:33:10 IST fit 0.0/10 'Pre-Employment Vetting Project - Casablanca, Morocco -- 2' matched=[]
@@ -498,3 +494,7 @@
 2026-12-04 16:31:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 16:31:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 16:31:34 IST scan done: 77 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 16:33:14 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1796371369
+2026-12-04 16:33:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 16:33:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 16:33:33 IST scan done: 76 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
