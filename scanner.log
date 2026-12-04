@@ -1,7 +1,3 @@
-2026-12-04 14:09:39 IST scan done: 91 fetched, 16 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 14:11:15 IST freelancer.in API: 22/22 queries ok, 91 unique projects since 1796362849
-2026-12-04 14:11:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 14:11:16 IST fit 4.2/10 'AI Content Creator for Pulseboard' matched=['gpt', 'website', 'automation', 'ai']
 2026-12-04 14:11:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 14:11:40 IST scan done: 91 fetched, 16 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Content Creator for Pulseboard=4.2
 2026-12-04 14:13:14 IST freelancer.in API: 22/22 queries ok, 92 unique projects since 1796362968
@@ -498,3 +494,7 @@
 2026-12-04 18:11:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 18:11:29 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 18:11:29 IST scan done: 69 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 18:13:14 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796377369
+2026-12-04 18:13:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 18:13:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 18:13:28 IST scan done: 69 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
