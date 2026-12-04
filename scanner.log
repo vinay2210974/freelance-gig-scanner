@@ -1,7 +1,3 @@
-2026-12-04 12:45:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 12:45:26 IST scan done: 77 fetched, 14 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 12:47:04 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1796357798
-2026-12-04 12:47:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 12:47:05 IST fit 1.3/10 'UE5 C++ Developer for AAA Soccer Game Project' matched=['ai']
 2026-12-04 12:47:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 12:47:24 IST scan done: 78 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UE5 C++ Developer for AAA Soccer Game Pr=1.3
@@ -498,3 +494,7 @@
 2026-12-04 16:47:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 16:47:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 16:47:33 IST scan done: 73 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 16:49:14 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796372329
+2026-12-04 16:49:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 16:49:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 16:49:31 IST scan done: 73 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
