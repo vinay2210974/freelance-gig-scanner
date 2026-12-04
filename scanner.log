@@ -1,7 +1,3 @@
-2026-12-03 20:20:14 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1796298589
-2026-12-03 20:20:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 20:20:16 IST fit 6.9/10 'AI marketing Automation System' matched=['langchain', 'openai', 'chatbot', 'python', 'automation', 'ai', 'ai integration']
-2026-12-03 20:20:32 IST pending: added 1, queue 1
 2026-12-03 20:20:32 IST webhook: drop ai-automation/marketing-Automation-System live bids 18 status active
 2026-12-03 20:20:32 IST webhook: nothing biddable after live recheck
 2026-12-03 20:20:32 IST scan done: 79 fetched, 11 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI marketing Automation System=6.9
@@ -498,3 +494,7 @@
 2026-12-04 08:27:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 08:27:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 08:27:06 IST scan done: 34 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 08:29:03 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1796342317
+2026-12-04 08:29:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 08:29:06 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 08:29:06 IST scan done: 34 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
