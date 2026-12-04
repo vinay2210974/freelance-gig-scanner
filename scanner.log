@@ -1,10 +1,3 @@
-2026-12-03 23:10:30 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1796308804
-2026-12-03 23:10:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 23:10:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-03 23:10:49 IST scan done: 81 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-03 23:12:31 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1796308925
-2026-12-03 23:12:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-03 23:12:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-03 23:12:51 IST scan done: 82 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-03 23:14:30 IST freelancer.in API: 22/22 queries ok, 83 unique projects since 1796309044
 2026-12-03 23:14:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-04 11:17:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 11:17:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 11:17:14 IST scan done: 56 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 11:19:03 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796352517
+2026-12-04 11:19:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 11:19:06 IST fit 6.9/10 'AI-Driven Retail Store Automation' matched=['chatbot', 'dashboard', 'api integration', 'api', 'website', 'automation', 'ai']
+2026-12-04 11:19:17 IST pending: added 1, queue 1
+2026-12-04 11:19:17 IST webhook: drop ai-chatbot-development/Driven-Retail-Store-Automation live bids 32 status active
+2026-12-04 11:19:17 IST webhook: nothing biddable after live recheck
+2026-12-04 11:19:17 IST scan done: 57 fetched, 8 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI-Driven Retail Store Automation=6.9
