@@ -1,7 +1,3 @@
-2026-12-04 08:03:08 IST fit 0.0/10 'Gaza Medical Student Outreach Support' matched=['website']
-2026-12-04 08:03:15 IST fit 0.7/10 'California Form 568 Correction Specialist' matched=[]
-2026-12-04 08:03:18 IST fit 0.7/10 'Aussie Tech Support Call Agent' matched=[]
-2026-12-04 08:03:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 08:03:26 IST scan done: 91 fetched, 11 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Closer Social Selling SaaS Médico -- 2=0.0, Gaza Medical Student Outreach Support=0.0, California Form 568 Correction Specialis=0.7, Aussie Tech Support Call Agent=0.7
 2026-12-04 08:05:04 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1796340877
 2026-12-04 08:05:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-04 12:03:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 12:03:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 12:03:17 IST scan done: 67 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 12:05:03 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796355277
+2026-12-04 12:05:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 12:05:18 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 12:05:18 IST scan done: 66 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
