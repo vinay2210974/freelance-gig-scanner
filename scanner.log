@@ -1,8 +1,3 @@
-2026-12-04 18:51:32 IST scan done: 64 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 18:53:14 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796379768
-2026-12-04 18:53:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 18:53:30 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 18:53:30 IST scan done: 64 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 18:55:14 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796379888
 2026-12-04 18:55:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 18:55:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-04 22:53:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 22:53:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 22:53:51 IST scan done: 67 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 22:55:41 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796394314
+2026-12-04 22:55:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 22:55:44 IST fit 2.7/10 'Recover Backend & Neon Database and order flow' matched=['dashboard', 'api']
+2026-12-04 22:55:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 22:55:55 IST scan done: 72 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recover Backend & Neon Database and orde=2.7
