@@ -1,8 +1,3 @@
-2026-12-04 19:15:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 19:15:58 IST scan done: 66 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 19:17:40 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796381234
-2026-12-04 19:17:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 19:17:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 19:17:57 IST scan done: 66 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 19:19:41 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796381355
 2026-12-04 19:19:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-04 23:15:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 23:15:53 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 23:15:53 IST scan done: 63 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-04 23:17:41 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796395634
+2026-12-04 23:17:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-04 23:17:42 IST fit 0.8/10 'Personal Assistant for Workflow Coordination' matched=[]
+2026-12-04 23:17:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-04 23:17:55 IST scan done: 63 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Personal Assistant for Workflow Coordina=0.8
