@@ -1,8 +1,3 @@
-2026-12-05 18:06:49 IST scan done: 47 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 18:08:38 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796463493
-2026-12-05 18:08:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 18:08:50 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 18:08:50 IST scan done: 47 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 18:10:39 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796463614
 2026-12-05 18:10:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 18:10:54 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-05 22:08:41 IST fit 2.3/10 'Drill Intersect Report Visualisation - More development to existing app' matched=['python']
 2026-12-05 22:08:46 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 22:08:46 IST scan done: 44 fetched, 4 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drill Intersect Report Visualisation - M=2.3
+2026-12-05 22:10:40 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796478014
+2026-12-05 22:10:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 22:10:41 IST fit 0.8/10 'PDF to Word Typing ₹50' matched=[]
+2026-12-05 22:10:46 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 22:10:46 IST scan done: 46 fetched, 4 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: PDF to Word Typing ₹50=0.8
