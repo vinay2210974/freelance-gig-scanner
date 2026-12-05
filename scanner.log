@@ -1,7 +1,3 @@
-2026-12-05 16:58:37 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 16:58:37 IST scan done: 47 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 17:00:26 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796459402
-2026-12-05 17:00:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 17:00:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 17:00:35 IST scan done: 45 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 17:02:26 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796459522
@@ -498,3 +494,7 @@
 2026-12-05 21:00:42 IST fit 0.0/10 'Support Needed For New Startup' matched=['website']
 2026-12-05 21:00:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 21:00:48 IST scan done: 54 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Support Needed For New Startup=0.0
+2026-12-05 21:02:39 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796473933
+2026-12-05 21:02:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 21:02:46 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 21:02:46 IST scan done: 53 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
