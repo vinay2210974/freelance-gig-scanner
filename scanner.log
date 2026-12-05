@@ -1,10 +1,3 @@
-2026-12-05 08:34:17 IST scan done: 27 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 08:36:15 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1796429149
-2026-12-05 08:36:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 08:36:18 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 08:36:18 IST scan done: 26 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 08:38:14 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1796429268
-2026-12-05 08:38:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 08:38:19 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 08:38:19 IST scan done: 27 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 08:40:14 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1796429389
@@ -498,3 +491,10 @@
 2026-12-05 12:36:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 12:36:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 12:36:40 IST scan done: 68 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 12:38:27 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796443683
+2026-12-05 12:38:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 12:38:30 IST fit 8.7/10 'Studying a Review Management solution and propose a similar alternative' matched=['llm', 'dashboard', 'api integration', 'api', 'react+ai', 'automation', 'ai', 'whatsapp']
+2026-12-05 12:38:44 IST pending: added 1, queue 1
+2026-12-05 12:38:44 IST webhook: drop user-experience-research/Studying-Review-Management-solution live bids 32 status active
+2026-12-05 12:38:44 IST webhook: nothing biddable after live recheck
+2026-12-05 12:38:44 IST scan done: 70 fetched, 10 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Studying a Review Management solution an=8.7
