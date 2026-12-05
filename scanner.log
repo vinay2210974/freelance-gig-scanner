@@ -1,8 +1,3 @@
-2026-12-04 22:27:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 22:27:50 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 22:27:50 IST scan done: 69 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 22:29:41 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796392755
-2026-12-04 22:29:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 22:29:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 22:29:50 IST scan done: 69 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-04 22:31:41 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796392875
@@ -498,3 +493,8 @@
 2026-12-05 10:30:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 10:30:22 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 10:30:22 IST scan done: 39 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 10:32:14 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796436109
+2026-12-05 10:32:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 10:32:16 IST fit 0.0/10 'Tamil Azhwar Biopic Animation' matched=[]
+2026-12-05 10:32:24 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 10:32:24 IST scan done: 40 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tamil Azhwar Biopic Animation=0.0
