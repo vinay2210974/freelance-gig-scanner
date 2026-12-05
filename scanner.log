@@ -1,7 +1,3 @@
-2026-12-05 11:54:45 IST scan error: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
-2026-12-05 11:56:14 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796441149
-2026-12-05 11:56:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 11:56:20 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 11:56:20 IST scan done: 55 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 11:58:14 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796441269
 2026-12-05 11:58:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-05 15:54:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 15:54:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 15:54:38 IST scan done: 52 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 15:56:27 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796455562
+2026-12-05 15:56:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 15:56:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 15:56:39 IST scan done: 52 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
