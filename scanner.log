@@ -1,8 +1,3 @@
-2026-12-05 18:24:38 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796464453
-2026-12-05 18:24:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 18:24:52 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 18:24:52 IST scan done: 52 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 18:26:39 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796464574
 2026-12-05 18:26:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 18:26:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 18:26:54 IST scan done: 51 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-05 22:24:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 22:24:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 22:24:44 IST scan done: 45 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 22:26:39 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796478974
+2026-12-05 22:26:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 22:26:41 IST fit 1.2/10 'MetaHuman photo-likeness character + outfit (UE 5.8)' matched=['ai']
+2026-12-05 22:26:46 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 22:26:46 IST scan done: 44 fetched, 4 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: MetaHuman photo-likeness character + out=1.2
