@@ -1,7 +1,3 @@
-2026-12-05 12:36:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 12:36:40 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 12:36:40 IST scan done: 68 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 12:38:27 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796443683
 2026-12-05 12:38:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 12:38:30 IST fit 8.7/10 'Studying a Review Management solution and propose a similar alternative' matched=['llm', 'dashboard', 'api integration', 'api', 'react+ai', 'automation', 'ai', 'whatsapp']
 2026-12-05 12:38:44 IST pending: added 1, queue 1
@@ -498,3 +494,7 @@
 2026-12-05 16:34:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 16:34:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 16:34:37 IST scan done: 48 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 16:36:26 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796457962
+2026-12-05 16:36:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 16:36:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 16:36:36 IST scan done: 48 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
