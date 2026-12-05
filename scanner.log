@@ -1,7 +1,3 @@
-2026-12-05 10:58:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 10:58:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 10:58:24 IST scan done: 38 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 11:00:15 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796437789
 2026-12-05 11:00:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 11:00:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 11:00:27 IST scan done: 41 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-05 14:58:28 IST fit 0.0/10 'BIM Model for Plant Upgrades' matched=[]
 2026-12-05 14:58:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 14:58:45 IST scan done: 58 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: BIM Model for Plant Upgrades=0.0
+2026-12-05 15:00:27 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796452203
+2026-12-05 15:00:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 15:00:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 15:00:44 IST scan done: 57 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
