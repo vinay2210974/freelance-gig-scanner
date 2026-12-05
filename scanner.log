@@ -1,8 +1,3 @@
-2026-12-04 22:57:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 22:57:53 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 22:57:53 IST scan done: 69 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 22:59:41 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796394555
-2026-12-04 22:59:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 22:59:43 IST fit 1.7/10 'Development Project Lead Hunter Needed -- 2' matched=['ai']
 2026-12-04 22:59:46 IST fit 0.0/10 'Weekend Architectural Rendering Rush Project' matched=[]
 2026-12-04 22:59:58 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-05 11:00:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 11:00:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 11:00:27 IST scan done: 41 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 11:02:14 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796437909
+2026-12-05 11:02:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 11:02:16 IST fit 4.0/10 'Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn' matched=['python', 'api', 'ai']
+2026-12-05 11:02:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 11:02:25 IST scan done: 40 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Đội ngũ chuyển đổi số cho nhà máy công n=4.0
