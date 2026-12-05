@@ -1,8 +1,3 @@
-2026-12-04 21:43:41 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796389995
-2026-12-04 21:43:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 21:43:55 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 21:43:55 IST scan done: 73 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 21:45:41 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796390115
 2026-12-04 21:45:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 21:45:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-04 21:45:55 IST scan done: 71 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-05 09:46:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 09:46:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 09:46:17 IST scan done: 31 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 09:48:21 IST query 'chatbot' failed: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
+2026-12-05 09:48:44 IST freelancer.in API: 21/22 queries ok, 30 unique projects since 1796433469
+2026-12-05 09:48:44 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 09:48:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 09:48:47 IST scan done: 30 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
