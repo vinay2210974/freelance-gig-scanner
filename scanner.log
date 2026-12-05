@@ -1,8 +1,3 @@
-2026-12-05 13:20:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 13:20:45 IST scan done: 64 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 13:22:27 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796446322
-2026-12-05 13:22:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 13:22:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 13:22:42 IST scan done: 64 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 13:24:26 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796446442
 2026-12-05 13:24:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-05 17:20:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 17:20:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 17:20:36 IST scan done: 47 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 17:22:27 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796460722
+2026-12-05 17:22:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 17:22:30 IST fit 1.7/10 'Orthographic Concept Artist for 3D References' matched=['ai']
+2026-12-05 17:22:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 17:22:39 IST scan done: 47 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Orthographic Concept Artist for 3D Refer=1.7
