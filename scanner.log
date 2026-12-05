@@ -1,7 +1,3 @@
-2026-12-05 08:02:42 IST scan done: 116 fetched, 14 page-checked, 6 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SE BUSCA DESARROLLADOR FULL-STACK (VIETN=0.8, Hand out flyers at NeurIPS 2026, ICC Syd=1.7, PR Specialist Required – 7 Guaranteed Ar=2.1, Hiring Freelance Tamil Content Creators =0.0, Namibia Scrap Yard Price Scout=0.0, B2B Lead-Generation Telesales Campaign=0.0
-2026-12-05 08:04:14 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1796427228
-2026-12-05 08:04:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 08:04:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 08:04:16 IST scan done: 27 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 08:06:14 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1796427348
 2026-12-05 08:06:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-05 12:04:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 12:04:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 12:04:24 IST scan done: 58 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 12:06:14 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796441749
+2026-12-05 12:06:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 12:06:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 12:06:25 IST scan done: 58 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
