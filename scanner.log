@@ -1,7 +1,3 @@
-2026-12-04 23:23:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-04 23:23:53 IST webhook: pending empty (fit_alert 5.0)
-2026-12-04 23:23:53 IST scan done: 69 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-04 23:25:40 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796396114
 2026-12-04 23:25:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-04 23:25:42 IST fit 3.5/10 'Convert PDFs to Layered Illustrator' matched=['gpt', 'ai']
 2026-12-04 23:25:54 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-05 11:26:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 11:26:23 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 11:26:23 IST scan done: 46 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-05 11:28:14 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796439469
+2026-12-05 11:28:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-05 11:28:22 IST webhook: pending empty (fit_alert 5.0)
+2026-12-05 11:28:22 IST scan done: 46 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
