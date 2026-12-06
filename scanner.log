@@ -1,7 +1,3 @@
-2026-12-06 13:35:36 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 13:35:36 IST scan done: 43 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 13:37:29 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796533623
-2026-12-06 13:37:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 13:37:32 IST fit 0.0/10 'Social Media Brand and Content Manager' matched=[]
 2026-12-06 13:37:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 13:37:39 IST scan done: 43 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Media Brand and Content Manager=0.0
@@ -498,3 +494,7 @@
 2026-12-06 17:41:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 17:41:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 17:41:55 IST scan done: 32 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 17:43:46 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1796548399
+2026-12-06 17:43:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 17:43:57 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 17:43:57 IST scan done: 33 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
