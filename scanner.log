@@ -1,8 +1,3 @@
-2026-12-06 10:41:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 10:41:23 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 10:41:23 IST scan done: 32 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 10:43:15 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1796523170
-2026-12-06 10:43:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 10:43:22 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 10:43:22 IST scan done: 33 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-06 10:45:15 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1796523291
@@ -498,3 +493,8 @@
 2026-12-06 14:43:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 14:43:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 14:43:49 IST scan done: 50 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 14:45:29 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796537703
+2026-12-06 14:45:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 14:45:31 IST fit 0.9/10 'Textbook on HEALTH / NURSING INFORMATICS AND TECHNOLOGY' matched=[]
+2026-12-06 14:45:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 14:45:49 IST scan done: 51 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Textbook on HEALTH / NURSING INFORMATICS=0.9
