@@ -1,8 +1,3 @@
-2026-12-06 13:55:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 13:55:30 IST fit 0.0/10 'Hybrid Malaysian Virtual Assistant Needed' matched=[]
-2026-12-06 13:55:41 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 13:55:41 IST scan done: 46 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hybrid Malaysian Virtual Assistant Neede=0.0
-2026-12-06 13:57:29 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796534822
 2026-12-06 13:57:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 13:57:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 13:57:40 IST scan done: 46 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-06 18:01:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 18:01:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 18:01:57 IST scan done: 36 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 18:03:46 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796549599
+2026-12-06 18:03:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 18:03:49 IST fit 2.0/10 'Remote Customer Support Agent - UK Console Repair Company (Long-term)' matched=['ai', 'whatsapp']
+2026-12-06 18:04:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 18:04:00 IST scan done: 38 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote Customer Support Agent - UK Conso=2.0
