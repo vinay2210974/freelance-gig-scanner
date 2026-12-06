@@ -1,8 +1,3 @@
-2026-12-05 23:02:46 IST pending: added 1, queue 1
-2026-12-05 23:02:46 IST webhook: flushing 1 (queue had 1)
-2026-12-05 23:02:47 IST webhook HTTP 200 (1 gig(s))
-2026-12-05 23:02:47 IST webhook flushed 1, 0 still pending
-2026-12-05 23:02:47 IST scan done: 45 fetched, 4 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Urgent Teams App & Copilot Integration=5.4
 2026-12-05 23:04:40 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796481255
 2026-12-05 23:04:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 23:04:45 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-06 11:05:29 IST fit 1.3/10 '3D Renders from AI Booth Designs' matched=['ai']
 2026-12-06 11:05:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 11:05:36 IST scan done: 33 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 3D Renders from AI Booth Designs=1.3
+2026-12-06 11:07:28 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1796524622
+2026-12-06 11:07:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 11:07:30 IST fit 0.0/10 'Nationwide SEO via Blog Content -- Should show live results' matched=['website']
+2026-12-06 11:07:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 11:07:36 IST scan done: 34 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Nationwide SEO via Blog Content -- Shoul=0.0
