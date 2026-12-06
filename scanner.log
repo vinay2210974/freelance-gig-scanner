@@ -1,7 +1,3 @@
-2026-12-06 08:03:26 IST fit 1.2/10 'AI Food Launch Reels' matched=['ai']
-2026-12-06 08:03:32 IST fit 1.9/10 'Philippines Only -Customer Success & Creator Outreach Specialist 3' matched=['dashboard']
-2026-12-06 08:03:33 IST fit 0.0/10 'Executive Personal Assistant Support' matched=[]
-2026-12-06 08:03:38 IST fit 0.0/10 'Singapore Half-Day Photo-Video Shoot' matched=[]
 2026-12-06 08:03:44 IST fit 0.3/10 'Greek Audio Recording Work' matched=[]
 2026-12-06 08:03:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 08:03:48 IST scan done: 89 fetched, 18 page-checked, 7 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: VA Needed: Create 10 Outlook Emails & 10=0.0, Acquire Clients for Jumia Seller Service=0.0, AI Food Launch Reels=1.2, Philippines Only -Customer Success & Cre=1.9, Executive Personal Assistant Support=0.0, Singapore Half-Day Photo-Video Shoot=0.0, Greek Audio Recording Work=0.3
@@ -498,3 +494,7 @@
 2026-12-06 12:01:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 12:01:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 12:01:38 IST scan done: 40 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 12:03:29 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796527982
+2026-12-06 12:03:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 12:03:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 12:03:38 IST scan done: 41 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
