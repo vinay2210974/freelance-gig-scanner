@@ -1,8 +1,3 @@
-2026-12-05 23:14:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-05 23:14:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-05 23:14:45 IST scan done: 51 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-05 23:16:40 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796481974
-2026-12-05 23:16:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-05 23:16:46 IST webhook: pending empty (fit_alert 5.0)
 2026-12-05 23:16:46 IST scan done: 48 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-05 23:18:40 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796482095
@@ -498,3 +493,8 @@
 2026-12-06 11:17:30 IST fit 0.0/10 'Recruit 600 Founding Platform Writers' matched=['website']
 2026-12-06 11:17:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 11:17:40 IST scan done: 39 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit 600 Founding Platform Writers=0.0
+2026-12-06 11:19:28 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796525342
+2026-12-06 11:19:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 11:19:30 IST fit 0.0/10 'Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients -- 2' matched=['website']
+2026-12-06 11:19:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 11:19:39 IST scan done: 42 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Client Acquisition Specialist Req=0.0
