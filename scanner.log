@@ -1,4 +1,3 @@
-2026-12-06 19:31:47 IST fit 0.0/10 'Build nRF9151 Cellular IoT TV Device' matched=['ai']
 2026-12-06 19:32:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 19:32:08 IST scan done: 51 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build nRF9151 Cellular IoT TV Device=0.0
 2026-12-06 19:33:46 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796554999
@@ -498,3 +497,4 @@
 2026-12-06 23:41:31 IST outside scan window (now 2026-12-06 23:41 IST), skipping
 2026-12-06 23:51:31 IST outside scan window (now 2026-12-06 23:51 IST), skipping
 2026-12-07 00:01:31 IST outside scan window (now 2026-12-07 00:01 IST), skipping
+2026-12-07 00:11:32 IST outside scan window (now 2026-12-07 00:11 IST), skipping
