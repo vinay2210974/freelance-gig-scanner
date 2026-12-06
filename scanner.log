@@ -1,7 +1,3 @@
-2026-12-06 08:05:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 08:05:21 IST fit 1.2/10 'Dubai-Based Sourcing & Buying Agent for Authentic Designer Perfume Wholesale' matched=[]
-2026-12-06 08:05:21 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 08:05:21 IST scan done: 34 fetched, 3 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Dubai-Based Sourcing & Buying Agent for =1.2
 2026-12-06 08:07:16 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1796513810
 2026-12-06 08:07:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 08:07:19 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-06 12:05:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 12:05:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 12:05:40 IST scan done: 41 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 12:07:28 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796528222
+2026-12-06 12:07:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 12:07:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 12:07:38 IST scan done: 41 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
