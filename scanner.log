@@ -1,8 +1,3 @@
-2026-12-06 08:33:15 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796515370
-2026-12-06 08:33:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 08:33:20 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 08:33:20 IST scan done: 30 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 08:35:16 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796515491
 2026-12-06 08:35:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 08:35:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 08:35:17 IST scan done: 30 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-06 12:31:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 12:31:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 12:31:43 IST scan done: 45 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 12:33:28 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796529782
+2026-12-06 12:33:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 12:33:30 IST fit 0.0/10 'Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients -- 3' matched=['website']
+2026-12-06 12:33:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 12:33:42 IST scan done: 45 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Client Acquisition Specialist Req=0.0
