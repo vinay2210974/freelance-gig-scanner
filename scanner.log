@@ -1,7 +1,3 @@
-2026-12-06 18:01:46 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1796549479
-2026-12-06 18:01:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 18:01:57 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 18:01:57 IST scan done: 36 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-06 18:03:46 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796549599
 2026-12-06 18:03:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 18:03:49 IST fit 2.0/10 'Remote Customer Support Agent - UK Console Repair Company (Long-term)' matched=['ai', 'whatsapp']
@@ -498,3 +494,7 @@
 2026-12-06 21:59:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 22:00:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 22:00:00 IST scan done: 58 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 22:01:46 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796563879
+2026-12-06 22:01:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 22:01:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 22:01:59 IST scan done: 56 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
