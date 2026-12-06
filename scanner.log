@@ -1,8 +1,3 @@
-2026-12-06 16:43:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 16:43:59 IST scan done: 40 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 16:45:45 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796544919
-2026-12-06 16:45:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 16:45:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 16:45:58 IST scan done: 40 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-06 16:47:46 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796545040
 2026-12-06 16:47:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-06 20:47:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 20:48:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 20:48:00 IST scan done: 47 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 20:49:46 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796559559
+2026-12-06 20:49:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 20:49:48 IST fit 2.1/10 'Meta Ads Lead Generation Test' matched=['website', 'ai']
+2026-12-06 20:50:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 20:50:02 IST scan done: 48 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Meta Ads Lead Generation Test=2.1
