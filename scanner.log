@@ -1,7 +1,3 @@
-2026-12-06 11:13:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 11:13:38 IST scan done: 35 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 11:15:28 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796525103
-2026-12-06 11:15:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 11:15:32 IST fit 0.0/10 'Pigmentation Skincare Blog Writer' matched=['website']
 2026-12-06 11:15:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 11:15:41 IST scan done: 39 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pigmentation Skincare Blog Writer=0.0
@@ -498,3 +494,7 @@
 2026-12-06 15:15:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 15:15:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 15:15:45 IST scan done: 47 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-06 15:17:29 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796539623
+2026-12-06 15:17:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-06 15:17:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-06 15:17:43 IST scan done: 46 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
