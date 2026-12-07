@@ -1,8 +1,3 @@
-2026-12-07 17:26:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 17:27:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 17:27:00 IST scan done: 64 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-07 17:28:39 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796633893
-2026-12-07 17:28:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 17:28:41 IST fit 0.0/10 'Gestionnaire ADV Freelance à Distance' matched=['whatsapp']
 2026-12-07 17:29:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 17:29:01 IST scan done: 64 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Gestionnaire ADV Freelance à Distance=0.0
@@ -498,3 +493,8 @@
 2026-12-07 21:28:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 21:29:07 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 21:29:07 IST scan done: 58 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 21:30:53 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796648428
+2026-12-07 21:30:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 21:30:56 IST fit 0.0/10 'Animate a Lettuce-Led Presentation' matched=[]
+2026-12-07 21:31:10 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 21:31:10 IST scan done: 58 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Animate a Lettuce-Led Presentation=0.0
