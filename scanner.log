@@ -1,7 +1,3 @@
-2026-12-06 21:52:05 IST scan done: 52 fetched, 11 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: iOS App Store Screenshot Set (5 Flat Moc=2.1, Revit MEP Coordination and Calculations=0.0
-2026-12-06 21:53:46 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796563399
-2026-12-06 21:53:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-06 21:54:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 21:54:00 IST scan done: 52 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-06 21:55:46 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796563520
 2026-12-06 21:55:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-07 09:58:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 09:58:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 09:58:28 IST scan done: 29 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 10:00:25 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796606998
+2026-12-07 10:00:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 10:00:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 10:00:28 IST scan done: 30 fetched, 2 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
