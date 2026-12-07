@@ -1,8 +1,3 @@
-2026-12-07 13:26:25 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796619359
-2026-12-07 13:26:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 13:26:27 IST fit 0.0/10 'Mini Bluetooth Item Tracking Chip' matched=[]
-2026-12-07 13:26:37 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 13:26:37 IST scan done: 52 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mini Bluetooth Item Tracking Chip=0.0
 2026-12-07 13:28:24 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796619478
 2026-12-07 13:28:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 13:28:34 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-07 17:26:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 17:27:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 17:27:00 IST scan done: 64 fetched, 13 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 17:28:39 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796633893
+2026-12-07 17:28:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 17:28:41 IST fit 0.0/10 'Gestionnaire ADV Freelance à Distance' matched=['whatsapp']
+2026-12-07 17:29:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 17:29:01 IST scan done: 64 fetched, 14 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Gestionnaire ADV Freelance à Distance=0.0
