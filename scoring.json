@@ -10,11 +10,13 @@
     "verified_deposit": 0.4,
     "budget_ok": 0.3,
     "hourly_min_usd": 5,
-    "fixed_min_usd": 30
+    "fixed_min_usd": 30,
+    "low_budget_fixed_usd": 50
   },
   "penalties": {
     "off_stack_title": 3.0,
-    "red_flag": 4.0
+    "red_flag": 4.0,
+    "low_budget": 1.5
   },
   "strong": {
     "rag": 2.4,

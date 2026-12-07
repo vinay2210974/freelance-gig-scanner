@@ -300,6 +300,9 @@ def keyword_score(g, cfg=None):
         s += float(bonuses.get("budget_ok", 0))
         flags.append("budget-ok")
     penalties = cfg.get("penalties") or {}
+    if typ == "fixed" and 0 < hi < float(bonuses.get("low_budget_fixed_usd", 0)):
+        s -= float(penalties.get("low_budget", 0))
+        flags.append("low budget")
     if OFF_STACK.search(title):
         s -= float(penalties.get("off_stack_title", 3))
         flags.append("off-stack title")
