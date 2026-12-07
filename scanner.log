@@ -1,7 +1,3 @@
-2026-12-07 09:20:14 IST scan done: 30 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-07 09:22:10 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796604705
-2026-12-07 09:22:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 09:22:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 09:22:15 IST scan done: 30 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-07 09:24:10 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1796604825
 2026-12-07 09:24:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-07 13:26:27 IST fit 0.0/10 'Mini Bluetooth Item Tracking Chip' matched=[]
 2026-12-07 13:26:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 13:26:37 IST scan done: 52 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mini Bluetooth Item Tracking Chip=0.0
+2026-12-07 13:28:24 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796619478
+2026-12-07 13:28:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 13:28:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 13:28:34 IST scan done: 52 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
