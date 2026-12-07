@@ -1,7 +1,3 @@
-2026-12-07 15:46:40 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796627773
-2026-12-07 15:46:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 15:46:54 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 15:46:54 IST scan done: 63 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-07 15:48:38 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1796627893
 2026-12-07 15:48:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 15:48:40 IST fit 0.0/10 'Multi-Network Test Token Software' matched=['automation']
@@ -498,3 +494,7 @@
 2026-12-07 19:46:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 19:46:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 19:46:48 IST scan done: 48 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 19:48:39 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796642294
+2026-12-07 19:48:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 19:48:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 19:48:47 IST scan done: 47 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
