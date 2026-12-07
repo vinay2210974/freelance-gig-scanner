@@ -1,7 +1,3 @@
-2026-12-06 20:22:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 20:22:03 IST scan done: 52 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 20:23:46 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796557999
-2026-12-06 20:23:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 20:24:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 20:24:04 IST scan done: 50 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-06 20:25:46 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796558119
@@ -498,3 +494,7 @@
 2026-12-07 08:24:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 08:24:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 08:24:17 IST scan done: 34 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 08:26:12 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1796601343
+2026-12-07 08:26:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 08:26:19 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 08:26:19 IST scan done: 35 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
