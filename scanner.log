@@ -1,7 +1,3 @@
-2026-12-07 08:02:26 IST fit 0.0/10 'Organic Traffic & Lead Generation Specialist for Audiobook Free Trial ($50 / 2 Weeks)' matched=[]
-2026-12-07 08:02:30 IST fit 0.0/10 'Vietnamese Voice Recording USA' matched=['prompt engineering']
-2026-12-07 08:02:32 IST fit 0.0/10 'Vietnamese Voice Recording Participants Needed' matched=['prompt engineering']
-2026-12-07 08:02:34 IST fit 0.0/10 'Czech Voice Recording Participants Needed' matched=['prompt engineering']
 2026-12-07 08:02:37 IST fit 0.0/10 'Croatian Voice Recording Participants Needed' matched=['prompt engineering']
 2026-12-07 08:02:44 IST fit 1.2/10 "High-Quality CBD Guest Posts on Niche-Relevant Authority Sites (Men's Journal, 420times, etc.)" matched=['website', 'ai']
 2026-12-07 08:02:55 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-07 12:06:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 12:06:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 12:06:36 IST scan done: 43 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 12:08:25 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796614679
+2026-12-07 12:08:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 12:08:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 12:08:34 IST scan done: 43 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
