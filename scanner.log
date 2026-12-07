@@ -1,7 +1,3 @@
-2026-12-06 21:23:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 21:23:58 IST scan done: 46 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-06 21:25:46 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796561720
-2026-12-06 21:25:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 21:25:50 IST fit 0.0/10 'Recruit 8,000 Writers for Webnovel Platform' matched=[]
 2026-12-06 21:26:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 21:26:03 IST scan done: 46 fetched, 10 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit 8,000 Writers for Webnovel Platf=0.0
@@ -498,3 +494,7 @@
 2026-12-07 09:28:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 09:28:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 09:28:14 IST scan done: 27 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 09:30:09 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1796605184
+2026-12-07 09:30:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 09:30:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 09:30:14 IST scan done: 25 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
