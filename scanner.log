@@ -1,7 +1,3 @@
-2026-12-07 19:24:41 IST fit 1.9/10 'Enhance Tableau Inventory Dashboard' matched=['dashboard']
-2026-12-07 19:24:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 19:24:49 IST scan done: 49 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enhance Tableau Inventory Dashboard=1.9
-2026-12-07 19:26:38 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796640973
 2026-12-07 19:26:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 19:26:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 19:26:45 IST scan done: 47 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-07 23:26:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 23:27:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 23:27:00 IST scan done: 64 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 23:28:53 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796655509
+2026-12-07 23:28:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 23:29:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 23:29:01 IST scan done: 63 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
