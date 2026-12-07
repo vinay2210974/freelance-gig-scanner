@@ -1,8 +1,3 @@
-2026-12-07 09:28:14 IST scan done: 27 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-07 09:30:09 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1796605184
-2026-12-07 09:30:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 09:30:14 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 09:30:14 IST scan done: 25 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-07 09:32:11 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1796605304
 2026-12-07 09:32:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 09:32:13 IST fit 0.0/10 'FinTech Business Owner | Seeking a Long-Term Business Partner in Japan' matched=['automation']
@@ -498,3 +493,8 @@
 2026-12-07 13:34:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 13:34:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 13:34:35 IST scan done: 53 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 13:36:26 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796619959
+2026-12-07 13:36:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 13:36:28 IST fit 0.0/10 'SEO Expert Needed' matched=['website', 'scraping']
+2026-12-07 13:36:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 13:36:37 IST scan done: 55 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Expert Needed=0.0
