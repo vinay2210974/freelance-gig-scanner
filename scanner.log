@@ -1,7 +1,3 @@
-2026-12-07 12:22:39 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 12:22:39 IST scan done: 49 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-07 12:24:25 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796615638
-2026-12-07 12:24:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 12:24:26 IST fit 0.0/10 'Site Verification in Kowloon, Hong Kong -- 2' matched=[]
 2026-12-07 12:24:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 12:24:38 IST scan done: 47 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Kowloon, Hong Kong =0.0
@@ -498,3 +494,7 @@
 2026-12-07 16:22:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 16:22:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 16:22:55 IST scan done: 63 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 16:24:39 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796630053
+2026-12-07 16:24:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 16:24:56 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 16:24:56 IST scan done: 64 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
