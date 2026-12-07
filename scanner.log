@@ -1,7 +1,3 @@
-2026-12-06 22:17:57 IST fit 0.0/10 'Japan FinTech Business Partnership' matched=['automation']
-2026-12-06 22:18:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-06 22:18:06 IST scan done: 56 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Japan FinTech Business Partnership=0.0
-2026-12-06 22:19:56 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796564971
 2026-12-06 22:19:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-06 22:20:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-06 22:20:03 IST scan done: 56 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-07 10:24:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 10:24:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 10:24:33 IST scan done: 33 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 10:26:24 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1796608558
+2026-12-07 10:26:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 10:26:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 10:26:32 IST scan done: 33 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
