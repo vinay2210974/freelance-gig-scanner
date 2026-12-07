@@ -1,7 +1,3 @@
-2026-12-07 16:10:56 IST scan done: 65 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-07 16:12:39 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796629333
-2026-12-07 16:12:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-07 16:12:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 16:12:56 IST scan done: 66 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-07 16:14:39 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796629453
 2026-12-07 16:14:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-07 20:12:43 IST fit 1.3/10 'Custom Hand-Painted Stratocaster Guitar | Physical Artist Required' matched=['ai']
 2026-12-07 20:12:53 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 20:12:53 IST scan done: 52 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Custom Hand-Painted Stratocaster Guitar =1.3
+2026-12-07 20:14:38 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796643853
+2026-12-07 20:14:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 20:14:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 20:14:48 IST scan done: 52 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
