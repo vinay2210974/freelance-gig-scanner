@@ -1,7 +1,3 @@
-2026-12-07 16:05:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 16:05:00 IST scan done: 65 fetched, 13 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Daily Entertainment Content Creator=0.0
-2026-12-07 16:06:38 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796628973
-2026-12-07 16:06:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 16:06:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 16:06:57 IST scan done: 67 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-07 16:08:39 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796629093
@@ -498,3 +494,7 @@
 2026-12-07 20:06:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 20:06:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 20:06:49 IST scan done: 51 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-07 20:08:39 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796643494
+2026-12-07 20:08:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-07 20:08:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-07 20:08:51 IST scan done: 51 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
