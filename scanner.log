@@ -1,8 +1,3 @@
-2026-12-08 17:23:41 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796719995
-2026-12-08 17:23:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 17:23:57 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 17:23:57 IST scan done: 64 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 17:25:41 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796720115
 2026-12-08 17:25:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 17:26:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 17:26:00 IST scan done: 65 fetched, 12 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-08 21:27:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 21:28:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 21:28:06 IST scan done: 58 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 21:29:58 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796734772
+2026-12-08 21:29:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 21:30:00 IST fit 0.0/10 'Drive Matrimony App Installs in Tamil' matched=[]
+2026-12-08 21:30:07 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 21:30:07 IST scan done: 56 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Matrimony App Installs in Tamil=0.0
