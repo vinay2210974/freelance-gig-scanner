@@ -1,7 +1,3 @@
-2026-12-08 12:07:26 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796701021
-2026-12-08 12:07:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 12:07:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 12:07:42 IST scan done: 55 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-08 12:09:26 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796701142
 2026-12-08 12:09:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 12:09:29 IST fit 0.0/10 'Email-Linked Verification Badge System' matched=['api']
@@ -498,3 +494,7 @@
 2026-12-08 16:05:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 16:05:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 16:05:57 IST scan done: 68 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 16:07:41 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796715435
+2026-12-08 16:07:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 16:07:57 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 16:07:57 IST scan done: 68 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
