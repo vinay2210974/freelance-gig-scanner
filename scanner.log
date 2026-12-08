@@ -1,7 +1,3 @@
-2026-12-07 20:40:41 IST fit 0.0/10 'Video Game IP Licensing: 11th-Century Historical Screenplay World (60 Characters + 3D Assets)' matched=['website']
-2026-12-07 20:40:53 IST webhook: pending empty (fit_alert 5.0)
-2026-12-07 20:40:53 IST scan done: 48 fetched, 9 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Video Game IP Licensing: 11th-Century Hi=0.0
-2026-12-07 20:42:40 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796645534
 2026-12-07 20:42:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-07 20:42:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-07 20:42:51 IST scan done: 47 fetched, 7 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-08 08:45:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 08:45:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 08:45:31 IST scan done: 31 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 08:47:26 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1796689021
+2026-12-08 08:47:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 08:47:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 08:47:32 IST scan done: 32 fetched, 4 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
