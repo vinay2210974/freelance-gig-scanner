@@ -1,7 +1,3 @@
-2026-12-08 18:37:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 18:37:59 IST scan done: 47 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant Needed - Check Proposa=0.0
-2026-12-08 18:39:41 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796724556
-2026-12-08 18:39:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 18:39:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 18:39:57 IST scan done: 48 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-08 18:41:41 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796724675
@@ -498,3 +494,7 @@
 2026-12-08 22:42:01 IST fit 0.0/10 'Malay Course Tester Needed -- 2' matched=['website']
 2026-12-08 22:42:09 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 22:42:09 IST scan done: 57 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Malay Course Tester Needed -- 2=0.0
+2026-12-08 22:43:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796739213
+2026-12-08 22:43:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 22:44:09 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 22:44:09 IST scan done: 57 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
