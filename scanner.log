@@ -1,7 +1,3 @@
-2026-12-08 07:10:45 IST outside scan window (now 2026-12-08 07:10 IST), skipping
-2026-12-08 07:20:45 IST outside scan window (now 2026-12-08 07:20 IST), skipping
-2026-12-08 07:30:46 IST outside scan window (now 2026-12-08 07:30 IST), skipping
-2026-12-08 07:40:45 IST outside scan window (now 2026-12-08 07:40 IST), skipping
 2026-12-08 07:50:45 IST outside scan window (now 2026-12-08 07:50 IST), skipping
 2026-12-08 08:01:11 IST freelancer.in API: 22/22 queries ok, 111 unique projects since 1796666128
 2026-12-08 08:01:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-08 11:57:28 IST fit 0.0/10 'Pre Employment Vetting, Auvergne-Rhône-Alpes France' matched=[]
 2026-12-08 11:57:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 11:57:45 IST scan done: 54 fetched, 12 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pre Employment Vetting, Auvergne-Rhône-A=0.0
+2026-12-08 11:59:26 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796700541
+2026-12-08 11:59:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 11:59:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 11:59:44 IST scan done: 55 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
