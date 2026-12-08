@@ -1,7 +1,3 @@
-2026-12-08 11:37:43 IST scan done: 53 fetched, 11 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 11:39:26 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796699342
-2026-12-08 11:39:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 11:39:29 IST fit 8.3/10 'Autonomous AI Sales Agent Platform' matched=['llm', 'openai', 'ai agent', 'voice agent', 'ai calling', 'whatsapp bot', 'python', 'automation workflow', 'dashboard', 'ai lead gen', 'api integration', 'api', 'website', 'automation', 'ai', 'whatsapp']
 2026-12-08 11:39:46 IST pending: added 1, queue 1
 2026-12-08 11:39:47 IST webhook: drop ai-automation/Autonomous-Sales-Agent-Platform live bids 20 status active
 2026-12-08 11:39:47 IST webhook: nothing biddable after live recheck
@@ -498,3 +494,7 @@
 2026-12-08 15:35:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 15:35:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 15:35:55 IST scan done: 66 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 15:37:41 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796713635
+2026-12-08 15:37:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 15:37:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 15:37:55 IST scan done: 66 fetched, 9 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
