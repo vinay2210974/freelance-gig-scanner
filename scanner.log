@@ -1,7 +1,3 @@
-2026-12-08 15:23:57 IST scan done: 61 fetched, 10 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 15:25:41 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796712915
-2026-12-08 15:25:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 15:25:50 IST fit 0.0/10 'Purchase Me a Australian Steam Gift Card in exchange for USD -- 2' matched=['api']
 2026-12-08 15:25:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 15:25:58 IST scan done: 61 fetched, 11 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Purchase Me a Australian Steam Gift Card=0.0
 2026-12-08 15:27:41 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796713035
@@ -498,3 +494,7 @@
 2026-12-08 19:29:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 19:29:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 19:29:54 IST scan done: 52 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 19:31:43 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796727676
+2026-12-08 19:31:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 19:31:56 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 19:31:56 IST scan done: 51 fetched, 8 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
