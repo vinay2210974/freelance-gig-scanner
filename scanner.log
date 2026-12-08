@@ -1,7 +1,3 @@
-2026-12-08 10:23:30 IST fit 0.4/10 'Jobs Marketplace App' matched=['dashboard', 'api']
-2026-12-08 10:23:36 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 10:23:36 IST scan done: 38 fetched, 5 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Jobs Marketplace App=0.4
-2026-12-08 10:25:26 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796694901
 2026-12-08 10:25:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 10:25:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 10:25:34 IST scan done: 38 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-08 14:21:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 14:21:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 14:21:50 IST scan done: 58 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-08 14:23:41 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796709196
+2026-12-08 14:23:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-08 14:23:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-08 14:23:49 IST scan done: 57 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
