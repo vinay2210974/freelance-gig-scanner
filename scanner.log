@@ -1,7 +1,3 @@
-2026-12-09 18:41:00 IST fit 0.0/10 'Meta quest' matched=[]
-2026-12-09 18:41:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 18:41:00 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Meta quest=0.0
-2026-12-09 18:42:58 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796811152
 2026-12-09 18:42:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 18:42:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 18:42:58 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-09 22:13:01 IST fit 1.6/10 'Social Campaign for Quality Leads' matched=['website', 'ai']
 2026-12-09 22:13:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 22:13:01 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Campaign for Quality Leads=1.6
+2026-12-09 22:14:58 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796823872
+2026-12-09 22:14:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 22:14:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 22:14:58 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
