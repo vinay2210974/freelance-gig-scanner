@@ -1,12 +1,3 @@
-2026-12-08 23:03:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 23:04:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 23:04:06 IST scan done: 56 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 23:05:59 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796740533
-2026-12-08 23:05:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 23:06:07 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 23:06:07 IST scan done: 55 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 23:07:58 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796740652
-2026-12-08 23:07:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 23:08:00 IST fit 1.6/10 'Drive Donations Through Digital Marketing' matched=['website']
 2026-12-08 23:08:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 23:08:08 IST scan done: 55 fetched, 6 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Donations Through Digital Marketin=1.6
@@ -498,3 +489,12 @@
 2026-12-09 11:10:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:10:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:10:36 IST scan done: 41 fetched, 5 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 11:12:27 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796784122
+2026-12-09 11:12:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 11:12:28 IST fit 0.0/10 'China Textile Sourcing Agent Needed' matched=[]
+2026-12-09 11:12:30 IST fit 1.6/10 'AI Tool for Promotional Reels' matched=['ai']
+2026-12-09 11:12:31 IST fit 0.0/10 'Blast WhatsApp Pelanggan Lama' matched=['whatsapp']
+2026-12-09 11:12:33 IST fit 0.0/10 'India Consumer Lead Outreach Calls' matched=[]
+2026-12-09 11:12:35 IST fit 0.0/10 'Block Puzzle Game Players Needed' matched=[]
+2026-12-09 11:12:35 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 11:12:35 IST scan done: 42 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: China Textile Sourcing Agent Needed=0.0, AI Tool for Promotional Reels=1.6, Blast WhatsApp Pelanggan Lama=0.0, India Consumer Lead Outreach Calls=0.0, Block Puzzle Game Players Needed=0.0
