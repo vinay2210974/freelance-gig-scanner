@@ -1,9 +1,3 @@
-2026-12-08 20:25:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 20:26:00 IST fit 0.0/10 'Expert Migration Assistance Needed' matched=['website']
-2026-12-08 20:26:10 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 20:26:10 IST scan done: 52 fetched, 7 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Expert Migration Assistance Needed=0.0
-2026-12-08 20:27:58 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796731052
-2026-12-08 20:27:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 20:28:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-08 20:28:08 IST scan done: 52 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-08 20:29:58 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796731172
@@ -498,3 +492,9 @@
 2026-12-09 08:32:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 08:32:29 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 08:32:29 IST scan done: 30 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 08:34:27 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1796774642
+2026-12-09 08:34:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 08:34:30 IST fit 0.0/10 'Promote Ghumoopedia Travel Social Profiles' matched=['website']
+2026-12-09 08:34:31 IST fit 0.0/10 'Edit Engaging Celebrity Documentaries' matched=[]
+2026-12-09 08:34:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 08:34:33 IST scan done: 32 fetched, 3 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Promote Ghumoopedia Travel Social Profil=0.0, Edit Engaging Celebrity Documentaries=0.0
