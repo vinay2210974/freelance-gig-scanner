@@ -1,7 +1,3 @@
-2026-12-08 20:23:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 20:24:08 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 20:24:08 IST scan done: 50 fetched, 6 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-08 20:25:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796730933
 2026-12-08 20:25:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-08 20:26:00 IST fit 0.0/10 'Expert Migration Assistance Needed' matched=['website']
 2026-12-08 20:26:10 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-09 08:30:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 08:30:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 08:30:30 IST scan done: 30 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 08:32:28 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796774523
+2026-12-09 08:32:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 08:32:29 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 08:32:29 IST scan done: 30 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
