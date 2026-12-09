@@ -1,7 +1,3 @@
-2026-12-09 11:12:28 IST fit 0.0/10 'China Textile Sourcing Agent Needed' matched=[]
-2026-12-09 11:12:30 IST fit 1.6/10 'AI Tool for Promotional Reels' matched=['ai']
-2026-12-09 11:12:31 IST fit 0.0/10 'Blast WhatsApp Pelanggan Lama' matched=['whatsapp']
-2026-12-09 11:12:33 IST fit 0.0/10 'India Consumer Lead Outreach Calls' matched=[]
 2026-12-09 11:12:35 IST fit 0.0/10 'Block Puzzle Game Players Needed' matched=[]
 2026-12-09 11:12:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:12:35 IST scan done: 42 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: China Textile Sourcing Agent Needed=0.0, AI Tool for Promotional Reels=1.6, Blast WhatsApp Pelanggan Lama=0.0, India Consumer Lead Outreach Calls=0.0, Block Puzzle Game Players Needed=0.0
@@ -498,3 +494,7 @@
 2026-12-09 14:50:44 IST fit 0.0/10 'Product Service Article Writer Needed' matched=['website']
 2026-12-09 14:50:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 14:50:44 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Product Service Article Writer Needed=0.0
+2026-12-09 14:52:42 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796797336
+2026-12-09 14:52:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 14:52:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 14:52:42 IST scan done: 64 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
