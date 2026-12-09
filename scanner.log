@@ -1,8 +1,3 @@
-2026-12-09 14:30:43 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 14:30:43 IST scan done: 67 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Improve Excel Records Management=0.0
-2026-12-09 14:32:41 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796796136
-2026-12-09 14:32:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 14:32:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 14:32:41 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 14:34:42 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796796255
 2026-12-09 14:34:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-09 18:18:43 IST fit 0.0/10 'Build a Simple Business Websithnvvbbce' matched=['website']
 2026-12-09 18:18:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 18:18:43 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build a Simple Business Websithnvvbbce=0.0
+2026-12-09 18:20:42 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796809815
+2026-12-09 18:20:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 18:20:43 IST fit 1.4/10 'Create an Inspiring Kindness Video' matched=['ai']
+2026-12-09 18:20:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 18:20:43 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create an Inspiring Kindness Video=1.4
