@@ -1,8 +1,3 @@
-2026-12-09 17:26:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 17:26:42 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 17:28:57 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796806695
-2026-12-09 17:28:57 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 17:28:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 17:28:57 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 17:30:42 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796806816
 2026-12-09 17:30:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-09 21:05:01 IST fit 0.0/10 'Migrate lovable App to VPS, No DOCKER usage and easy to download, change and upload on VPS' matched=['python', 'website']
 2026-12-09 21:05:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 21:05:01 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Migrate lovable App to VPS, No DOCKER us=0.0
+2026-12-09 21:06:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796819793
+2026-12-09 21:06:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 21:07:01 IST fit 0.0/10 'Migrate lovable App to VPS, No DOCKER usage and easy to download, change and upload on VPS' matched=['python', 'website']
+2026-12-09 21:07:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 21:07:01 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Migrate lovable App to VPS, No DOCKER us=0.0
