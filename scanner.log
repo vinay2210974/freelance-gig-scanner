@@ -1,12 +1,3 @@
-2026-12-09 08:48:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 08:48:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 08:48:32 IST scan done: 33 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 08:50:26 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1796775602
-2026-12-09 08:50:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 08:50:28 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 08:50:28 IST scan done: 32 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 08:52:28 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1796775723
-2026-12-09 08:52:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 08:52:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 08:52:30 IST scan done: 32 fetched, 1 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 08:54:27 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1796775842
@@ -498,3 +489,12 @@
 2026-12-09 12:40:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 12:40:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 12:40:27 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 12:42:27 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796789523
+2026-12-09 12:42:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 12:42:29 IST fit 6.7/10 'Tamil-Speaking Startup Personal Assistant' matched=['genai', 'ai agent', 'ai']
+2026-12-09 12:42:31 IST fit 1.6/10 'Media Research Paper on AI' matched=['ai']
+2026-12-09 12:42:31 IST pending: added 1, queue 1
+2026-12-09 12:42:31 IST webhook: flushing 1 (queue had 1)
+2026-12-09 12:42:32 IST webhook HTTP 200 (1 gig(s))
+2026-12-09 12:42:32 IST webhook flushed 1, 0 still pending
+2026-12-09 12:42:32 IST scan done: 53 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Tamil-Speaking Startup Personal Assistan=6.7, Media Research Paper on AI=1.6
