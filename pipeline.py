@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Vinay's freelance gig pipeline (GitHub Actions / local --once).
 
-fetch (Freelancer India public API) -> hard filters (payment verified,
-<=15 bids, keywords, budget, skip-title list) -> dedupe -> fit score
+fetch (Freelancer India public API) -> hard filters (up to 40 bids,
+payment verification optional since 9 Dec 2026, keywords, budget, skip-title list) -> dedupe -> fit score
 0-10 from scoring.json (title matches weigh more than description) ->
 gigs at or above fit_alert go to shortlist.jsonl + drafts/<id>.md
 (bid draft, not committed). Each scan POSTs qualifying gigs immediately
@@ -41,8 +41,8 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.3
 API = "https://www.freelancer.in/api/projects/0.1/projects/active/"
 SITE = "https://www.freelancer.in/projects/"
 QUERIES = ['ai', 'llm', 'chatbot', 'automation', 'agent', 'voice', 'speech', 'data', 'intelligence', 'workflow', 'python', 'n8n', 'chatgpt', 'api', 'whatsapp', 'email', 'website', 'webapp', 'app', "lead generation", "ai calling", "voice agent"]
-MAX_BIDS = int(os.environ.get("MAX_BIDS", "16"))
-LIVE_MAX_BIDS = int(os.environ.get("LIVE_MAX_BIDS", "15"))
+MAX_BIDS = int(os.environ.get("MAX_BIDS", "41"))  # skip when bids >= MAX_BIDS, so 41 allows up to 40 bids
+LIVE_MAX_BIDS = int(os.environ.get("LIVE_MAX_BIDS", "40"))  # live recheck drops when bids > LIVE_MAX_BIDS
 MIN_HOURLY = float(os.environ.get("MIN_HOURLY", "5"))
 MIN_FIXED = float(os.environ.get("MIN_FIXED", "0"))
 WORTH = float(os.environ.get("WORTH", "0"))
@@ -621,11 +621,8 @@ def scan():
         checked += 1
         ci = client_info(p["seo_url"])
         time.sleep(1.5)
-        if not ci or not ci["pv"]:
-            # clients often verify payment shortly after posting; retry for 3h
-            if now - p.get("time_submitted", 0) > 10800:
-                seen.add(str(pid))
-            continue
+        # 9 Dec 2026: payment verification is no longer a hard filter; it is recorded only.
+        ci = ci or {}
         seen.add(str(pid))
         cur = p["currency"]["code"]
         b = p.get("budget") or {}
@@ -634,9 +631,9 @@ def scan():
              "type": p.get("type"), "budget": f"{b.get('minimum') or ''}-{b.get('maximum') or ''} {cur}{unit}",
              "budget_usd": f"${lo:.0f}-${hi:.0f}{unit}", "_usd": (lo, hi),
              "posted_ist": datetime.datetime.fromtimestamp(p["time_submitted"], IST).strftime("%Y-%m-%d %H:%M"),
-             "found_at": now_ist().strftime("%Y-%m-%d %H:%M"), "payment_verified": True,
-             "deposit_made": ci["deposit"], "client_rating": ci["rating"], "client_reviews": ci["reviews"],
-             "client_country": ci["country"], "skills": skills, "description": desc}
+             "found_at": now_ist().strftime("%Y-%m-%d %H:%M"), "payment_verified": bool(ci.get("pv")),
+             "deposit_made": bool(ci.get("deposit")), "client_rating": ci.get("rating"), "client_reviews": ci.get("reviews"),
+             "client_country": ci.get("country", ""), "skills": skills, "description": desc}
         sc = keyword_score(g, cfg)
         g.update({k: sc[k] for k in ("fit_score", "worth_trying", "reason", "scorer", "matched")})
         log(f"fit {g['fit_score']}/10 {g['title']!r} matched={g['matched']}")
@@ -667,7 +664,7 @@ def scan():
             rec["draft_path"] = os.path.relpath(rec["draft_path"], BASE)
         with open(SHORTLIST, "a") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-        body = (f"Fit {g['fit_score']}/10 | {g['budget_usd']} ({g['budget']}) | {g['bids']} bids | payment verified"
+        body = (f"Fit {g['fit_score']}/10 | {g['budget_usd']} ({g['budget']}) | {g['bids']} bids | {'payment verified' if g['payment_verified'] else 'payment not verified'}"
                 f"{' + deposit' if g['deposit_made'] else ''} | {g['client_country']} {g['client_rating']}★ "
                 f"({g['client_reviews']} reviews) | posted {g['posted_ist']} IST\n{g['reason']}")
         if direct and ntfy:
