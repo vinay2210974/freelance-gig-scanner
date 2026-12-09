@@ -1,11 +1,3 @@
-2026-12-09 17:44:46 IST webhook HTTP 200 (1 gig(s))
-2026-12-09 17:44:46 IST webhook flushed 1, 0 still pending
-2026-12-09 17:44:46 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Comprehensive AI Adoption Strategy=8.3, Onsite Document Verification Selangor=0.0
-2026-12-09 17:46:41 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796807775
-2026-12-09 17:46:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 17:46:43 IST fit 0.0/10 'Nigerian and Kenya Influencers needed for Website Traffic' matched=['website']
-2026-12-09 17:46:43 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 17:46:43 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Nigerian and Kenya Influencers needed fo=0.0
 2026-12-09 17:48:42 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796807896
 2026-12-09 17:48:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 17:48:44 IST fit 2.0/10 'B2B Sales & Business Development – AI SaaS Product' matched=['ai']
@@ -498,3 +490,11 @@
 2026-12-09 21:25:00 IST fit 0.0/10 'Atención al Cliente Multicanal' matched=['chatbot', 'whatsapp']
 2026-12-09 21:25:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 21:25:00 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Atención al Cliente Multicanal=0.0
+2026-12-09 21:26:59 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796820992
+2026-12-09 21:26:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 21:27:00 IST fit 6.0/10 'IICS CAI Chatbot Developer' matched=['chatbot', 'automation workflow', 'api integration', 'api', 'automation', 'ai', 'ai integration']
+2026-12-09 21:27:00 IST pending: added 1, queue 1
+2026-12-09 21:27:01 IST webhook: flushing 1 (queue had 1)
+2026-12-09 21:27:01 IST webhook HTTP 200 (1 gig(s))
+2026-12-09 21:27:01 IST webhook flushed 1, 0 still pending
+2026-12-09 21:27:01 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: IICS CAI Chatbot Developer=6.0
