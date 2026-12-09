@@ -1,7 +1,3 @@
-2026-12-09 14:56:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 14:56:42 IST fit 1.2/10 'Hong Kong Client Representative Needed' matched=[]
-2026-12-09 14:56:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 14:56:42 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hong Kong Client Representative Needed=1.2
 2026-12-09 14:58:42 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796797696
 2026-12-09 14:58:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 14:58:44 IST fit 0.8/10 'Complete JD Edwards FTA Integration' matched=['api integration', 'api']
@@ -498,3 +494,7 @@
 2026-12-09 18:42:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 18:42:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 18:42:58 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 18:44:58 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796811272
+2026-12-09 18:44:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 18:44:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 18:44:58 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
