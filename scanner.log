@@ -1,7 +1,3 @@
-2026-12-09 08:02:28 IST freelancer.in API: 22/22 queries ok, 97 unique projects since 1796752473
-2026-12-09 08:02:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 08:02:32 IST fit 0.7/10 'Taxi Dispatcher for Booking Calls Billingual Spanish' matched=[]
-2026-12-09 08:02:34 IST fit 0.0/10 'On-Site Verification in Santa Maria' matched=[]
 2026-12-09 08:02:44 IST fit 1.2/10 'CDMX y Zona Metropolitana - Evaluación telefónica de atención y servicio -- 91404' matched=[]
 2026-12-09 08:02:46 IST fit 2.1/10 'Real-Person UGC Startup Video Ads' matched=['website', 'ai']
 2026-12-09 08:02:47 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-09 11:54:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:54:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:54:27 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 11:56:28 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796786762
+2026-12-09 11:56:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 11:56:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 11:56:28 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
