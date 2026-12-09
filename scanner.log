@@ -1,8 +1,3 @@
-2026-12-09 13:56:44 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 13:56:44 IST scan done: 75 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Java Interview Mentor for 30-Day Prep=1.6
-2026-12-09 13:58:41 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796794095
-2026-12-09 13:58:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 13:58:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 13:58:41 IST scan done: 75 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 14:00:42 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796794216
 2026-12-09 14:00:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-09 17:46:43 IST fit 0.0/10 'Nigerian and Kenya Influencers needed for Website Traffic' matched=['website']
 2026-12-09 17:46:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 17:46:43 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Nigerian and Kenya Influencers needed fo=0.0
+2026-12-09 17:48:42 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796807896
+2026-12-09 17:48:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 17:48:44 IST fit 2.0/10 'B2B Sales & Business Development – AI SaaS Product' matched=['ai']
+2026-12-09 17:48:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 17:48:44 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Sales & Business Development – AI Sa=2.0
