@@ -1,7 +1,3 @@
-2026-12-09 11:48:29 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 11:48:29 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Portable Sensor Monitoring System Design=0.0
-2026-12-09 11:50:26 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796786402
-2026-12-09 11:50:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:50:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:50:26 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 11:52:27 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796786522
@@ -498,3 +494,7 @@
 2026-12-09 15:30:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 15:30:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 15:30:42 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 15:32:41 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796799735
+2026-12-09 15:32:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 15:32:41 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 15:32:41 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
