@@ -1,7 +1,3 @@
-2026-12-09 18:02:41 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1796808736
-2026-12-09 18:02:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 18:02:41 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 18:02:41 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 18:04:41 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796808855
 2026-12-09 18:04:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 18:04:41 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-09 21:41:00 IST fit 4.4/10 'Manual Copy-Paste & AI Formatting: 34,000 Italian Journalists from RocketReach (NO Bulk Export)' matched=['gpt', 'automation', 'ai']
 2026-12-09 21:41:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 21:41:00 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Manual Copy-Paste & AI Formatting: 34,00=4.4
+2026-12-09 21:42:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796821953
+2026-12-09 21:42:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 21:42:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 21:42:59 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
