@@ -1,8 +1,3 @@
-2026-12-08 23:29:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-08 23:30:02 IST fit 2.0/10 'Create Startup Real Person UGC Video Ads ( No AI Video ' matched=['ai']
-2026-12-08 23:30:11 IST webhook: pending empty (fit_alert 5.0)
-2026-12-08 23:30:11 IST scan done: 57 fetched, 8 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Startup Real Person UGC Video Ads=2.0
-2026-12-08 23:31:33 IST outside scan window (now 2026-12-08 23:31 IST), skipping
 2026-12-08 23:41:32 IST outside scan window (now 2026-12-08 23:41 IST), skipping
 2026-12-08 23:51:33 IST outside scan window (now 2026-12-08 23:51 IST), skipping
 2026-12-09 00:01:32 IST outside scan window (now 2026-12-09 00:01 IST), skipping
@@ -498,3 +493,8 @@
 2026-12-09 11:30:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:30:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:30:27 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 11:32:27 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796785323
+2026-12-09 11:32:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 11:32:29 IST fit 0.6/10 'AI Facial Dataset Collection Agents' matched=['ai', 'whatsapp']
+2026-12-09 11:32:29 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 11:32:29 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Facial Dataset Collection Agents=0.6
