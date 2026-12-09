@@ -1,9 +1,3 @@
-2026-12-09 02:31:46 IST outside scan window (now 2026-12-09 02:31 IST), skipping
-2026-12-09 02:41:46 IST outside scan window (now 2026-12-09 02:41 IST), skipping
-2026-12-09 02:51:46 IST outside scan window (now 2026-12-09 02:51 IST), skipping
-2026-12-09 03:01:47 IST outside scan window (now 2026-12-09 03:01 IST), skipping
-2026-12-09 03:11:46 IST outside scan window (now 2026-12-09 03:11 IST), skipping
-2026-12-09 03:21:47 IST outside scan window (now 2026-12-09 03:21 IST), skipping
 2026-12-09 03:31:46 IST outside scan window (now 2026-12-09 03:31 IST), skipping
 2026-12-09 03:41:47 IST outside scan window (now 2026-12-09 03:41 IST), skipping
 2026-12-09 03:51:46 IST outside scan window (now 2026-12-09 03:51 IST), skipping
@@ -498,3 +492,9 @@
 2026-12-09 11:40:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:40:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:40:28 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 11:42:27 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796785923
+2026-12-09 11:42:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 11:42:29 IST fit 1.3/10 'Electrician Needed in USA – Paid POV Video Recording' matched=['ai']
+2026-12-09 11:42:30 IST fit 1.3/10 'Wikipedia editor needed: write and submit a biography of a business executive' matched=['ai']
+2026-12-09 11:42:30 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 11:42:30 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Electrician Needed in USA – Paid POV Vid=1.3, Wikipedia editor needed: write and submi=1.3
