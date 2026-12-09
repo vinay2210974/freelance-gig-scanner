@@ -1,8 +1,3 @@
-2026-12-09 11:26:30 IST fit 1.2/10 'Redraw Six Electrical Schematics' matched=[]
-2026-12-09 11:26:32 IST fit 1.9/10 'M1: Verify 50 Leads by Phone' matched=['gpt', 'website']
-2026-12-09 11:26:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 11:26:32 IST scan done: 46 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Redraw Six Electrical Schematics=1.2, M1: Verify 50 Leads by Phone=1.9
-2026-12-09 11:28:26 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796785082
 2026-12-09 11:28:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:28:28 IST fit 5.7/10 'Business Development / Lead Generation Partner – Web & Mobile App Development (30% Commission)' matched=['dashboard', 'api integration', 'api', 'web app', 'website']
 2026-12-09 11:28:28 IST pending: added 1, queue 1
@@ -498,3 +493,8 @@
 2026-12-09 15:06:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 15:06:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 15:06:41 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 15:08:42 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1796798296
+2026-12-09 15:08:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 15:08:44 IST fit 0.0/10 'Instagram and YouTube Content Posting' matched=[]
+2026-12-09 15:08:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 15:08:44 IST scan done: 67 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram and YouTube Content Posting=0.0
