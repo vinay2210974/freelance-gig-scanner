@@ -1,8 +1,3 @@
-2026-12-09 09:36:30 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1796778362
-2026-12-09 09:36:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 09:36:35 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 09:36:35 IST scan done: 31 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 09:38:28 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1796778483
 2026-12-09 09:38:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 09:38:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 09:38:33 IST scan done: 30 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-09 13:22:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 13:22:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 13:22:42 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 13:24:42 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796792056
+2026-12-09 13:24:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 13:24:43 IST fit 0.8/10 'Pattaya Bilingual OSINT Background Check' matched=[]
+2026-12-09 13:24:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 13:24:43 IST scan done: 68 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pattaya Bilingual OSINT Background Check=0.8
