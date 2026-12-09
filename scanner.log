@@ -1,7 +1,3 @@
-2026-12-09 19:18:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 19:19:00 IST fit 4.5/10 'Build Two LearnWorlds Certification Courses' matched=['automation workflow', 'automation', 'ai']
-2026-12-09 19:19:02 IST fit 1.2/10 'Build Kabaddi Live Score App' matched=['api integration', 'api', 'website']
-2026-12-09 19:19:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 19:19:02 IST scan done: 62 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Two LearnWorlds Certification Cour=4.5, Build Kabaddi Live Score App=1.2
 2026-12-09 19:20:59 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1796813433
 2026-12-09 19:20:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-09 22:49:02 IST fit 0.0/10 'WhatsApp Shop Chat Support' matched=['whatsapp']
 2026-12-09 22:49:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 22:49:02 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Product Ad Image Prompt=3.3, WhatsApp Shop Chat Support=0.0
+2026-12-09 22:50:59 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796826033
+2026-12-09 22:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 22:50:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 22:50:59 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
