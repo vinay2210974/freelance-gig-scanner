@@ -1,8 +1,3 @@
-2026-12-09 13:00:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 13:00:41 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 13:00:41 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 13:02:42 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796790736
-2026-12-09 13:02:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 13:02:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 13:02:42 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 13:04:41 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796790856
@@ -498,3 +493,8 @@
 2026-12-09 16:46:42 IST fit 3.2/10 'US Studio Partners Required – Multilingual Lip Sync Video Collection' matched=['machine learning', 'ai']
 2026-12-09 16:46:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 16:46:43 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Studio Partners Required – Multilingu=3.2
+2026-12-09 16:48:42 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796804296
+2026-12-09 16:48:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 16:48:43 IST fit 1.1/10 'AI Operations Reports Assistant' matched=['ai']
+2026-12-09 16:48:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 16:48:43 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Operations Reports Assistant=1.1
