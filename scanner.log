@@ -1,7 +1,3 @@
-2026-12-09 11:06:34 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 11:06:34 IST scan done: 38 fetched, 3 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 11:08:27 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796783882
-2026-12-09 11:08:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 11:08:28 IST fit 0.0/10 'Onsite Document Verification in Bukidnon' matched=[]
 2026-12-09 11:08:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 11:08:34 IST scan done: 39 fetched, 4 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Onsite Document Verification in Bukidnon=0.0
@@ -498,3 +494,7 @@
 2026-12-09 14:44:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 14:44:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 14:44:41 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 14:46:41 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796796975
+2026-12-09 14:46:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 14:46:41 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 14:46:41 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
