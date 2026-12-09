@@ -1,8 +1,3 @@
-2026-12-09 19:44:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 19:44:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 19:44:59 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 19:46:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796814993
-2026-12-09 19:46:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 19:47:01 IST fit 0.0/10 'Social Media Manager & Content Strategist – Healthcare Tech Startup | Organic Growth & Customer Acquisition' matched=['website']
 2026-12-09 19:47:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 19:47:01 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Media Manager & Content Strategis=0.0
@@ -498,3 +493,8 @@
 2026-12-09 23:16:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 23:16:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 23:16:59 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 23:18:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796827713
+2026-12-09 23:18:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 23:19:01 IST fit 0.0/10 'Outdoor Hamburger Cookout Content' matched=['website']
+2026-12-09 23:19:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 23:19:01 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Outdoor Hamburger Cookout Content=0.0
