@@ -1,8 +1,3 @@
-2026-12-09 18:16:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 18:16:42 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 18:18:40 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796809695
-2026-12-09 18:18:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 18:18:43 IST fit 0.0/10 'Build a Simple Business Websithnvvbbce' matched=['website']
 2026-12-09 18:18:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 18:18:43 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build a Simple Business Websithnvvbbce=0.0
 2026-12-09 18:20:42 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796809815
@@ -498,3 +493,8 @@
 2026-12-09 21:56:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 21:56:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 21:56:59 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-09 21:58:58 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796822912
+2026-12-09 21:58:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-09 21:59:00 IST fit 0.0/10 'Accurate PDF to Excel Conversion' matched=[]
+2026-12-09 21:59:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-09 21:59:00 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Accurate PDF to Excel Conversion=0.0
