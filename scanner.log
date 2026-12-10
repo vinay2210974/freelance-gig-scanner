@@ -1,8 +1,3 @@
-2026-12-10 08:35:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 08:37:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796861226
-2026-12-10 08:37:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 08:37:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 08:37:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 08:39:31 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796861346
 2026-12-10 08:39:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 08:39:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-10 12:21:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 12:21:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:21:49 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 12:23:49 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796874804
+2026-12-10 12:23:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 12:23:51 IST fit 4.7/10 'AI Promotional Reel Generator' matched=['automation workflow', 'automation', 'ai']
+2026-12-10 12:23:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 12:23:51 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Promotional Reel Generator=4.7
