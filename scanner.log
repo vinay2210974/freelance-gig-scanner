@@ -1,9 +1,3 @@
-2026-12-10 09:47:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 09:47:32 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant for Appointment Bookin=0.0
-2026-12-10 09:49:31 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796865546
-2026-12-10 09:49:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 09:49:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 09:49:31 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 09:51:32 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796865667
 2026-12-10 09:51:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 09:51:32 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-10 13:25:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 13:25:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 13:25:49 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 13:27:49 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796878644
+2026-12-10 13:27:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 13:27:51 IST fit 1.3/10 'Storyboard Artist Needed for Action-Comedy Comic/Script' matched=['ai']
+2026-12-10 13:27:52 IST fit 0.0/10 'Custom Photo Album Design Website' matched=['website']
+2026-12-10 13:27:52 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 13:27:52 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Storyboard Artist Needed for Action-Come=1.3, Custom Photo Album Design Website=0.0
