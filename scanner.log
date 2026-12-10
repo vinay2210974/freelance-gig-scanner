@@ -1,7 +1,3 @@
-2026-12-10 16:39:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 16:39:49 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 16:41:49 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796890283
-2026-12-10 16:41:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 16:41:50 IST fit 7.8/10 'AI Training for Office Automation' matched=['gpt', 'chatbot', 'automation workflow', 'automation', 'ai', 'ai integration', 'prompt engineering']
 2026-12-10 16:41:50 IST pending: added 1, queue 1
 2026-12-10 16:41:50 IST webhook: holding 1 pending, 10m gap, next in ~0 min
@@ -498,3 +494,7 @@
 2026-12-10 20:28:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 20:28:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 20:28:02 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 20:30:02 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796903978
+2026-12-10 20:30:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 20:30:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 20:30:02 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
