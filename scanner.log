@@ -1,7 +1,3 @@
-2026-12-09 21:52:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796822553
-2026-12-09 21:52:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 21:52:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 21:52:59 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 21:54:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796822673
 2026-12-09 21:54:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 21:55:01 IST fit 0.0/10 'Mixed-Use Architectural Design and Visualization' matched=[]
@@ -498,3 +494,7 @@
 2026-12-10 09:17:32 IST fit 0.0/10 'Google Play testers: 12-15 real devices (TV with Play Store + phones), 14 days, NO emulators -- 2' matched=[]
 2026-12-10 09:17:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 09:17:32 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play testers: 12-15 real devices =0.0
+2026-12-10 09:19:31 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796863746
+2026-12-10 09:19:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 09:19:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 09:19:31 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
