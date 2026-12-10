@@ -1,7 +1,3 @@
-2026-12-10 09:59:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 09:59:32 IST fit 3.0/10 'Free Fire solo Tournament' matched=['dashboard', 'website', 'ai']
-2026-12-10 09:59:34 IST fit 0.8/10 'AI Video Cuts For Social Media - 09/12/2026 23:16 EST' matched=['automation', 'ai']
-2026-12-10 09:59:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 09:59:34 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Free Fire solo Tournament=3.0, AI Video Cuts For Social Media - 09/12/2=0.8
 2026-12-10 10:01:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796866267
 2026-12-10 10:01:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-10 13:33:53 IST fit 0.0/10 'Instagram Lead Research' matched=[]
 2026-12-10 13:33:53 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 13:33:53 IST scan done: 62 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: IT Brochure Design & Website Copy=0.9, Instagram Lead Research=0.0
+2026-12-10 13:35:49 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1796879124
+2026-12-10 13:35:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 13:35:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 13:35:49 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
