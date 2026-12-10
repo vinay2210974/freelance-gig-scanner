@@ -1,8 +1,3 @@
-2026-12-10 10:39:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796868546
-2026-12-10 10:39:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 10:39:32 IST fit 1.3/10 'Wedding Video Person Removal VFX' matched=['ai']
-2026-12-10 10:39:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 10:39:32 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Wedding Video Person Removal VFX=1.3
 2026-12-10 10:41:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796868666
 2026-12-10 10:41:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 10:41:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-10 14:09:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 14:09:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 14:09:49 IST scan done: 67 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 14:11:49 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796881283
+2026-12-10 14:11:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 14:11:51 IST fit 0.0/10 'Sales Interns Required – Work from Home | India Only' matched=[]
+2026-12-10 14:11:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 14:11:51 IST scan done: 70 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales Interns Required – Work from Home =0.0
