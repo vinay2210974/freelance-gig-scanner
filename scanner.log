@@ -1,8 +1,3 @@
-2026-12-09 20:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:48:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:48:59 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:50:59 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796818833
-2026-12-09 20:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 20:50:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 20:50:59 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 20:52:58 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796818952
@@ -498,3 +493,8 @@
 2026-12-10 08:13:32 IST fit 0.0/10 'Google Ads for Consignment Sale' matched=['website']
 2026-12-10 08:13:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:13:32 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Ads for Consignment Sale=0.0
+2026-12-10 08:15:31 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1796859906
+2026-12-10 08:15:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 08:15:33 IST fit 0.0/10 'AI Dessert Cooking Videos -- 2' matched=['ai']
+2026-12-10 08:15:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 08:15:33 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Dessert Cooking Videos -- 2=0.0
