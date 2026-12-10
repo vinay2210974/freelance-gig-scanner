@@ -1,7 +1,3 @@
-2026-12-10 12:13:51 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Optimize Google Ads for Leads=0.0
-2026-12-10 12:15:49 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796874323
-2026-12-10 12:15:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 12:15:50 IST fit 1.3/10 'Electrician Needed in USA – Paid POV Video Recording' matched=['ai']
 2026-12-10 12:15:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:15:50 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Electrician Needed in USA – Paid POV Vid=1.3
 2026-12-10 12:17:49 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796874443
@@ -498,3 +494,7 @@
 2026-12-10 15:45:54 IST fit 3.3/10 'Python, HTML Web Development -- 2' matched=['python', 'website']
 2026-12-10 15:45:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 15:45:54 IST scan done: 66 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: E-commerce Apparel Store Website=0.0, E-commerce Apparel Store Website -- 2=0.0, Python, HTML Web Development -- 2=3.3
+2026-12-10 15:47:49 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796887044
+2026-12-10 15:47:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 15:47:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 15:47:49 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
