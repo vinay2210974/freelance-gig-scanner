@@ -1,8 +1,3 @@
-2026-12-10 14:45:52 IST scan done: 72 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Party Ticketing Website Development=0.0, Party Ticketing Website Development -- 2=0.0
-2026-12-10 14:47:49 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796883443
-2026-12-10 14:47:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 14:47:49 IST pending: added 0, queue 1
-2026-12-10 14:47:49 IST webhook: holding 1 pending, 10m gap, next in ~0 min
 2026-12-10 14:47:49 IST scan done: 72 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 14:49:49 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796883563
 2026-12-10 14:49:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-10 18:34:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 18:34:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 18:34:01 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 18:36:00 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796897136
+2026-12-10 18:36:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 18:36:03 IST fit 0.0/10 'Monthly Authority Backlink Building' matched=['website']
+2026-12-10 18:36:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 18:36:03 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Monthly Authority Backlink Building=0.0
