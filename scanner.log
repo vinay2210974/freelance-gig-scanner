@@ -1,7 +1,3 @@
-2026-12-09 22:13:01 IST fit 1.6/10 'Social Campaign for Quality Leads' matched=['website', 'ai']
-2026-12-09 22:13:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 22:13:01 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Campaign for Quality Leads=1.6
-2026-12-09 22:14:58 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796823872
 2026-12-09 22:14:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 22:14:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 22:14:58 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-10 09:47:32 IST fit 0.0/10 'Virtual Assistant for Appointment Booking' matched=['website']
 2026-12-10 09:47:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 09:47:32 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant for Appointment Bookin=0.0
+2026-12-10 09:49:31 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796865546
+2026-12-10 09:49:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 09:49:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 09:49:31 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
