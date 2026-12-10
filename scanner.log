@@ -1,8 +1,3 @@
-2026-12-10 09:59:34 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Free Fire solo Tournament=3.0, AI Video Cuts For Social Media - 09/12/2=0.8
-2026-12-10 10:01:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796866267
-2026-12-10 10:01:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 10:01:32 IST fit 1.2/10 'Build Modern Youtube Video Downloader Website' matched=['api', 'web app', 'website']
-2026-12-10 10:01:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 10:01:32 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Modern Youtube Video Downloader We=1.2
 2026-12-10 10:03:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796866386
 2026-12-10 10:03:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-10 13:35:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 13:35:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 13:35:49 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 13:37:49 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796879243
+2026-12-10 13:37:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 13:37:51 IST fit 1.2/10 'Pre-Employment Vetting Project, Clermont-Ferrand – France' matched=[]
+2026-12-10 13:37:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 13:37:51 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pre-Employment Vetting Project, Clermont=1.2
