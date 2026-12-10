@@ -1,8 +1,3 @@
-2026-12-10 11:01:31 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796869866
-2026-12-10 11:01:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 11:01:32 IST fit 2.4/10 'Sell AI Engineering Book to Organizations' matched=['ai lead gen', 'ai']
-2026-12-10 11:01:34 IST fit 0.0/10 'Update Online Product Inventory' matched=[]
-2026-12-10 11:01:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:01:34 IST scan done: 46 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sell AI Engineering Book to Organization=2.4, Update Online Product Inventory=0.0
 2026-12-10 11:03:31 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796869987
 2026-12-10 11:03:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-10 14:31:51 IST fit 0.0/10 'Site Verification in Katana, Sri Lanka -- 3' matched=[]
 2026-12-10 14:31:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 14:31:51 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Katana, Sri Lanka -=0.0
+2026-12-10 14:33:49 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796882604
+2026-12-10 14:33:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 14:33:51 IST fit 0.0/10 'Site Verification in Negombo, Sri Lanka -- 2' matched=[]
+2026-12-10 14:33:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 14:33:51 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Negombo, Sri Lanka =0.0
