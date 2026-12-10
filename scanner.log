@@ -1,36 +1,3 @@
-2026-12-09 20:19:03 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Secure UPI Payments for Just Dive and we=2.3, Expert Adobe Photoshop Automation Specia=2.6
-2026-12-09 20:20:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796817033
-2026-12-09 20:20:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:20:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:20:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:22:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796817152
-2026-12-09 20:22:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:22:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:22:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:24:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796817273
-2026-12-09 20:24:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:24:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:24:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:26:58 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1796817392
-2026-12-09 20:26:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:26:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:26:58 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:28:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796817512
-2026-12-09 20:28:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:28:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:28:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:30:59 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1796817633
-2026-12-09 20:30:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:30:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:30:59 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:32:58 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796817752
-2026-12-09 20:32:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:32:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:32:58 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:35:02 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1796817872
-2026-12-09 20:35:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:35:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:35:02 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 20:36:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796817992
 2026-12-09 20:36:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 20:36:59 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +465,36 @@
 2026-12-10 07:31:06 IST outside scan window (now 2026-12-10 07:31 IST), skipping
 2026-12-10 07:41:06 IST outside scan window (now 2026-12-10 07:41 IST), skipping
 2026-12-10 07:51:06 IST outside scan window (now 2026-12-10 07:51 IST), skipping
+2026-12-10 08:01:31 IST freelancer.in API: 22/22 queries ok, 103 unique projects since 1796838932
+2026-12-10 08:01:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 08:01:33 IST fit 1.1/10 'Virtual Assistant for AI Business' matched=['ai']
+2026-12-10 08:01:35 IST fit 1.1/10 'Cervical Cancer NK-Cell Multiomics Analysis' matched=['python']
+2026-12-10 08:01:36 IST fit 0.0/10 'Google Play testers: 12-15 real devices (TV with Play Store + phones), 14 days, NO emulators' matched=[]
+2026-12-10 08:01:38 IST fit 0.3/10 'Georgia Payroll Setup and Tax Help' matched=[]
+2026-12-10 08:01:40 IST fit 0.3/10 'Police Reform Policy Analysis Sample' matched=[]
+2026-12-10 08:01:42 IST fit 0.0/10 'Produce a Feature Comedy Film -- 2' matched=[]
+2026-12-10 08:01:44 IST fit 0.0/10 'Türkçe Müşteri Destek Personeli' matched=['whatsapp']
+2026-12-10 08:01:46 IST fit 0.0/10 'Document Online Harassment Evidence' matched=['website']
+2026-12-10 08:01:47 IST fit 1.1/10 '업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)' matched=['api']
+2026-12-10 08:01:49 IST fit 0.0/10 'Experienced eBay UK Dropshipping Manager: High-Ticket Products (£100+ Net Profit Per Sale)' matched=['automation']
+2026-12-10 08:01:51 IST fit 0.3/10 "Johnson's Peak Landslide Simulation" matched=[]
+2026-12-10 08:01:52 IST fit 2.1/10 'U.S. Business Partner Wanted (U.S. Citizens Only)' matched=['automation', 'ai']
+2026-12-10 08:01:54 IST fit 1.2/10 'PR: Expert Quotes and Features in Home and Lifestyle Magazines -- 2' matched=['ai']
+2026-12-10 08:01:56 IST fit 0.7/10 'Ghabbour automotive Source Truck Parts Suppliers Egypt China' matched=['website']
+2026-12-10 08:01:58 IST fit 0.0/10 'QuickBooks Amazon UK Reconciliation Specialist and Tutor' matched=[]
+2026-12-10 08:02:00 IST fit 0.0/10 'Optimize YouTube Links for Holiday Album' matched=['website']
+2026-12-10 08:02:02 IST fit 0.3/10 'Travel App Privacy Policy Review' matched=[]
+2026-12-10 08:02:03 IST fit 0.0/10 'Animated Personalized Christmas Card' matched=['whatsapp']
+2026-12-10 08:02:05 IST fit 0.0/10 'Soporte 24/7 para Tienda WhatsApp' matched=['whatsapp']
+2026-12-10 08:02:07 IST fit 1.6/10 'Build 5,000 Verified UK B2B Leads' matched=['website', 'scraping', 'whatsapp']
+2026-12-10 08:02:09 IST fit 0.0/10 'Business Contact Research Needed' matched=[]
+2026-12-10 08:02:11 IST fit 0.0/10 'Setter / comercial B2B a comisión para agencia de Amazon (España)' matched=[]
+2026-12-10 08:02:13 IST fit 0.0/10 'Find UK Rent-to-Rent Investors' matched=[]
+2026-12-10 08:02:15 IST fit 0.0/10 'Affordable SEO Audit and Optimization' matched=['website']
+2026-12-10 08:02:17 IST fit 0.7/10 'Facebook Ban Appeal Support Needed -- 2' matched=[]
+2026-12-10 08:02:18 IST fit 0.0/10 'Rocket League Mod Completion-Rebrand' matched=[]
+2026-12-10 08:02:20 IST fit 0.8/10 'Professional Hindi Voice Artist for Family Drama -- 2' matched=[]
+2026-12-10 08:02:21 IST fit 0.8/10 'Professional Hindi Voice Artist for Family Drama' matched=[]
+2026-12-10 08:02:23 IST fit 0.9/10 'Creador de videos verticales con IA para canal de mecánica — prueba pagada de 1 semana' matched=['ai']
+2026-12-10 08:02:23 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 08:02:23 IST scan done: 103 fetched, 29 page-checked, 29 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant for AI Business=1.1, Cervical Cancer NK-Cell Multiomics Analy=1.1, Google Play testers: 12-15 real devices =0.0, Georgia Payroll Setup and Tax Help=0.3, Police Reform Policy Analysis Sample=0.3, Produce a Feature Comedy Film -- 2=0.0, Türkçe Müşteri Destek Personeli=0.0, Document Online Harassment Evidence=0.0, 업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)=1.1, Experienced eBay UK Dropshipping Manager=0.0, Johnson's Peak Landslide Simulation=0.3, U.S. Business Partner Wanted (U.S. Citiz=2.1, PR: Expert Quotes and Features in Home a=1.2, Ghabbour automotive Source Truck Parts S=0.7, QuickBooks Amazon UK Reconciliation Spec=0.0, Optimize YouTube Links for Holiday Album=0.0, Travel App Privacy Policy Review=0.3, Animated Personalized Christmas Card=0.0, Soporte 24/7 para Tienda WhatsApp=0.0, Build 5,000 Verified UK B2B Leads=1.6, Business Contact Research Needed=0.0, Setter / comercial B2B a comisión para a=0.0, Find UK Rent-to-Rent Investors=0.0, Affordable SEO Audit and Optimization=0.0, Facebook Ban Appeal Support Needed -- 2=0.7, Rocket League Mod Completion-Rebrand=0.0, Professional Hindi Voice Artist for Fami=0.8, Professional Hindi Voice Artist for Fami=0.8, Creador de videos verticales con IA para=0.9
