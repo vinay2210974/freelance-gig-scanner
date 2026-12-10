@@ -1,8 +1,3 @@
-2026-12-10 11:41:52 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 11:41:52 IST scan done: 48 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Personal Brand Website/ on My Ow=0.0, Recreate Soccer Goal With AI VFX -- 2=0.0
-2026-12-10 11:43:49 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796872404
-2026-12-10 11:43:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 11:43:52 IST fit 5.4/10 'ServiceNow ITOM Lead Technical Consultant- Contractual - Hybrid' matched=['automation workflow', 'api', 'automation', 'ai']
 2026-12-10 11:43:52 IST pending: added 1, queue 1
 2026-12-10 11:43:52 IST webhook: flushing 1 (queue had 1)
 2026-12-10 11:43:53 IST webhook HTTP 200 (1 gig(s))
@@ -498,3 +493,8 @@
 2026-12-10 15:11:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 15:11:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 15:11:49 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 15:13:49 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796885003
+2026-12-10 15:13:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 15:13:51 IST fit 4.9/10 'Build Integrated Digital Transformation Platform' matched=['python', 'dashboard', 'api integration', 'api', 'website']
+2026-12-10 15:13:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 15:13:51 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Integrated Digital Transformation =4.9
