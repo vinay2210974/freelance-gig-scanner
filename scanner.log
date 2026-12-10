@@ -1,8 +1,3 @@
-2026-12-10 08:01:33 IST fit 1.1/10 'Virtual Assistant for AI Business' matched=['ai']
-2026-12-10 08:01:35 IST fit 1.1/10 'Cervical Cancer NK-Cell Multiomics Analysis' matched=['python']
-2026-12-10 08:01:36 IST fit 0.0/10 'Google Play testers: 12-15 real devices (TV with Play Store + phones), 14 days, NO emulators' matched=[]
-2026-12-10 08:01:38 IST fit 0.3/10 'Georgia Payroll Setup and Tax Help' matched=[]
-2026-12-10 08:01:40 IST fit 0.3/10 'Police Reform Policy Analysis Sample' matched=[]
 2026-12-10 08:01:42 IST fit 0.0/10 'Produce a Feature Comedy Film -- 2' matched=[]
 2026-12-10 08:01:44 IST fit 0.0/10 'Türkçe Müşteri Destek Personeli' matched=['whatsapp']
 2026-12-10 08:01:46 IST fit 0.0/10 'Document Online Harassment Evidence' matched=['website']
@@ -498,3 +493,8 @@
 2026-12-10 11:33:32 IST fit 4.8/10 'Full-Stack TypeScript Developer Needed' matched=['api', 'web app', 'react+ai', 'automation', 'ai']
 2026-12-10 11:33:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:33:32 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Full-Stack TypeScript Developer Needed=4.8
+2026-12-10 11:35:31 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796871907
+2026-12-10 11:35:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 11:35:33 IST fit 1.0/10 'Ticarət saytı' matched=['python', 'django']
+2026-12-10 11:35:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 11:35:33 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Ticarət saytı=1.0
