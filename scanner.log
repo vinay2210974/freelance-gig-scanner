@@ -1,8 +1,3 @@
-2026-12-10 10:01:32 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Modern Youtube Video Downloader We=1.2
-2026-12-10 10:03:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796866386
-2026-12-10 10:03:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 10:03:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 10:03:31 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 10:05:31 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796866507
 2026-12-10 10:05:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 10:05:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-10 13:37:51 IST fit 1.2/10 'Pre-Employment Vetting Project, Clermont-Ferrand – France' matched=[]
 2026-12-10 13:37:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 13:37:51 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pre-Employment Vetting Project, Clermont=1.2
+2026-12-10 13:39:49 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796879364
+2026-12-10 13:39:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 13:39:51 IST fit 0.0/10 'Build Jasnoor Singh Business Website' matched=['website']
+2026-12-10 13:39:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 13:39:51 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Jasnoor Singh Business Website=0.0
