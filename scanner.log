@@ -1,7 +1,3 @@
-2026-12-10 08:01:42 IST fit 0.0/10 'Produce a Feature Comedy Film -- 2' matched=[]
-2026-12-10 08:01:44 IST fit 0.0/10 'Türkçe Müşteri Destek Personeli' matched=['whatsapp']
-2026-12-10 08:01:46 IST fit 0.0/10 'Document Online Harassment Evidence' matched=['website']
-2026-12-10 08:01:47 IST fit 1.1/10 '업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)' matched=['api']
 2026-12-10 08:01:49 IST fit 0.0/10 'Experienced eBay UK Dropshipping Manager: High-Ticket Products (£100+ Net Profit Per Sale)' matched=['automation']
 2026-12-10 08:01:51 IST fit 0.3/10 "Johnson's Peak Landslide Simulation" matched=[]
 2026-12-10 08:01:52 IST fit 2.1/10 'U.S. Business Partner Wanted (U.S. Citizens Only)' matched=['automation', 'ai']
@@ -498,3 +494,7 @@
 2026-12-10 11:35:33 IST fit 1.0/10 'Ticarət saytı' matched=['python', 'django']
 2026-12-10 11:35:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:35:33 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Ticarət saytı=1.0
+2026-12-10 11:37:31 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796872027
+2026-12-10 11:37:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 11:37:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 11:37:31 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
