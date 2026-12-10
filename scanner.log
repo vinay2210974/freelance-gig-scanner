@@ -1,8 +1,3 @@
-2026-12-09 22:01:00 IST fit 0.0/10 'Enter Customer Contacts Accurately' matched=[]
-2026-12-09 22:01:02 IST fit 5.7/10 'Recruit Singapore AI Chatbot Users' matched=['chatbot', 'automation', 'ai']
-2026-12-09 22:01:02 IST pending: added 1, queue 1
-2026-12-09 22:01:02 IST webhook: flushing 1 (queue had 1)
-2026-12-09 22:01:03 IST webhook HTTP 200 (1 gig(s))
 2026-12-09 22:01:03 IST webhook flushed 1, 0 still pending
 2026-12-09 22:01:03 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Enter Customer Contacts Accurately=0.0, Recruit Singapore AI Chatbot Users=5.7
 2026-12-09 22:02:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796823153
@@ -498,3 +493,8 @@
 2026-12-10 09:27:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 09:27:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 09:27:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 09:29:31 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796864347
+2026-12-10 09:29:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 09:29:33 IST fit 0.8/10 'Anatomically Inspired Tarot Card Art' matched=['ai']
+2026-12-10 09:29:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 09:29:33 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Anatomically Inspired Tarot Card Art=0.8
