@@ -1,10 +1,3 @@
-2026-12-10 08:19:33 IST fit 0.0/10 'Google Play Console Setup - 09/12/2026 21:36 EST' matched=['dashboard']
-2026-12-10 08:19:35 IST fit 0.0/10 'AI Dessert Cooking Videos -- 3' matched=['ai']
-2026-12-10 08:19:35 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 08:19:35 IST scan done: 36 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play Console Setup - 09/12/2026 2=0.0, AI Dessert Cooking Videos -- 3=0.0
-2026-12-10 08:21:31 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1796860266
-2026-12-10 08:21:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 08:21:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:21:31 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 08:23:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796860386
 2026-12-10 08:23:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-10 12:03:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 12:03:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:03:49 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 12:05:49 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796873724
+2026-12-10 12:05:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 12:05:51 IST fit 0.0/10 'Book Decision-Maker Meetings for Trackalyst -- 2' matched=['dashboard', 'whatsapp']
+2026-12-10 12:05:53 IST fit 0.0/10 'Cari Lowongan Admin yang Sesuai' matched=[]
+2026-12-10 12:05:54 IST fit 2.8/10 'Commission-Based IT Business Development Executive.' matched=['website', 'automation', 'ai']
+2026-12-10 12:05:54 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 12:05:54 IST scan done: 52 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Book Decision-Maker Meetings for Trackal=0.0, Cari Lowongan Admin yang Sesuai=0.0, Commission-Based IT Business Development=2.8
