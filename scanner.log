@@ -1,9 +1,3 @@
-2026-12-10 08:01:56 IST fit 0.7/10 'Ghabbour automotive Source Truck Parts Suppliers Egypt China' matched=['website']
-2026-12-10 08:01:58 IST fit 0.0/10 'QuickBooks Amazon UK Reconciliation Specialist and Tutor' matched=[]
-2026-12-10 08:02:00 IST fit 0.0/10 'Optimize YouTube Links for Holiday Album' matched=['website']
-2026-12-10 08:02:02 IST fit 0.3/10 'Travel App Privacy Policy Review' matched=[]
-2026-12-10 08:02:03 IST fit 0.0/10 'Animated Personalized Christmas Card' matched=['whatsapp']
-2026-12-10 08:02:05 IST fit 0.0/10 'Soporte 24/7 para Tienda WhatsApp' matched=['whatsapp']
 2026-12-10 08:02:07 IST fit 1.6/10 'Build 5,000 Verified UK B2B Leads' matched=['website', 'scraping', 'whatsapp']
 2026-12-10 08:02:09 IST fit 0.0/10 'Business Contact Research Needed' matched=[]
 2026-12-10 08:02:11 IST fit 0.0/10 'Setter / comercial B2B a comisión para agencia de Amazon (España)' matched=[]
@@ -498,3 +492,9 @@
 2026-12-10 11:39:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 11:39:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:39:30 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 11:41:48 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796872283
+2026-12-10 11:41:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 11:41:50 IST fit 0.0/10 'Premium Personal Brand Website/ on My Own Name Domain' matched=['website']
+2026-12-10 11:41:52 IST fit 0.0/10 'Recreate Soccer Goal With AI VFX -- 2' matched=['ai']
+2026-12-10 11:41:52 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 11:41:52 IST scan done: 48 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Personal Brand Website/ on My Ow=0.0, Recreate Soccer Goal With AI VFX -- 2=0.0
