@@ -1,7 +1,3 @@
-2026-12-10 11:33:32 IST fit 4.8/10 'Full-Stack TypeScript Developer Needed' matched=['api', 'web app', 'react+ai', 'automation', 'ai']
-2026-12-10 11:33:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 11:33:32 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Full-Stack TypeScript Developer Needed=4.8
-2026-12-10 11:35:31 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796871907
 2026-12-10 11:35:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 11:35:33 IST fit 1.0/10 'Ticarət saytı' matched=['python', 'django']
 2026-12-10 11:35:33 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-10 15:01:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 15:01:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 15:01:49 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 15:03:49 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796884404
+2026-12-10 15:03:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 15:03:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 15:03:49 IST scan done: 72 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
