@@ -1,7 +1,3 @@
-2026-12-10 17:54:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 17:54:00 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 17:56:01 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796894736
-2026-12-10 17:56:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 17:56:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 17:56:01 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 17:58:01 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796894856
@@ -498,3 +494,7 @@
 2026-12-10 21:44:06 IST fit 0.0/10 'Test Android App in Spain & France' matched=[]
 2026-12-10 21:44:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 21:44:06 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Client Acquisition for Digital Agenc=0.0, Test Android App in Spain & France=0.0
+2026-12-10 21:46:01 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796908537
+2026-12-10 21:46:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 21:46:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 21:46:01 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
