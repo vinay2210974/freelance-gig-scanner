@@ -1,7 +1,3 @@
-2026-12-10 08:33:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 08:35:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796861106
-2026-12-10 08:35:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 08:35:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:35:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 08:37:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796861226
 2026-12-10 08:37:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-10 12:19:51 IST fit 0.0/10 'Monthly Social Media for Playschool' matched=['website', 'prompt engineering']
 2026-12-10 12:19:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:19:51 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Monthly Social Media for Playschool=0.0
+2026-12-10 12:21:49 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796874683
+2026-12-10 12:21:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 12:21:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 12:21:49 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
