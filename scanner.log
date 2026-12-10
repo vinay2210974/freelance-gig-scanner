@@ -1,10 +1,3 @@
-2026-12-10 11:13:31 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796870587
-2026-12-10 11:13:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 11:13:33 IST fit 0.0/10 'Comprehensive Product Brochure Design' matched=[]
-2026-12-10 11:13:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 11:13:33 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Comprehensive Product Brochure Design=0.0
-2026-12-10 11:15:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796870707
-2026-12-10 11:15:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 11:15:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:15:31 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 11:17:30 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796870826
@@ -498,3 +491,10 @@
 2026-12-10 14:41:50 IST pending: added 1, queue 1
 2026-12-10 14:41:50 IST webhook: holding 1 pending, 10m gap, next in ~6 min
 2026-12-10 14:41:50 IST scan done: 71 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Job Search Automation Platform=6.0
+2026-12-10 14:43:50 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796883204
+2026-12-10 14:43:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 14:43:51 IST fit 1.3/10 'Product & Client Success Internship' matched=['ai']
+2026-12-10 14:43:53 IST fit 0.0/10 'Site Verification in Gyeonggi-do, South Korea -- 3' matched=[]
+2026-12-10 14:43:53 IST pending: added 0, queue 1
+2026-12-10 14:43:53 IST webhook: holding 1 pending, 10m gap, next in ~4 min
+2026-12-10 14:43:53 IST scan done: 71 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Product & Client Success Internship=1.3, Site Verification in Gyeonggi-do, South =0.0
