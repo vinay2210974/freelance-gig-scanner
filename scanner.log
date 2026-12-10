@@ -1,8 +1,3 @@
-2026-12-10 18:12:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 18:12:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 18:12:00 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 18:14:00 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796895816
-2026-12-10 18:14:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 18:14:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 18:14:00 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 18:16:00 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796895936
@@ -498,3 +493,8 @@
 2026-12-10 21:58:03 IST fit 2.5/10 'KNX Villa Automation Design' matched=['automation']
 2026-12-10 21:58:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 21:58:03 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: KNX Villa Automation Design=2.5
+2026-12-10 22:00:02 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796909377
+2026-12-10 22:00:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 22:00:03 IST fit 1.7/10 'Secure Booking Website With Full Ownership' matched=['website', 'whatsapp']
+2026-12-10 22:00:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 22:00:03 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Secure Booking Website With Full Ownersh=1.7
