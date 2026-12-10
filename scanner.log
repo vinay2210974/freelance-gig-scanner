@@ -1,8 +1,3 @@
-2026-12-09 22:19:03 IST scan done: 53 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Electrician Research Participants Nee=1.4, Narrate a Ten-Hour Horror Audiobook=0.0
-2026-12-09 22:21:00 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1796824233
-2026-12-09 22:21:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 22:21:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 22:21:00 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-09 22:22:59 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1796824352
 2026-12-09 22:22:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 22:22:59 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-10 09:55:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 09:55:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 09:55:30 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 09:57:30 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796866026
+2026-12-10 09:57:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 09:57:33 IST fit 0.0/10 'Build IELTS Practice Website' matched=['website']
+2026-12-10 09:57:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 09:57:33 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build IELTS Practice Website=0.0
