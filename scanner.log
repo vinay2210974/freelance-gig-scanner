@@ -1,12 +1,3 @@
-2026-12-10 19:54:01 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 19:56:01 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796901936
-2026-12-10 19:56:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 19:56:03 IST fit 0.0/10 'Windows Proxy Privacy App Development -- 2' matched=['api']
-2026-12-10 19:56:05 IST fit 2.7/10 'AI Funny Animal Video' matched=['ai', 'prompt engineering']
-2026-12-10 19:56:06 IST fit 4.2/10 'Drive Students to My Tech Tutoring -- 2' matched=['python', 'machine learning']
-2026-12-10 19:56:08 IST fit 0.8/10 'AEM Content Publishing Support' matched=['website']
-2026-12-10 19:56:08 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 19:56:08 IST scan done: 44 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Windows Proxy Privacy App Development --=0.0, AI Funny Animal Video=2.7, Drive Students to My Tech Tutoring -- 2=4.2, AEM Content Publishing Support=0.8
 2026-12-10 19:58:01 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796902057
 2026-12-10 19:58:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 19:58:02 IST fit 0.7/10 'Revit BIM Highway Bridge Modeling' matched=[]
@@ -498,3 +489,12 @@
 2026-12-10 23:24:24 IST pending: added 0, queue 2
 2026-12-10 23:24:24 IST webhook: holding 2 pending, 10m gap, next in ~0 min
 2026-12-10 23:24:24 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 23:26:25 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1796914561
+2026-12-10 23:26:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 23:26:27 IST fit 0.0/10 'Excel Data Cleaning and Conversion -- 2' matched=['dashboard', 'website']
+2026-12-10 23:26:27 IST pending: added 0, queue 2
+2026-12-10 23:26:27 IST webhook: drop ai-automation/Workflow-Automation-Specialist live bids 83 status active
+2026-12-10 23:26:27 IST webhook: flushing 1 (queue had 1)
+2026-12-10 23:26:27 IST webhook HTTP 200 (1 gig(s))
+2026-12-10 23:26:27 IST webhook flushed 1, 0 still pending
+2026-12-10 23:26:27 IST scan done: 75 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Data Cleaning and Conversion -- 2=0.0
