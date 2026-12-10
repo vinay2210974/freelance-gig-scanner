@@ -1,8 +1,3 @@
-2026-12-10 08:27:33 IST fit 0.0/10 'Administrasi, Laporan, dan Gambar Teknis' matched=[]
-2026-12-10 08:27:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 08:27:33 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Administrasi, Laporan, dan Gambar Teknis=0.0
-2026-12-10 08:29:31 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796860746
-2026-12-10 08:29:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 08:29:32 IST fit 7.8/10 'Recruit California AI Course Participants' matched=['python', 'machine learning', 'data science', 'ai']
 2026-12-10 08:29:34 IST fit 0.0/10 'Classic Superhero Comic Artist Needed' matched=[]
 2026-12-10 08:29:34 IST pending: added 1, queue 1
@@ -498,3 +493,8 @@
 2026-12-10 12:11:51 IST fit 1.2/10 'Azure DevOps Interview Coaching' matched=[]
 2026-12-10 12:11:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:11:51 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Azure DevOps Interview Coaching=1.2
+2026-12-10 12:13:49 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796874204
+2026-12-10 12:13:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 12:13:51 IST fit 0.0/10 'Optimize Google Ads for Leads' matched=['website']
+2026-12-10 12:13:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 12:13:51 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Optimize Google Ads for Leads=0.0
