@@ -1,7 +1,3 @@
-2026-12-10 13:01:49 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 13:03:49 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796877203
-2026-12-10 13:03:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 13:03:50 IST fit 0.0/10 'Hindi Anime Story Video Creation' matched=[]
 2026-12-10 13:03:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 13:03:50 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hindi Anime Story Video Creation=0.0
 2026-12-10 13:05:49 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796877323
@@ -498,3 +494,7 @@
 2026-12-10 16:35:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 16:35:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 16:35:49 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 16:37:49 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796890043
+2026-12-10 16:37:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 16:37:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 16:37:49 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
