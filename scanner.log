@@ -1,7 +1,3 @@
-2026-12-10 10:53:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 10:53:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 10:53:31 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 10:55:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796869506
 2026-12-10 10:55:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 10:55:33 IST fit 0.8/10 'Real Estate Cold Calling Assistants' matched=[]
 2026-12-10 10:55:33 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-10 14:23:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 14:23:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 14:23:49 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 14:25:49 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796882123
+2026-12-10 14:25:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 14:25:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 14:25:49 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
