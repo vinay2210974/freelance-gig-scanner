@@ -1,11 +1,3 @@
-2026-12-10 15:11:49 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796884884
-2026-12-10 15:11:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 15:11:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 15:11:49 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 15:13:49 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796885003
-2026-12-10 15:13:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 15:13:51 IST fit 4.9/10 'Build Integrated Digital Transformation Platform' matched=['python', 'dashboard', 'api integration', 'api', 'website']
-2026-12-10 15:13:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 15:13:51 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Integrated Digital Transformation =4.9
 2026-12-10 15:15:49 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796885123
 2026-12-10 15:15:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-10 18:58:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 18:58:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 18:58:00 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 19:00:00 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796898576
+2026-12-10 19:00:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 19:00:03 IST fit 8.3/10 'Pabbly Automation for EdTech Funnel' matched=['voice agent', 'automation workflow', 'ai lead gen', 'api', 'web app', 'automation', 'ai', 'whatsapp']
+2026-12-10 19:00:03 IST pending: added 1, queue 1
+2026-12-10 19:00:04 IST webhook: flushing 1 (queue had 1)
+2026-12-10 19:00:04 IST webhook HTTP 200 (1 gig(s))
+2026-12-10 19:00:04 IST webhook flushed 1, 0 still pending
+2026-12-10 19:00:04 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Pabbly Automation for EdTech Funnel=8.3
