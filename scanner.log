@@ -1,10 +1,3 @@
-2026-12-10 12:11:51 IST fit 1.2/10 'Azure DevOps Interview Coaching' matched=[]
-2026-12-10 12:11:51 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 12:11:51 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Azure DevOps Interview Coaching=1.2
-2026-12-10 12:13:49 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796874204
-2026-12-10 12:13:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 12:13:51 IST fit 0.0/10 'Optimize Google Ads for Leads' matched=['website']
-2026-12-10 12:13:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:13:51 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Optimize Google Ads for Leads=0.0
 2026-12-10 12:15:49 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796874323
 2026-12-10 12:15:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-10 15:43:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 15:43:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 15:43:49 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 15:45:49 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1796886923
+2026-12-10 15:45:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 15:45:51 IST fit 0.0/10 'E-commerce Apparel Store Website' matched=['website']
+2026-12-10 15:45:53 IST fit 0.0/10 'E-commerce Apparel Store Website -- 2' matched=['website']
+2026-12-10 15:45:54 IST fit 3.3/10 'Python, HTML Web Development -- 2' matched=['python', 'website']
+2026-12-10 15:45:54 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 15:45:54 IST scan done: 66 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: E-commerce Apparel Store Website=0.0, E-commerce Apparel Store Website -- 2=0.0, Python, HTML Web Development -- 2=3.3
