@@ -1,9 +1,3 @@
-2026-12-10 10:29:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 10:31:31 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796868067
-2026-12-10 10:31:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 10:31:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 10:31:31 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 10:33:30 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796868186
 2026-12-10 10:33:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 10:33:32 IST fit 0.8/10 'Humanizing Parvati: A Mythological Journey' matched=[]
 2026-12-10 10:33:32 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-10 14:01:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 14:01:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 14:01:48 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 14:03:49 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796880804
+2026-12-10 14:03:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 14:03:51 IST fit 0.0/10 'Long-Term Virtual Assistant Support' matched=['whatsapp']
+2026-12-10 14:03:53 IST fit 1.8/10 'SAP EWM/PP Integration Specialist' matched=['automation']
+2026-12-10 14:03:53 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 14:03:53 IST scan done: 68 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Long-Term Virtual Assistant Support=0.0, SAP EWM/PP Integration Specialist=1.8
