@@ -1,7 +1,3 @@
-2026-12-10 12:47:50 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create AI Cartoon Comedy Videos=1.1
-2026-12-10 12:49:49 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796876364
-2026-12-10 12:49:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 12:49:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:49:49 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 12:51:49 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796876483
 2026-12-10 12:51:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-10 16:21:51 IST fit 0.0/10 'UK Ecommerce Video Ads Campaigns' matched=['website']
 2026-12-10 16:21:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 16:21:51 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UK Ecommerce Video Ads Campaigns=0.0
+2026-12-10 16:23:49 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796889203
+2026-12-10 16:23:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 16:23:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 16:23:49 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
