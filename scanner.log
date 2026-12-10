@@ -1,8 +1,3 @@
-2026-12-09 20:36:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796817992
-2026-12-09 20:36:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 20:36:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 20:36:59 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-09 20:38:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796818113
 2026-12-09 20:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 20:38:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-09 20:38:59 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-10 08:02:23 IST fit 0.9/10 'Creador de videos verticales con IA para canal de mecánica — prueba pagada de 1 semana' matched=['ai']
 2026-12-10 08:02:23 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:02:23 IST scan done: 103 fetched, 29 page-checked, 29 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant for AI Business=1.1, Cervical Cancer NK-Cell Multiomics Analy=1.1, Google Play testers: 12-15 real devices =0.0, Georgia Payroll Setup and Tax Help=0.3, Police Reform Policy Analysis Sample=0.3, Produce a Feature Comedy Film -- 2=0.0, Türkçe Müşteri Destek Personeli=0.0, Document Online Harassment Evidence=0.0, 업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)=1.1, Experienced eBay UK Dropshipping Manager=0.0, Johnson's Peak Landslide Simulation=0.3, U.S. Business Partner Wanted (U.S. Citiz=2.1, PR: Expert Quotes and Features in Home a=1.2, Ghabbour automotive Source Truck Parts S=0.7, QuickBooks Amazon UK Reconciliation Spec=0.0, Optimize YouTube Links for Holiday Album=0.0, Travel App Privacy Policy Review=0.3, Animated Personalized Christmas Card=0.0, Soporte 24/7 para Tienda WhatsApp=0.0, Build 5,000 Verified UK B2B Leads=1.6, Business Contact Research Needed=0.0, Setter / comercial B2B a comisión para a=0.0, Find UK Rent-to-Rent Investors=0.0, Affordable SEO Audit and Optimization=0.0, Facebook Ban Appeal Support Needed -- 2=0.7, Rocket League Mod Completion-Rebrand=0.0, Professional Hindi Voice Artist for Fami=0.8, Professional Hindi Voice Artist for Fami=0.8, Creador de videos verticales con IA para=0.9
+2026-12-10 08:03:31 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1796859186
+2026-12-10 08:03:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 08:03:32 IST fit 0.0/10 'Office 365 Setup for Small Business' matched=[]
+2026-12-10 08:03:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 08:03:32 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Office 365 Setup for Small Business=0.0
