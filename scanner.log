@@ -1,9 +1,3 @@
-2026-12-10 08:41:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 08:41:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 08:41:31 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 08:43:31 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796861586
-2026-12-10 08:43:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 08:43:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:43:31 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 08:45:30 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796861706
 2026-12-10 08:45:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-10 12:25:50 IST fit 0.0/10 'Indeed Job Posting Specialist – Must Have Active Indeed Employer Account' matched=[]
 2026-12-10 12:25:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 12:25:50 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0
+2026-12-10 12:27:49 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796875043
+2026-12-10 12:27:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 12:27:50 IST fit 1.6/10 'Designing Tiered Media Consulting Packages for All Business Sizes in Birmingham, AL' matched=['automation', 'ai']
+2026-12-10 12:27:52 IST fit 0.0/10 'Product Purchase & Unboxing Video Collaboration – Collectible Blind Boxes' matched=['website']
+2026-12-10 12:27:52 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 12:27:52 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Designing Tiered Media Consulting Packag=1.6, Product Purchase & Unboxing Video Collab=0.0
