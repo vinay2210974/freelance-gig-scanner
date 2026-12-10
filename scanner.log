@@ -1,7 +1,3 @@
-2026-12-10 00:30:48 IST outside scan window (now 2026-12-10 00:30 IST), skipping
-2026-12-10 00:40:48 IST outside scan window (now 2026-12-10 00:40 IST), skipping
-2026-12-10 00:50:49 IST outside scan window (now 2026-12-10 00:50 IST), skipping
-2026-12-10 01:00:49 IST outside scan window (now 2026-12-10 01:00 IST), skipping
 2026-12-10 01:10:48 IST outside scan window (now 2026-12-10 01:10 IST), skipping
 2026-12-10 01:20:49 IST outside scan window (now 2026-12-10 01:20 IST), skipping
 2026-12-10 01:30:48 IST outside scan window (now 2026-12-10 01:30 IST), skipping
@@ -498,3 +494,7 @@
 2026-12-10 11:13:33 IST fit 0.0/10 'Comprehensive Product Brochure Design' matched=[]
 2026-12-10 11:13:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:13:33 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Comprehensive Product Brochure Design=0.0
+2026-12-10 11:15:31 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796870707
+2026-12-10 11:15:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 11:15:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 11:15:31 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
