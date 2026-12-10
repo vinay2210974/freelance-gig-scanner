@@ -1,12 +1,3 @@
-2026-12-09 21:03:00 IST webhook: flushing 1 (queue had 1)
-2026-12-09 21:03:01 IST webhook HTTP 200 (1 gig(s))
-2026-12-09 21:03:01 IST webhook flushed 1, 0 still pending
-2026-12-09 21:03:01 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Write a Compelling QA B2B Blog -- 2=5.0
-2026-12-09 21:04:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796819672
-2026-12-09 21:04:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-09 21:05:01 IST fit 0.0/10 'Migrate lovable App to VPS, No DOCKER usage and easy to download, change and upload on VPS' matched=['python', 'website']
-2026-12-09 21:05:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-09 21:05:01 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Migrate lovable App to VPS, No DOCKER us=0.0
 2026-12-09 21:06:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796819793
 2026-12-09 21:06:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-09 21:07:01 IST fit 0.0/10 'Migrate lovable App to VPS, No DOCKER usage and easy to download, change and upload on VPS' matched=['python', 'website']
@@ -498,3 +489,12 @@
 2026-12-10 08:27:33 IST fit 0.0/10 'Administrasi, Laporan, dan Gambar Teknis' matched=[]
 2026-12-10 08:27:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 08:27:33 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Administrasi, Laporan, dan Gambar Teknis=0.0
+2026-12-10 08:29:31 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796860746
+2026-12-10 08:29:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 08:29:32 IST fit 7.8/10 'Recruit California AI Course Participants' matched=['python', 'machine learning', 'data science', 'ai']
+2026-12-10 08:29:34 IST fit 0.0/10 'Classic Superhero Comic Artist Needed' matched=[]
+2026-12-10 08:29:34 IST pending: added 1, queue 1
+2026-12-10 08:29:34 IST webhook: flushing 1 (queue had 1)
+2026-12-10 08:29:34 IST webhook HTTP 200 (1 gig(s))
+2026-12-10 08:29:34 IST webhook flushed 1, 0 still pending
+2026-12-10 08:29:34 IST scan done: 41 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Recruit California AI Course Participant=7.8, Classic Superhero Comic Artist Needed=0.0
