@@ -1,7 +1,3 @@
-2026-12-10 18:52:01 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796898097
-2026-12-10 18:52:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 18:52:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 18:52:01 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 18:54:01 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796898217
 2026-12-10 18:54:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 18:54:02 IST fit 0.0/10 'Convert AI Images to CorelDRAW Vectors' matched=['ai']
@@ -498,3 +494,7 @@
 2026-12-10 22:34:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 22:34:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 22:34:01 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-10 22:36:02 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796911538
+2026-12-10 22:36:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 22:36:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 22:36:02 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
