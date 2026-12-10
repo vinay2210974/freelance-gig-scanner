@@ -1,9 +1,3 @@
-2026-12-10 02:40:48 IST outside scan window (now 2026-12-10 02:40 IST), skipping
-2026-12-10 02:50:49 IST outside scan window (now 2026-12-10 02:50 IST), skipping
-2026-12-10 03:00:49 IST outside scan window (now 2026-12-10 03:00 IST), skipping
-2026-12-10 03:10:49 IST outside scan window (now 2026-12-10 03:10 IST), skipping
-2026-12-10 03:20:48 IST outside scan window (now 2026-12-10 03:20 IST), skipping
-2026-12-10 03:30:49 IST outside scan window (now 2026-12-10 03:30 IST), skipping
 2026-12-10 03:40:49 IST outside scan window (now 2026-12-10 03:40 IST), skipping
 2026-12-10 03:50:48 IST outside scan window (now 2026-12-10 03:50 IST), skipping
 2026-12-10 04:00:49 IST outside scan window (now 2026-12-10 04:00 IST), skipping
@@ -498,3 +492,9 @@
 2026-12-10 11:19:32 IST fit 0.0/10 'Restore Websites Across Multiple Hosts' matched=['website']
 2026-12-10 11:19:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 11:19:32 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Restore Websites Across Multiple Hosts=0.0
+2026-12-10 11:21:31 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796871066
+2026-12-10 11:21:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 11:21:32 IST fit 0.0/10 'Verification required in Rome' matched=['website']
+2026-12-10 11:21:34 IST fit 0.0/10 'News Website Backlinks for SEO only news website' matched=['website']
+2026-12-10 11:21:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 11:21:34 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Verification required in Rome=0.0, News Website Backlinks for SEO only news=0.0
