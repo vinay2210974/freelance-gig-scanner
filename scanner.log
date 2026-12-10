@@ -1,7 +1,3 @@
-2026-12-10 17:05:49 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796891723
-2026-12-10 17:05:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 17:05:51 IST fit 0.0/10 'Drive Dustcard.com Business Sales' matched=['website']
-2026-12-10 17:05:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 17:05:51 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Dustcard.com Business Sales=0.0
 2026-12-10 17:07:50 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796891844
 2026-12-10 17:07:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-10 20:56:04 IST fit 0.0/10 'Edit Engaging Real Estate Reels' matched=[]
 2026-12-10 20:56:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 20:56:04 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Edit Engaging Real Estate Reels=0.0
+2026-12-10 20:58:01 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796905657
+2026-12-10 20:58:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 20:58:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 20:58:01 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
