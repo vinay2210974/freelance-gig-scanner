@@ -1,9 +1,3 @@
-2026-12-10 17:36:03 IST fit 0.0/10 'Bengaluru Merchant Onboarding Sales Contractors' matched=[]
-2026-12-10 17:36:05 IST fit 0.0/10 'Product Purchase & Unboxing Video Collaboration – Collectible Blind Boxes -- 2' matched=['website']
-2026-12-10 17:36:06 IST fit 0.0/10 'Map Ski Resorts Accurately' matched=[]
-2026-12-10 17:36:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 17:36:06 IST scan done: 50 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bengaluru Merchant Onboarding Sales Cont=0.0, Product Purchase & Unboxing Video Collab=0.0, Map Ski Resorts Accurately=0.0
-2026-12-10 17:38:01 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796893656
 2026-12-10 17:38:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 17:38:02 IST fit 0.0/10 'Copy Data Into Spreadsheet' matched=['website']
 2026-12-10 17:38:02 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-10 21:26:03 IST fit 0.0/10 'Sales Data Insights Report' matched=[]
 2026-12-10 21:26:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 21:26:03 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales Data Insights Report=0.0
+2026-12-10 21:28:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796907458
+2026-12-10 21:28:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-10 21:28:04 IST fit 3.9/10 'Organize Office Projects and Deadlines' matched=['automation workflow', 'automation']
+2026-12-10 21:28:06 IST fit 0.0/10 'Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy. -- 2' matched=[]
+2026-12-10 21:28:06 IST webhook: pending empty (fit_alert 5.0)
+2026-12-10 21:28:06 IST scan done: 48 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Organize Office Projects and Deadlines=3.9, Azienda Sanitaria Territoriale di Macera=0.0
