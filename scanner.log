@@ -1,8 +1,3 @@
-2026-12-11 13:19:02 IST fit 0.0/10 'Secure Email Password Reset System' matched=['api']
-2026-12-11 13:19:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 13:19:02 IST scan done: 72 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruitment Assistant (Remote)=1.6, Secure Email Password Reset System=0.0
-2026-12-11 13:20:59 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1796964634
-2026-12-11 13:20:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 13:20:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:20:59 IST scan done: 71 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 13:22:58 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796964754
@@ -498,3 +493,8 @@
 2026-12-11 17:03:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 17:03:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 17:03:14 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 17:05:14 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796978090
+2026-12-11 17:05:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 17:05:16 IST fit 0.0/10 'Grow Automotive Brand and Local Leads' matched=['website', 'whatsapp']
+2026-12-11 17:05:16 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 17:05:16 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow Automotive Brand and Local Leads=0.0
