@@ -1,7 +1,3 @@
-2026-12-11 14:10:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796967634
-2026-12-11 14:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 14:10:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 14:10:59 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 14:12:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796967754
 2026-12-11 14:12:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 14:13:01 IST fit 1.3/10 'Edit a 72K-Word Crime Thriller' matched=['ai']
@@ -498,3 +494,7 @@
 2026-12-11 17:55:16 IST fit 4.8/10 'Romance AI Chatbot Storytelling Tester' matched=['chatbot', 'ai']
 2026-12-11 17:55:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 17:55:16 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Romance AI Chatbot Storytelling Tester=4.8
+2026-12-11 17:57:14 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796981210
+2026-12-11 17:57:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 17:57:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 17:57:14 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
