@@ -1,24 +1,3 @@
-2026-12-10 20:24:01 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:26:02 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796903737
-2026-12-10 20:26:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:26:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 20:26:02 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:28:02 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796903858
-2026-12-10 20:28:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:28:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 20:28:02 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:30:02 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1796903978
-2026-12-10 20:30:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:30:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 20:30:02 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:32:02 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796904097
-2026-12-10 20:32:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:32:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 20:32:02 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:34:02 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796904218
-2026-12-10 20:34:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:34:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-10 20:34:02 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-10 20:36:02 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796904338
 2026-12-10 20:36:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-10 20:36:02 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +477,24 @@
 2026-12-11 07:32:16 IST outside scan window (now 2026-12-11 07:32 IST), skipping
 2026-12-11 07:42:16 IST outside scan window (now 2026-12-11 07:42 IST), skipping
 2026-12-11 07:52:16 IST outside scan window (now 2026-12-11 07:52 IST), skipping
+2026-12-11 08:02:43 IST freelancer.in API: 22/22 queries ok, 101 unique projects since 1796925300
+2026-12-11 08:02:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 08:02:45 IST fit 1.1/10 'Replicate OnePlus Call Recording' matched=['whatsapp']
+2026-12-11 08:02:47 IST fit 0.0/10 'Copy Text Into Mobile App' matched=['website']
+2026-12-11 08:02:49 IST fit 4.0/10 'Claude AI Video Automation APP-- Show me your work and demo' matched=['automation', 'ai', 'prompt engineering']
+2026-12-11 08:02:50 IST fit 0.3/10 'Scam Evidence Collector' matched=[]
+2026-12-11 08:02:52 IST fit 0.0/10 'Windows Proxy App Development' matched=['api']
+2026-12-11 08:02:54 IST fit 0.0/10 'Remote Social Media Support Specialist' matched=[]
+2026-12-11 08:02:56 IST fit 0.0/10 'Humanize History Documentary Scripts' matched=['ai']
+2026-12-11 08:02:58 IST fit 0.0/10 'US Family Travel Email List' matched=[]
+2026-12-11 08:03:00 IST fit 0.0/10 'Book PE Consulting Intro Meetings' matched=[]
+2026-12-11 08:03:02 IST fit 0.0/10 'Product Image Quality Reviewer' matched=['ai']
+2026-12-11 08:03:03 IST fit 0.0/10 'Teach Me AI App Reels' matched=['ai']
+2026-12-11 08:03:05 IST fit 0.0/10 'Review Marketing Sample Quality' matched=['website']
+2026-12-11 08:03:07 IST fit 4.3/10 'QA Testing for SaaS Launch' matched=['dashboard', 'web app', 'website', 'automation']
+2026-12-11 08:03:09 IST fit 0.0/10 'Create 20 Mailcheck Seed Accounts' matched=[]
+2026-12-11 08:03:11 IST fit 0.0/10 'Mobile App Development Project' matched=[]
+2026-12-11 08:03:13 IST fit 0.0/10 'Travel Deal Email Campaigns' matched=[]
+2026-12-11 08:03:15 IST fit 0.0/10 'Prediction Market SMS Email Traffic' matched=[]
+2026-12-11 08:03:16 IST fit 0.7/10 'PhD Psychologist with experience writing APA 7-format journal articles and strong quantitative skills to verify the results of two studies, developing scientific models that can be used in courts to determine undue influence. ' matched=[]
+2026-12-11 08:03:46 IST scan error: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
