@@ -1,7 +1,3 @@
-2026-12-11 11:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 11:11:01 IST fit 0.8/10 'Marketplace Escrow and Payout Guidance' matched=['automation workflow', 'website', 'automation']
-2026-12-11 11:11:03 IST fit 0.0/10 'Copy editing for Style and Language level 1, 2 & 3' matched=[]
-2026-12-11 11:11:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:11:03 IST scan done: 64 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Marketplace Escrow and Payout Guidance=0.8, Copy editing for Style and Language leve=0.0
 2026-12-11 11:12:59 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796956954
 2026-12-11 11:12:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-11 14:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 14:48:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 14:48:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 14:50:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796970035
+2026-12-11 14:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 14:50:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 14:50:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
