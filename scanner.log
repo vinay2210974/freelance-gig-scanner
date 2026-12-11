@@ -1,7 +1,3 @@
-2026-12-11 08:24:47 IST query 'ai' failed: HTTPSConnectionPool(host='www.freelancer.in', port=443): Read timed out. (read timeout=30)
-2026-12-11 08:25:12 IST freelancer.in API: 21/22 queries ok, 36 unique projects since 1796946856
-2026-12-11 08:25:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 08:25:14 IST fit 0.0/10 'AI Kids Videos Creation -- 2' matched=['ai']
 2026-12-11 08:25:16 IST fit 0.0/10 'AI Kids Videos Creation' matched=['ai']
 2026-12-11 08:25:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 08:25:16 IST scan done: 36 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Kids Videos Creation -- 2=0.0, AI Kids Videos Creation=0.0
@@ -498,3 +494,7 @@
 2026-12-11 11:53:01 IST fit 0.0/10 'NGO Website Content That Inspires' matched=['website']
 2026-12-11 11:53:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:53:01 IST scan done: 64 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NGO Website Content That Inspires=0.0
+2026-12-11 11:54:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796959475
+2026-12-11 11:54:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 11:54:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 11:54:59 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
