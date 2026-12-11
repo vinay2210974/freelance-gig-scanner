@@ -1,10 +1,3 @@
-2026-12-11 15:46:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 15:46:59 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 15:48:59 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796973514
-2026-12-11 15:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 15:48:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 15:48:59 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 15:50:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796973634
 2026-12-11 15:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:50:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:50:59 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-12-11 19:25:16 IST fit 2.6/10 'Commission-Based Sales Lead for Digital Marketing & Web Development Agency' matched=['website', 'automation', 'ai']
 2026-12-11 19:25:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 19:25:16 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Sales Lead for Digital =2.6
+2026-12-11 19:27:14 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796986610
+2026-12-11 19:27:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 19:27:16 IST fit 0.0/10 'Android E-Detailing App Development' matched=[]
+2026-12-11 19:27:17 IST fit 3.6/10 'Senior Cloud Engineers for IT Operations' matched=['python', 'automation', 'ai']
+2026-12-11 19:27:19 IST fit 0.0/10 'Create Engaging YouTube Shorts' matched=[]
+2026-12-11 19:27:19 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 19:27:19 IST scan done: 58 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android E-Detailing App Development=0.0, Senior Cloud Engineers for IT Operations=3.6, Create Engaging YouTube Shorts=0.0
