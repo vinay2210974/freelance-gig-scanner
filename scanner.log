@@ -1,7 +1,3 @@
-2026-12-11 17:29:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 17:29:17 IST fit 2.5/10 'Drive Qualified Leads for YOSIRIS' matched=['website', 'automation', 'ai']
-2026-12-11 17:29:17 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 17:29:17 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Qualified Leads for YOSIRIS=2.5
 2026-12-11 17:31:15 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796979650
 2026-12-11 17:31:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 17:31:15 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-11 21:05:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 21:05:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 21:05:15 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 21:07:15 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796992610
+2026-12-11 21:07:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 21:07:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 21:07:15 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
