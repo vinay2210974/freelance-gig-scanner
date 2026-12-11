@@ -1,7 +1,3 @@
-2026-12-11 12:09:01 IST scan done: 68 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Isi dan Rangkum Survei Pelanggan=0.0
-2026-12-11 12:10:59 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796960434
-2026-12-11 12:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 12:11:02 IST fit 0.0/10 'Atención de WhatsApp desde Casa' matched=['whatsapp']
 2026-12-11 12:11:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 12:11:02 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Atención de WhatsApp desde Casa=0.0
 2026-12-11 12:12:59 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796960554
@@ -498,3 +494,7 @@
 2026-12-11 15:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:50:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:50:59 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 15:52:59 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796973755
+2026-12-11 15:52:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 15:52:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 15:52:59 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
