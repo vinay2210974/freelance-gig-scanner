@@ -1,8 +1,3 @@
-2026-12-11 10:13:15 IST webhook HTTP 200 (1 gig(s))
-2026-12-11 10:13:15 IST webhook flushed 1, 0 still pending
-2026-12-11 10:13:15 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Long-Term OpenAI Capacity Partner=7.8
-2026-12-11 10:14:43 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1796953456
-2026-12-11 10:14:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 10:14:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 10:14:43 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 10:16:43 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796953577
@@ -498,3 +493,8 @@
 2026-12-11 13:37:00 IST fit 0.0/10 'WhatsApp Lead Follow-Up and Orders' matched=['whatsapp']
 2026-12-11 13:37:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:37:00 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WhatsApp Lead Follow-Up and Orders=0.0
+2026-12-11 13:38:59 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796965714
+2026-12-11 13:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 13:39:01 IST fit 0.0/10 'Build Modern Community Platform' matched=['website']
+2026-12-11 13:39:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 13:39:01 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Modern Community Platform=0.0
