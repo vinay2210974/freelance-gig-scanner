@@ -1,7 +1,3 @@
-2026-12-11 09:40:44 IST fit 0.0/10 'US & UK Virtual Assistants Needed' matched=[]
-2026-12-11 09:40:46 IST fit 0.0/10 'Pet QR Profile MVP Development' matched=[]
-2026-12-11 09:40:46 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 09:40:46 IST scan done: 35 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US & UK Virtual Assistants Needed=0.0, Pet QR Profile MVP Development=0.0
 2026-12-11 09:42:42 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1796951536
 2026-12-11 09:42:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 09:42:44 IST fit 0.0/10 'Facebook and Instagram Sales Boost' matched=['website']
@@ -498,3 +494,7 @@
 2026-12-11 13:05:01 IST fit 0.0/10 'Meta Ads & Performance Marketing Expert Needed -- 3' matched=['website']
 2026-12-11 13:05:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:05:01 IST scan done: 73 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Meta Ads & Performance Marketing Expert =0.0
+2026-12-11 13:07:00 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796963795
+2026-12-11 13:07:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 13:07:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 13:07:00 IST scan done: 72 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
