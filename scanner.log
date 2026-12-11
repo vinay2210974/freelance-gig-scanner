@@ -1,7 +1,3 @@
-2026-12-11 10:20:42 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796953816
-2026-12-11 10:20:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 10:20:44 IST fit 5.2/10 'AI Web App Architecture Plan' matched=['api', 'web app', 'website', 'ai', 'ai integration']
-2026-12-11 10:20:44 IST pending: added 1, queue 2
 2026-12-11 10:20:44 IST webhook: holding 2 pending, 10m gap, next in ~2 min
 2026-12-11 10:20:44 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Web App Architecture Plan=5.2
 2026-12-11 10:22:58 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796953953
@@ -498,3 +494,7 @@
 2026-12-11 13:46:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 13:46:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:46:59 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 13:48:59 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796966314
+2026-12-11 13:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 13:48:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 13:48:59 IST scan done: 64 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
