@@ -1,9 +1,3 @@
-2026-12-10 23:18:26 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bangun Toko Online untuk Produk=3.6
-2026-12-10 23:20:25 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796914200
-2026-12-10 23:20:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 23:20:28 IST fit 1.3/10 'Creative Abstract Business Card -- 3' matched=['ai']
-2026-12-10 23:20:31 IST fit 1.8/10 'Creative Abstract Business Card - 23/11/2025 18:25 EST' matched=['website', 'ai']
-2026-12-10 23:20:33 IST fit 0.3/10 'Creative Abstract Business Card -- 2' matched=['website', 'ai']
 2026-12-10 23:20:36 IST fit 1.3/10 'Creative Abstract Business Card' matched=['ai']
 2026-12-10 23:20:38 IST fit 6.5/10 'AI Workflow Automation Specialist' matched=['automation workflow', 'automation', 'ai', 'ai integration']
 2026-12-10 23:20:38 IST pending: added 1, queue 2
@@ -498,3 +492,9 @@
 2026-12-11 10:37:00 IST fit 0.0/10 'Build Cross-Platform Paid Calling App' matched=[]
 2026-12-11 10:37:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 10:37:00 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Cross-Platform Paid Calling App=0.0
+2026-12-11 10:38:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796954914
+2026-12-11 10:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 10:39:00 IST fit 7.8/10 'Build an AI-Powered Digital School with Realistic AI Teachers, Live Classes and Interactive Smart Board' matched=['chatbot', 'voice agent', 'dashboard', 'api', 'web app', 'ai', 'ai integration']
+2026-12-11 10:39:00 IST pending: added 1, queue 1
+2026-12-11 10:39:00 IST webhook: holding 1 pending, 10m gap, next in ~4 min
+2026-12-11 10:39:00 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build an AI-Powered Digital School with =7.8
