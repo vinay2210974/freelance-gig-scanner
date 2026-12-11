@@ -1,11 +1,3 @@
-2026-12-11 12:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 12:48:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 12:48:59 IST scan done: 72 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 12:50:59 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1796962834
-2026-12-11 12:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 12:51:00 IST fit 0.0/10 'Instagram & WhatsApp Post Designer' matched=['whatsapp']
-2026-12-11 12:51:02 IST fit 0.0/10 'Instagram & WhatsApp Post Designer -- 2' matched=['whatsapp']
-2026-12-11 12:51:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 12:51:02 IST scan done: 73 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram & WhatsApp Post Designer=0.0, Instagram & WhatsApp Post Designer -- 2=0.0
 2026-12-11 12:53:00 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1796962955
 2026-12-11 12:53:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-11 16:33:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 16:33:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 16:33:14 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 16:35:14 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1796976290
+2026-12-11 16:35:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 16:35:16 IST fit 6.0/10 'Hlo builder I has urgent requirements of ai lead generation sytem developer for us,uk based clients -- 2' matched=['chatbot', 'ai lead gen', 'website', 'automation', 'ai']
+2026-12-11 16:35:16 IST pending: added 1, queue 1
+2026-12-11 16:35:16 IST webhook: flushing 1 (queue had 1)
+2026-12-11 16:35:16 IST webhook HTTP 200 (1 gig(s))
+2026-12-11 16:35:16 IST webhook flushed 1, 0 still pending
+2026-12-11 16:35:16 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Hlo builder I has urgent requirements of=6.0
