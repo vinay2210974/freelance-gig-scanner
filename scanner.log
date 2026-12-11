@@ -1,8 +1,3 @@
-2026-12-11 13:20:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 13:20:59 IST scan done: 71 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 13:22:58 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796964754
-2026-12-11 13:22:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 13:22:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:22:58 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 13:24:59 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796964874
 2026-12-11 13:24:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-11 17:05:16 IST fit 0.0/10 'Grow Automotive Brand and Local Leads' matched=['website', 'whatsapp']
 2026-12-11 17:05:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 17:05:16 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow Automotive Brand and Local Leads=0.0
+2026-12-11 17:07:15 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1796978211
+2026-12-11 17:07:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 17:07:16 IST fit 0.0/10 'DTG Print Placement Tech Packs' matched=['ai']
+2026-12-11 17:07:16 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 17:07:16 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: DTG Print Placement Tech Packs=0.0
