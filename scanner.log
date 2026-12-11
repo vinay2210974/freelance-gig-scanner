@@ -1,7 +1,3 @@
-2026-12-11 08:06:45 IST fit 0.0/10 'Monetize Books With Amazon Sales' matched=[]
-2026-12-11 08:06:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 08:06:45 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Monetize Books With Amazon Sales=0.0
-2026-12-11 08:08:43 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1796945896
 2026-12-11 08:08:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 08:08:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 08:08:43 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-11 11:35:05 IST fit 0.0/10 'ARKit Facial Rigger Needed' matched=[]
 2026-12-11 11:35:05 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:35:05 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile App for Digital Sales=0.0, ARKit Facial Rigger Needed=0.0
+2026-12-11 11:37:00 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796958395
+2026-12-11 11:37:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 11:37:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 11:37:00 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
