@@ -1,7 +1,3 @@
-2026-12-11 12:08:59 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1796960314
-2026-12-11 12:08:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 12:09:01 IST fit 0.0/10 'Isi dan Rangkum Survei Pelanggan' matched=['website']
-2026-12-11 12:09:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 12:09:01 IST scan done: 68 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Isi dan Rangkum Survei Pelanggan=0.0
 2026-12-11 12:10:59 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796960434
 2026-12-11 12:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-11 15:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:48:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:48:59 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 15:50:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796973634
+2026-12-11 15:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 15:50:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 15:50:59 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
