@@ -1,7 +1,3 @@
-2026-12-11 13:14:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 13:15:00 IST fit 0.0/10 'Remove Unknown Meta Business Email' matched=[]
-2026-12-11 13:15:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 13:15:00 IST scan done: 72 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remove Unknown Meta Business Email=0.0
 2026-12-11 13:16:59 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796964394
 2026-12-11 13:16:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 13:17:00 IST fit 2.0/10 'Set Up Sellbird AI Outreach' matched=['automation', 'ai', 'ai integration']
@@ -498,3 +494,7 @@
 2026-12-11 16:57:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 16:57:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 16:57:15 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 16:59:15 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796977730
+2026-12-11 16:59:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 16:59:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 16:59:15 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
