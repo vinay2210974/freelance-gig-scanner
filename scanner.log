@@ -1,7 +1,3 @@
-2026-12-11 13:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 13:10:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 13:10:59 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 13:12:59 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1796964155
 2026-12-11 13:12:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 13:12:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:12:59 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-11 16:53:20 IST fit 0.8/10 'USA Outbound Sales Call Agent' matched=[]
 2026-12-11 16:53:20 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 16:53:20 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Generate Web Development Client Leads=0.0, USA Outbound Sales Call Agent=0.8
+2026-12-11 16:55:15 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796977491
+2026-12-11 16:55:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 16:55:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 16:55:15 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
