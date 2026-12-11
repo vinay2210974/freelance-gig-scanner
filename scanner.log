@@ -1,9 +1,3 @@
-2026-12-11 19:01:18 IST fit 2.0/10 'Commission Sales Reps in USA - AI System for Restaurants 20% Recurring' matched=['ai']
-2026-12-11 19:01:18 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 19:01:18 IST scan done: 54 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Solana Token Launchpad Platform=2.2, Commission Sales Reps in USA - AI System=2.0
-2026-12-11 19:03:14 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796985170
-2026-12-11 19:03:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 19:03:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 19:03:14 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 19:05:14 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1796985290
 2026-12-11 19:05:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-11 22:37:33 IST fit 1.2/10 'Remote Recruitment Consultant for Ireland' matched=[]
 2026-12-11 22:37:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 22:37:33 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote Recruitment Consultant for Irelan=1.2
+2026-12-11 22:39:30 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796998144
+2026-12-11 22:39:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 22:39:32 IST fit 0.0/10 'Business Website for New Enquiries' matched=['website']
+2026-12-11 22:39:34 IST fit 3.6/10 'Classify 2025 Tax Expenses' matched=['ai agent', 'ai']
+2026-12-11 22:39:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 22:39:34 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Website for New Enquiries=0.0, Classify 2025 Tax Expenses=3.6
