@@ -1,7 +1,3 @@
-2026-12-11 08:02:56 IST fit 0.0/10 'Humanize History Documentary Scripts' matched=['ai']
-2026-12-11 08:02:58 IST fit 0.0/10 'US Family Travel Email List' matched=[]
-2026-12-11 08:03:00 IST fit 0.0/10 'Book PE Consulting Intro Meetings' matched=[]
-2026-12-11 08:03:02 IST fit 0.0/10 'Product Image Quality Reviewer' matched=['ai']
 2026-12-11 08:03:03 IST fit 0.0/10 'Teach Me AI App Reels' matched=['ai']
 2026-12-11 08:03:05 IST fit 0.0/10 'Review Marketing Sample Quality' matched=['website']
 2026-12-11 08:03:07 IST fit 4.3/10 'QA Testing for SaaS Launch' matched=['dashboard', 'web app', 'website', 'automation']
@@ -498,3 +494,7 @@
 2026-12-11 11:13:00 IST fit 0.0/10 'Commission-Based Web Design Lead Generation' matched=['website']
 2026-12-11 11:13:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:13:00 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Web Design Lead Generat=0.0
+2026-12-11 11:14:59 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1796957074
+2026-12-11 11:14:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 11:14:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 11:14:59 IST scan done: 64 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
