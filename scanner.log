@@ -1,8 +1,3 @@
-2026-12-11 17:33:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 17:33:17 IST fit 0.0/10 'SEO Strategy for Lead Generation -- 3' matched=['dashboard', 'website', 'scraping']
-2026-12-11 17:33:17 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 17:33:17 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Strategy for Lead Generation -- 3=0.0
-2026-12-11 17:35:15 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796979890
 2026-12-11 17:35:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 17:35:16 IST fit 0.0/10 'Policy Data Extraction to Excel' matched=[]
 2026-12-11 17:35:18 IST fit 4.7/10 'Experienced Java Backend API Developer' matched=['api integration', 'api', 'ai', 'ai integration']
@@ -498,3 +493,8 @@
 2026-12-11 21:09:17 IST fit 4.4/10 'Animación 3D IA y capacitación' matched=['gpt', 'ai', 'prompt engineering']
 2026-12-11 21:09:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 21:09:17 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Animación 3D IA y capacitación=4.4
+2026-12-11 21:11:15 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796992851
+2026-12-11 21:11:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 21:11:17 IST fit 0.0/10 'Match Website to Image Mockup' matched=['website']
+2026-12-11 21:11:17 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 21:11:17 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Match Website to Image Mockup=0.0
