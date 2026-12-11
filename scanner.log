@@ -1,8 +1,3 @@
-2026-12-11 11:46:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 11:46:59 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 11:48:59 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1796959114
-2026-12-11 11:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 11:48:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:48:59 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 11:50:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796959235
 2026-12-11 11:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-11 15:26:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:26:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:26:58 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 15:28:58 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796972314
+2026-12-11 15:28:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 15:29:00 IST fit 1.3/10 'Kajabi Site Migration and Cleanup' matched=['automation']
+2026-12-11 15:29:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 15:29:00 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Kajabi Site Migration and Cleanup=1.3
