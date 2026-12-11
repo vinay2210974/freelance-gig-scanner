@@ -1,8 +1,3 @@
-2026-12-11 09:26:46 IST fit 1.2/10 'Comprehensive 3D Human Anatomy Model' matched=['ai']
-2026-12-11 09:26:46 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 09:26:46 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Team Lunch Approval Automation=2.4, Comprehensive 3D Human Anatomy Model=1.2
-2026-12-11 09:28:42 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1796950696
-2026-12-11 09:28:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 09:28:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 09:28:42 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 09:30:43 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1796950816
@@ -498,3 +493,8 @@
 2026-12-11 12:51:02 IST fit 0.0/10 'Instagram & WhatsApp Post Designer -- 2' matched=['whatsapp']
 2026-12-11 12:51:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 12:51:02 IST scan done: 73 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram & WhatsApp Post Designer=0.0, Instagram & WhatsApp Post Designer -- 2=0.0
+2026-12-11 12:53:00 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1796962955
+2026-12-11 12:53:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 12:53:01 IST fit 1.2/10 'Collect Nigerian & South African English Videos' matched=['ai']
+2026-12-11 12:53:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 12:53:01 IST scan done: 74 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Collect Nigerian & South African English=1.2
