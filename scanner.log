@@ -1,11 +1,3 @@
-2026-12-11 09:56:42 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 09:58:42 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796952496
-2026-12-11 09:58:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 09:58:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 09:58:42 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 10:00:42 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1796952616
-2026-12-11 10:00:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 10:00:44 IST fit 0.0/10 'Custom Legal Consultation Platform Development' matched=['dashboard', 'website', 'whatsapp']
 2026-12-11 10:00:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 10:00:44 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Custom Legal Consultation Platform Devel=0.0
 2026-12-11 10:02:42 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1796952736
@@ -498,3 +490,11 @@
 2026-12-11 13:22:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 13:22:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:22:58 IST scan done: 70 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 13:24:59 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1796964874
+2026-12-11 13:24:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 13:25:01 IST fit 8.3/10 'Formación práctica en IA y automatización' matched=['gpt', 'chatbot', 'automation workflow', 'automation', 'ai', 'ai integration']
+2026-12-11 13:25:01 IST pending: added 1, queue 1
+2026-12-11 13:25:01 IST webhook: flushing 1 (queue had 1)
+2026-12-11 13:25:02 IST webhook HTTP 200 (1 gig(s))
+2026-12-11 13:25:02 IST webhook flushed 1, 0 still pending
+2026-12-11 13:25:02 IST scan done: 70 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Formación práctica en IA y automatizació=8.3
