@@ -1,7 +1,3 @@
-2026-12-11 08:25:16 IST fit 0.0/10 'AI Kids Videos Creation' matched=['ai']
-2026-12-11 08:25:16 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 08:25:16 IST scan done: 36 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Kids Videos Creation -- 2=0.0, AI Kids Videos Creation=0.0
-2026-12-11 08:26:43 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1796946977
 2026-12-11 08:26:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 08:26:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 08:26:43 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-11 11:54:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 11:54:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:54:59 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 11:56:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796959595
+2026-12-11 11:56:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 11:56:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 11:56:59 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
