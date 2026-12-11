@@ -1,8 +1,3 @@
-2026-12-11 15:14:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 15:14:59 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 15:16:59 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1796971594
-2026-12-11 15:16:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 15:17:01 IST fit 1.2/10 'BIM Outsourcing Lead Generation' matched=[]
 2026-12-11 15:17:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:17:01 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: BIM Outsourcing Lead Generation=1.2
 2026-12-11 15:18:59 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796971714
@@ -498,3 +493,8 @@
 2026-12-11 18:55:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 18:55:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 18:55:15 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 18:57:15 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796984811
+2026-12-11 18:57:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 18:57:17 IST fit 3.7/10 'cold call excutive -- 4' matched=['genai', 'website', 'ai']
+2026-12-11 18:57:17 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 18:57:17 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: cold call excutive -- 4=3.7
