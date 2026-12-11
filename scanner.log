@@ -1,7 +1,3 @@
-2026-12-11 15:56:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 15:56:58 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 15:58:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796974114
-2026-12-11 15:58:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:59:01 IST fit 0.0/10 'Google Play Usability Testers Needed' matched=[]
 2026-12-11 15:59:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:59:01 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play Usability Testers Needed=0.0
@@ -498,3 +494,7 @@
 2026-12-11 19:33:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 19:33:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 19:33:15 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 19:35:15 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1796987090
+2026-12-11 19:35:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 19:35:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 19:35:15 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
