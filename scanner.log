@@ -1,7 +1,3 @@
-2026-12-11 14:48:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 14:48:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 14:48:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 14:50:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796970035
 2026-12-11 14:50:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 14:50:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 14:50:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-11 18:31:16 IST fit 4.5/10 'Tableau Dashboard Enhancement Project' matched=['python', 'dashboard']
 2026-12-11 18:31:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 18:31:16 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tableau Dashboard Enhancement Project=4.5
+2026-12-11 18:33:15 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796983371
+2026-12-11 18:33:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 18:33:15 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 18:33:15 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
