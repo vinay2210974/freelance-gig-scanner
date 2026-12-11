@@ -1,8 +1,3 @@
-2026-12-11 10:57:04 IST fit 0.2/10 'Record Dutch Sentences for AI' matched=['ai']
-2026-12-11 10:57:04 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 10:57:04 IST scan done: 54 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission salesperson for website packa=0.0, Record Dutch Sentences for AI=0.2
-2026-12-11 10:58:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796956114
-2026-12-11 10:58:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 10:59:01 IST fit 0.0/10 'Sales Caller Book and Close Coastal Pro Connect Remote' matched=['website']
 2026-12-11 10:59:04 IST fit 1.2/10 'Sapphic Office Comedy Book Cover' matched=['ai']
 2026-12-11 10:59:06 IST fit 0.0/10 'Onsite Document Verification in Nîmes' matched=[]
@@ -498,3 +493,8 @@
 2026-12-11 14:31:00 IST fit 0.0/10 'Traffic Gaming mobile app for Indian Audience -- 2' matched=[]
 2026-12-11 14:31:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 14:31:00 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Traffic Gaming mobile app for Indian Aud=0.0
+2026-12-11 14:32:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796968954
+2026-12-11 14:32:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 14:33:00 IST fit 2.9/10 'Sistem Penawaran Kerja Terintegrasi' matched=['api', 'automation', 'whatsapp']
+2026-12-11 14:33:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 14:33:00 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sistem Penawaran Kerja Terintegrasi=2.9
