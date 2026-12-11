@@ -1,7 +1,3 @@
-2026-12-11 08:05:14 IST fit 5.6/10 'Digital Agency Sales Growth Partner' matched=['ai lead gen', 'website', 'automation', 'ai', 'whatsapp']
-2026-12-11 08:05:17 IST fit 0.0/10 'Migrate Google Email to Exchange' matched=[]
-2026-12-11 08:05:18 IST fit 0.0/10 '15 Mins Job! Film my FINISHED app on YOUR OWN Apple TV + iPhone (no development) -- 2' matched=[]
-2026-12-11 08:05:20 IST fit 7.4/10 'Connect WhatsApp Business to Lark Base' matched=['automation workflow', 'api integration', 'api', 'automation', 'whatsapp']
 2026-12-11 08:05:22 IST fit 0.0/10 'India-Wide Freelance Photo & Video Network' matched=['whatsapp']
 2026-12-11 08:05:24 IST fit 0.0/10 'Hire Local Photographers Across India' matched=['whatsapp']
 2026-12-11 08:05:26 IST fit 1.9/10 'U.S. Market Expansion Partner & Co-Founder — Software Development' matched=['automation', 'ai']
@@ -498,3 +494,7 @@
 2026-12-11 11:27:03 IST fit 0.0/10 'Promote Premium Website Design Services -- 2' matched=['website']
 2026-12-11 11:27:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:27:03 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Promote Premium Website Design Services =0.0
+2026-12-11 11:28:58 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1796957914
+2026-12-11 11:28:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 11:28:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 11:28:58 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
