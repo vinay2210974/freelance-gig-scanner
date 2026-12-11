@@ -1,8 +1,3 @@
-2026-12-11 17:53:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 17:53:14 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 17:53:14 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 17:55:14 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796981090
-2026-12-11 17:55:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 17:55:16 IST fit 4.8/10 'Romance AI Chatbot Storytelling Tester' matched=['chatbot', 'ai']
 2026-12-11 17:55:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 17:55:16 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Romance AI Chatbot Storytelling Tester=4.8
@@ -498,3 +493,8 @@
 2026-12-11 21:29:17 IST fit 0.8/10 'Character Model Sheet for 3D Animation – Original Dark Sci-Fi Series' matched=['ai']
 2026-12-11 21:29:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 21:29:17 IST scan done: 64 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Character Model Sheet for 3D Animation –=0.8
+2026-12-11 21:31:15 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1796994051
+2026-12-11 21:31:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 21:31:17 IST fit 1.4/10 'Chile Website Flow Testing' matched=['website']
+2026-12-11 21:31:17 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 21:31:17 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Chile Website Flow Testing=1.4
