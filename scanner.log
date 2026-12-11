@@ -1,7 +1,3 @@
-2026-12-10 20:54:02 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-10 20:56:02 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1796905537
-2026-12-10 20:56:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 20:56:04 IST fit 0.0/10 'Edit Engaging Real Estate Reels' matched=[]
 2026-12-10 20:56:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-10 20:56:04 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Edit Engaging Real Estate Reels=0.0
 2026-12-10 20:58:01 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1796905657
@@ -498,3 +494,7 @@
 2026-12-11 08:06:45 IST fit 0.0/10 'Monetize Books With Amazon Sales' matched=[]
 2026-12-11 08:06:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 08:06:45 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Monetize Books With Amazon Sales=0.0
+2026-12-11 08:08:43 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1796945896
+2026-12-11 08:08:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 08:08:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 08:08:43 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
