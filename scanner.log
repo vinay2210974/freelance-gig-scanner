@@ -1,8 +1,3 @@
-2026-12-10 23:18:25 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1796914080
-2026-12-10 23:18:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-10 23:18:26 IST fit 3.6/10 'Bangun Toko Online untuk Produk' matched=['api integration', 'api', 'website']
-2026-12-10 23:18:26 IST pending: added 0, queue 1
-2026-12-10 23:18:26 IST webhook: holding 1 pending, 10m gap, next in ~6 min
 2026-12-10 23:18:26 IST scan done: 65 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bangun Toko Online untuk Produk=3.6
 2026-12-10 23:20:25 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1796914200
 2026-12-10 23:20:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-11 10:34:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 10:34:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 10:34:59 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 10:36:58 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796954794
+2026-12-11 10:36:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 10:37:00 IST fit 0.0/10 'Build Cross-Platform Paid Calling App' matched=[]
+2026-12-11 10:37:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 10:37:00 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Cross-Platform Paid Calling App=0.0
