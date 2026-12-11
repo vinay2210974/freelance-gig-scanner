@@ -1,7 +1,3 @@
-2026-12-11 11:07:02 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Javanese Digital Wedding Invitation=0.0
-2026-12-11 11:08:59 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796956714
-2026-12-11 11:08:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 11:09:02 IST fit 2.1/10 'Genuine Community Marketing for KundaliMatches' matched=['gpt', 'website', 'ai']
 2026-12-11 11:09:03 IST fit 0.0/10 'Experienced SEO Expert Required for Adult-Oriented Website – Technical SEO and Compliance – 4-Month Project' matched=['website', 'scraping']
 2026-12-11 11:09:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:09:03 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Genuine Community Marketing for KundaliM=2.1, Experienced SEO Expert Required for Adul=0.0
@@ -498,3 +494,7 @@
 2026-12-11 14:44:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 14:44:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 14:44:58 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 14:46:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796969794
+2026-12-11 14:46:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 14:46:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 14:46:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
