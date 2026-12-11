@@ -1,9 +1,3 @@
-2026-12-11 16:03:13 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 16:05:13 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1796974488
-2026-12-11 16:05:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 16:05:13 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 16:05:13 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 16:07:13 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1796974608
 2026-12-11 16:07:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 16:07:15 IST fit 1.3/10 'travel kitty' matched=['ai']
 2026-12-11 16:07:15 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-11 19:41:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 19:41:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 19:41:14 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 19:43:15 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796987570
+2026-12-11 19:43:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 19:43:16 IST fit 0.8/10 'Microsoft 365 Account Recovery' matched=[]
+2026-12-11 19:43:18 IST fit 0.9/10 'Build Operational BI Dashboard' matched=['dashboard']
+2026-12-11 19:43:18 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 19:43:18 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Microsoft 365 Account Recovery=0.8, Build Operational BI Dashboard=0.9
