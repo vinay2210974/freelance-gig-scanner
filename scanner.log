@@ -1,9 +1,3 @@
-2026-12-11 18:15:15 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796982291
-2026-12-11 18:15:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 18:15:15 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 18:15:15 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 18:17:15 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1796982411
-2026-12-11 18:17:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 18:17:17 IST fit 0.0/10 'Freelance Digital Marketing & Performance Marketing Specialist' matched=['website']
 2026-12-11 18:17:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 18:17:17 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Freelance Digital Marketing & Performanc=0.0
@@ -498,3 +492,9 @@
 2026-12-11 21:51:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 21:51:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 21:51:31 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 21:53:30 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1796995384
+2026-12-11 21:53:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 21:53:32 IST fit 5.0/10 'Full-Stack Developer – Clean, Ad-Free Streaming Web App (VidBinge UI + TMDB)' matched=['api integration', 'api', 'web app', 'website', 'scraping']
+2026-12-11 21:53:32 IST pending: added 1, queue 1
+2026-12-11 21:53:32 IST webhook: holding 1 pending, 10m gap, next in ~6 min
+2026-12-11 21:53:32 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Full-Stack Developer – Clean, Ad-Free St=5.0
