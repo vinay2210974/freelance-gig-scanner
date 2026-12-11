@@ -1,8 +1,3 @@
-2026-12-11 13:56:59 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 13:58:58 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796966914
-2026-12-11 13:58:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 13:59:00 IST fit 0.7/10 'ESP32-S3 Battery Device Firmware Development' matched=[]
-2026-12-11 13:59:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 13:59:00 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: ESP32-S3 Battery Device Firmware Develop=0.7
 2026-12-11 14:00:58 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796967034
 2026-12-11 14:00:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-11 17:43:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 17:43:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 17:43:15 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 17:45:15 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796980490
+2026-12-11 17:45:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 17:45:17 IST fit 3.1/10 'Remote Technical Recruiter for Startup' matched=['machine learning', 'ai']
+2026-12-11 17:45:17 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 17:45:17 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote Technical Recruiter for Startup=3.1
