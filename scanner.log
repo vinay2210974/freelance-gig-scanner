@@ -1,11 +1,3 @@
-2026-12-11 11:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 11:38:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 11:38:59 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 11:40:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1796958635
-2026-12-11 11:40:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 11:40:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 11:40:59 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 11:42:59 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796958754
 2026-12-11 11:42:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 11:42:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 11:42:59 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-11 15:20:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 15:20:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 15:20:59 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-11 15:22:59 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1796971954
+2026-12-11 15:22:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-11 15:23:02 IST fit 2.7/10 'Enhance Healthcare Data Quality Pipelines' matched=['python']
+2026-12-11 15:23:03 IST fit 0.0/10 'Luxury SEO Blog Writer' matched=[]
+2026-12-11 15:23:05 IST fit 0.0/10 'Promote Music in College WhatsApp Groups' matched=['whatsapp']
+2026-12-11 15:23:06 IST fit 2.1/10 'Check AI Channel Monetization Eligibility' matched=['chatbot', 'ai']
+2026-12-11 15:23:06 IST webhook: pending empty (fit_alert 5.0)
+2026-12-11 15:23:06 IST scan done: 45 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enhance Healthcare Data Quality Pipeline=2.7, Luxury SEO Blog Writer=0.0, Promote Music in College WhatsApp Groups=0.0, Check AI Channel Monetization Eligibilit=2.1
