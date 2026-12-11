@@ -1,4 +1,3 @@
-2026-12-11 19:57:16 IST fit 1.7/10 'Optimize Astrology App Monetization' matched=['ai']
 2026-12-11 19:57:18 IST fit 0.0/10 'One-Page Reflection Submission Form' matched=['website', 'automation', 'whatsapp']
 2026-12-11 19:57:18 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 19:57:18 IST scan done: 64 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Optimize Astrology App Monetization=1.7, One-Page Reflection Submission Form=0.0
@@ -498,3 +497,4 @@
 2026-12-12 02:31:04 IST outside scan window (now 2026-12-12 02:31 IST), skipping
 2026-12-12 02:41:04 IST outside scan window (now 2026-12-12 02:41 IST), skipping
 2026-12-12 02:51:04 IST outside scan window (now 2026-12-12 02:51 IST), skipping
+2026-12-12 03:01:05 IST outside scan window (now 2026-12-12 03:01 IST), skipping
