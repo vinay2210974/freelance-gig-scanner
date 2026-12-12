@@ -1,8 +1,3 @@
-2026-12-11 20:37:16 IST fit 0.0/10 'Online Reputation Management & Brand Building for A D Infra' matched=['website']
-2026-12-11 20:37:16 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 20:37:16 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Online Reputation Management & Brand Bui=0.0
-2026-12-11 20:39:15 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796990930
-2026-12-11 20:39:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 20:39:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 20:39:15 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 20:41:15 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1796991050
@@ -498,3 +493,8 @@
 2026-12-12 08:15:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 08:15:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 08:15:45 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 08:17:46 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1797032840
+2026-12-12 08:17:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 08:17:48 IST fit 0.0/10 'Korean localisation, payment integration and paid acquisition — UK tea brand entering Korea' matched=['website']
+2026-12-12 08:17:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 08:17:48 IST scan done: 23 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Korean localisation, payment integration=0.0
