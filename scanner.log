@@ -1,7 +1,3 @@
-2026-12-11 23:05:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 23:05:33 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Design Farm Management App UI/UX=0.0
-2026-12-11 23:07:32 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1796999825
-2026-12-11 23:07:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 23:07:34 IST fit 0.0/10 'Corporate Aruba Trip Video' matched=['ai']
 2026-12-11 23:07:35 IST fit 0.0/10 'Promote My Website on Social Media' matched=['website']
 2026-12-11 23:07:37 IST fit 0.0/10 'Hindi Voice Dubbing for Videos' matched=[]
@@ -498,3 +494,7 @@
 2026-12-12 10:54:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:54:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:54:00 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 10:56:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797042335
+2026-12-12 10:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 10:56:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 10:56:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
