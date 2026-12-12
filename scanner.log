@@ -1,4 +1,3 @@
-2026-12-12 20:02:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 20:02:14 IST fit 3.9/10 'Custom Windows Browser for Metaverse Learn' matched=['api integration', 'api', 'website']
 2026-12-12 20:02:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 20:02:14 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Custom Windows Browser for Metaverse Lea=3.9
@@ -498,3 +497,4 @@
 2026-12-13 03:02:36 IST outside scan window (now 2026-12-13 03:02 IST), skipping
 2026-12-13 03:12:36 IST outside scan window (now 2026-12-13 03:12 IST), skipping
 2026-12-13 03:22:36 IST outside scan window (now 2026-12-13 03:22 IST), skipping
+2026-12-13 03:32:37 IST outside scan window (now 2026-12-13 03:32 IST), skipping
