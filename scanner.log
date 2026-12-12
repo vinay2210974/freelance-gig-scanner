@@ -1,7 +1,3 @@
-2026-12-11 23:19:32 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 23:21:31 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797000665
-2026-12-11 23:21:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 23:21:33 IST fit 0.8/10 'Food Microbiology eBook Content Development' matched=[]
 2026-12-11 23:21:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 23:21:33 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Food Microbiology eBook Content Developm=0.8
 2026-12-11 23:23:30 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797000784
@@ -498,3 +494,7 @@
 2026-12-12 11:08:03 IST fit 0.0/10 'VX670 Offline Transaction Download' matched=[]
 2026-12-12 11:08:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 11:08:03 IST scan done: 35 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android Closed Test and Web QA=1.1, VX670 Offline Transaction Download=0.0
+2026-12-12 11:10:00 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1797043175
+2026-12-12 11:10:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 11:10:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 11:10:00 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
