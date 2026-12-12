@@ -1,8 +1,3 @@
-2026-12-12 09:16:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 09:16:02 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Prevention STIs in marginalized communit=0.0
-2026-12-12 09:18:00 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797036455
-2026-12-12 09:18:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 09:18:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 09:18:00 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 09:20:00 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797036574
 2026-12-12 09:20:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-12 13:00:02 IST pending: added 0, queue 1
 2026-12-12 13:00:02 IST webhook: holding 1 pending, 10m gap, next in ~6 min
 2026-12-12 13:00:02 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: USA Consumer Lead Qualification Calls=0.0
+2026-12-12 13:02:00 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797049894
+2026-12-12 13:02:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 13:02:00 IST pending: added 0, queue 1
+2026-12-12 13:02:00 IST webhook: holding 1 pending, 10m gap, next in ~4 min
+2026-12-12 13:02:00 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
