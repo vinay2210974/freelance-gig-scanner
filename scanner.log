@@ -1,8 +1,3 @@
-2026-12-12 16:46:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 16:46:12 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 16:46:12 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 16:48:15 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797063469
-2026-12-12 16:48:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 16:48:15 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 16:48:15 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 16:50:13 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797063589
@@ -498,3 +493,8 @@
 2026-12-12 20:28:14 IST fit 1.1/10 'Build an Interactive Excel Sales Dashboard' matched=['dashboard']
 2026-12-12 20:28:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 20:28:14 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build an Interactive Excel Sales Dashboa=1.1
+2026-12-12 20:30:12 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797076788
+2026-12-12 20:30:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 20:30:14 IST fit 2.7/10 'Website for gaming bating' matched=['dashboard', 'api integration', 'api', 'website']
+2026-12-12 20:30:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 20:30:14 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website for gaming bating=2.7
