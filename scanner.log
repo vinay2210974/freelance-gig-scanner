@@ -1,7 +1,3 @@
-2026-12-12 08:11:46 IST fit 1.9/10 'Test Project Management Web App' matched=['web app', 'website', 'automation']
-2026-12-12 08:11:46 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 08:11:46 IST scan done: 21 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test Project Management Web App=1.9
-2026-12-12 08:13:45 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797032601
 2026-12-12 08:13:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 08:13:48 IST fit 0.0/10 'Image and Video Data Tagging' matched=[]
 2026-12-12 08:13:48 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-12 12:00:02 IST fit 0.0/10 'Mobile App Development From Scratch' matched=['dashboard']
 2026-12-12 12:00:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:00:02 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile App Development From Scratch=0.0
+2026-12-12 12:02:00 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797046294
+2026-12-12 12:02:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 12:02:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 12:02:00 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
