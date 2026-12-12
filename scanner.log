@@ -1,8 +1,3 @@
-2026-12-12 09:01:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 09:01:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 09:01:45 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 09:03:45 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797035600
-2026-12-12 09:03:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 09:03:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 09:03:45 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 09:05:45 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797035720
@@ -498,3 +493,8 @@
 2026-12-12 12:48:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 12:48:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:48:00 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 12:50:00 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797049174
+2026-12-12 12:50:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 12:50:01 IST fit 0.0/10 'Website Kasino Uang Asli' matched=['website']
+2026-12-12 12:50:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 12:50:01 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Kasino Uang Asli=0.0
