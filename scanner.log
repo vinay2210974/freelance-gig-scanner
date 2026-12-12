@@ -1,4 +1,3 @@
-2026-12-12 20:06:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 20:06:14 IST fit 0.1/10 'Business Website with Appointment Booking -- 2' matched=['website', 'automation']
 2026-12-12 20:06:16 IST fit 0.1/10 'Business Website with Appointment Booking' matched=['website', 'automation']
 2026-12-12 20:06:16 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +497,4 @@
 2026-12-13 04:32:37 IST outside scan window (now 2026-12-13 04:32 IST), skipping
 2026-12-13 04:42:36 IST outside scan window (now 2026-12-13 04:42 IST), skipping
 2026-12-13 04:52:36 IST outside scan window (now 2026-12-13 04:52 IST), skipping
+2026-12-13 05:02:37 IST outside scan window (now 2026-12-13 05:02 IST), skipping
