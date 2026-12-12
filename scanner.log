@@ -1,8 +1,3 @@
-2026-12-12 10:04:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 10:06:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797039334
-2026-12-12 10:06:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 10:06:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 10:06:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 10:08:00 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797039455
 2026-12-12 10:08:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:08:00 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-12 13:44:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 13:44:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 13:44:00 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 13:46:00 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797052534
+2026-12-12 13:46:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 13:46:02 IST fit 2.8/10 'Build SaaS Restaurant Management Platform' matched=['python', 'api', 'website', 'django']
+2026-12-12 13:46:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 13:46:02 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build SaaS Restaurant Management Platfor=2.8
