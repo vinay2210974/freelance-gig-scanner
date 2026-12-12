@@ -1,12 +1,3 @@
-2026-12-12 08:01:55 IST fit 0.0/10 'E-commerce Website & Growth Marketing Strategy' matched=['website']
-2026-12-12 08:01:57 IST fit 0.0/10 'Grow Marathi-English Instagram Reels' matched=[]
-2026-12-12 08:01:59 IST fit 0.0/10 'Glass Products Delivery App' matched=[]
-2026-12-12 08:02:01 IST fit 0.0/10 'Ethnic Wear UGC Reviews for Reels' matched=['whatsapp']
-2026-12-12 08:02:02 IST fit 0.2/10 'Quotex Binary Bot' matched=['python', 'machine learning', 'ai']
-2026-12-12 08:02:04 IST fit 0.0/10 'Build Real-Money Colour Prediction Website' matched=['website']
-2026-12-12 08:02:06 IST fit 0.0/10 'Remote Cantonese–English Phone Interpreter (Hiring 10, Mon–Fri Daytime ET)' matched=[]
-2026-12-12 08:02:08 IST fit 1.1/10 'AI Pharma Video Creation' matched=['ai']
-2026-12-12 08:02:10 IST fit 0.0/10 'Live-In Assistant — Room, Board & Pay' matched=['website']
 2026-12-12 08:02:11 IST fit 1.2/10 'EU Supplement Packaging Design Partner' matched=['ai']
 2026-12-12 08:02:13 IST fit 0.0/10 'Office Assistant — Full-Time, Calls, Scheduling & Marketing (Remote)' matched=['website']
 2026-12-12 08:02:15 IST fit 0.0/10 'Sales Assistant — Vendor Outreach Caller (Remote)' matched=[]
@@ -498,3 +489,12 @@
 2026-12-12 11:46:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 11:46:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 11:46:00 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 11:48:00 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797045455
+2026-12-12 11:48:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 11:48:02 IST fit 0.0/10 'Generate Qualified Home Security Leads' matched=[]
+2026-12-12 11:48:03 IST fit 0.0/10 'Desain Kreatif untuk Kebutuhan Bisnis' matched=['website']
+2026-12-12 11:48:05 IST fit 5.9/10 'Develop Reusable LLM Skills for Software Requirements Specifications' matched=['llm', 'ai', 'prompt engineering']
+2026-12-12 11:48:05 IST pending: added 1, queue 1
+2026-12-12 11:48:05 IST webhook: drop large-language-model/Develop-Reusable-LLM-Skills-for live bids 59 status active
+2026-12-12 11:48:05 IST webhook: nothing biddable after live recheck
+2026-12-12 11:48:05 IST scan done: 40 fetched, 3 page-checked, 3 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Generate Qualified Home Security Leads=0.0, Desain Kreatif untuk Kebutuhan Bisnis=0.0, Develop Reusable LLM Skills for Software=5.9
