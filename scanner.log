@@ -1,9 +1,3 @@
-2026-12-11 23:21:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 23:21:33 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Food Microbiology eBook Content Developm=0.8
-2026-12-11 23:23:30 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797000784
-2026-12-11 23:23:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 23:23:32 IST fit 1.0/10 'AI Site Management Developer' matched=['website', 'ai', 'ai integration']
-2026-12-11 23:23:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 23:23:32 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Site Management Developer=1.0
 2026-12-11 23:25:31 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797000904
 2026-12-11 23:25:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-12 11:10:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 11:10:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 11:10:00 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 11:11:59 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797043294
+2026-12-12 11:11:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 11:12:02 IST fit 1.4/10 'Tourism website' matched=['api integration', 'api', 'website']
+2026-12-12 11:12:04 IST fit 0.0/10 "Complete SEO Optimization to Rank My Website on Google's First Page – Target #1 Position3" matched=['website', 'scraping']
+2026-12-12 11:12:04 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 11:12:04 IST scan done: 37 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tourism website=1.4, Complete SEO Optimization to Rank My Web=0.0
