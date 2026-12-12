@@ -1,7 +1,3 @@
-2026-12-12 14:27:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797055054
-2026-12-12 14:27:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 14:27:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 14:27:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 14:30:00 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797055174
 2026-12-12 14:30:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 14:30:01 IST fit 0.0/10 'Elevate Our Social Media Presence' matched=[]
@@ -498,3 +494,7 @@
 2026-12-12 18:18:14 IST fit 0.0/10 'Instagram Camera Comparison Video' matched=[]
 2026-12-12 18:18:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 18:18:14 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram Camera Comparison Video=0.0
+2026-12-12 18:20:12 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1797068988
+2026-12-12 18:20:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 18:20:12 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 18:20:12 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
