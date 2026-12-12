@@ -1,8 +1,3 @@
-2026-12-12 07:41:21 IST outside scan window (now 2026-12-12 07:41 IST), skipping
-2026-12-12 07:51:20 IST outside scan window (now 2026-12-12 07:51 IST), skipping
-2026-12-12 08:01:45 IST freelancer.in API: 22/22 queries ok, 86 unique projects since 1797011645
-2026-12-12 08:01:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 08:01:47 IST fit 0.0/10 'Review Our Fantasy Film Privately' matched=['ai']
 2026-12-12 08:01:48 IST fit 1.3/10 'Offline Survey App and Dashboard' matched=['dashboard', 'api']
 2026-12-12 08:01:50 IST fit 1.3/10 'B2B SaaS Lead Generation Specialist( Target Based + Commission Based Only+ No Any Help and Tools Provided By Us)' matched=['ai']
 2026-12-12 08:01:52 IST fit 0.0/10 'Vendedores Digitales Remotos por Comisión' matched=['whatsapp']
@@ -498,3 +493,8 @@
 2026-12-12 11:42:01 IST fit 0.0/10 'Mobile App Content Creation' matched=[]
 2026-12-12 11:42:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 11:42:01 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile App Content Creation=0.0
+2026-12-12 11:44:00 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797045214
+2026-12-12 11:44:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 11:44:01 IST fit 0.0/10 'UAE Student Survey Research(Only people based in UAE should apply)' matched=[]
+2026-12-12 11:44:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 11:44:01 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UAE Student Survey Research(Only people =0.0
