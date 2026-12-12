@@ -1,7 +1,3 @@
-2026-12-12 18:34:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 18:34:14 IST fit 0.0/10 'Balas Chat Pelanggan WhatsApp' matched=['whatsapp']
-2026-12-12 18:34:14 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 18:34:14 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Balas Chat Pelanggan WhatsApp=0.0
 2026-12-12 18:36:13 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797069948
 2026-12-12 18:36:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 18:36:13 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-12 22:14:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 22:14:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 22:14:35 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 22:16:36 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797083169
+2026-12-12 22:16:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 22:16:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 22:16:36 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
