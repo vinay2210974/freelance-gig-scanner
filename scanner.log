@@ -1,7 +1,3 @@
-2026-12-12 08:39:45 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 08:41:47 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797034281
-2026-12-12 08:41:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 08:41:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 08:41:47 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 08:43:45 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797034400
 2026-12-12 08:43:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-12 12:28:02 IST fit 0.0/10 'Inspiring NGO Website Content' matched=['website']
 2026-12-12 12:28:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:28:02 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Inspiring NGO Website Content=0.0
+2026-12-12 12:29:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797047974
+2026-12-12 12:29:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 12:29:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 12:29:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
