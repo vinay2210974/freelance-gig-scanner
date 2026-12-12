@@ -1,7 +1,3 @@
-2026-12-11 21:53:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 21:53:32 IST fit 5.0/10 'Full-Stack Developer – Clean, Ad-Free Streaming Web App (VidBinge UI + TMDB)' matched=['api integration', 'api', 'web app', 'website', 'scraping']
-2026-12-11 21:53:32 IST pending: added 1, queue 1
-2026-12-11 21:53:32 IST webhook: holding 1 pending, 10m gap, next in ~6 min
 2026-12-11 21:53:32 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Full-Stack Developer – Clean, Ad-Free St=5.0
 2026-12-11 21:55:31 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1796995504
 2026-12-11 21:55:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-12 09:38:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 09:38:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 09:38:00 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 09:40:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797037774
+2026-12-12 09:40:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 09:40:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 09:40:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
