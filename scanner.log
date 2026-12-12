@@ -1,7 +1,3 @@
-2026-12-12 09:05:47 IST fit 1.2/10 'Configure OpenCode, Gitea and GitMCP' matched=[]
-2026-12-12 09:05:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 09:05:47 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Configure OpenCode, Gitea and GitMCP=1.2
-2026-12-12 09:07:45 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797035840
 2026-12-12 09:07:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 09:07:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 09:07:45 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-12 12:52:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 12:52:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:52:00 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 12:53:59 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797049414
+2026-12-12 12:53:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 12:53:59 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 12:53:59 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
