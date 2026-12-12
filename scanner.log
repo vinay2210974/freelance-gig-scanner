@@ -1,8 +1,3 @@
-2026-12-12 10:39:59 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 10:42:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797041494
-2026-12-12 10:42:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 10:42:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 10:42:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 10:43:59 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797041614
 2026-12-12 10:43:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:43:59 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-12 14:18:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 14:18:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 14:18:00 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 14:20:00 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797054575
+2026-12-12 14:20:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 14:20:02 IST fit 0.0/10 'Affiliate Partners for Course Enrolments' matched=['website']
+2026-12-12 14:20:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 14:20:02 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affiliate Partners for Course Enrolments=0.0
