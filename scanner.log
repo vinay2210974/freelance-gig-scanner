@@ -1,4 +1,3 @@
-2026-12-12 20:02:14 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Custom Windows Browser for Metaverse Lea=3.9
 2026-12-12 20:04:12 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797075228
 2026-12-12 20:04:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 20:04:12 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +497,4 @@
 2026-12-13 03:32:37 IST outside scan window (now 2026-12-13 03:32 IST), skipping
 2026-12-13 03:42:37 IST outside scan window (now 2026-12-13 03:42 IST), skipping
 2026-12-13 03:52:36 IST outside scan window (now 2026-12-13 03:52 IST), skipping
+2026-12-13 04:02:36 IST outside scan window (now 2026-12-13 04:02 IST), skipping
