@@ -1,9 +1,3 @@
-2026-12-12 18:00:18 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 18:00:18 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 18:02:13 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797067908
-2026-12-12 18:02:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 18:02:13 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 18:02:13 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 18:04:12 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797068028
 2026-12-12 18:04:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 18:04:14 IST fit 0.0/10 'Service Booking Website Build' matched=['dashboard', 'api', 'website']
@@ -498,3 +492,9 @@
 2026-12-12 21:40:38 IST fit 0.0/10 'High-Converting Product Website Copy' matched=['website']
 2026-12-12 21:40:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 21:40:38 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: High-Converting Product Website Copy=0.0
+2026-12-12 21:42:35 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797081129
+2026-12-12 21:42:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 21:42:37 IST fit 4.8/10 'Virtual Assistant for Home Care Agency' matched=['automation workflow', 'ai lead gen', 'automation', 'ai']
+2026-12-12 21:42:39 IST fit 0.0/10 'Build a Mobile Sales App' matched=['website']
+2026-12-12 21:42:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 21:42:39 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Virtual Assistant for Home Care Agency=4.8, Build a Mobile Sales App=0.0
