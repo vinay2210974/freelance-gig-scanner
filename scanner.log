@@ -1,7 +1,3 @@
-2026-12-12 12:24:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 12:24:01 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Actress Needed for Newsreader Audio=1.7
-2026-12-12 12:26:00 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797047734
-2026-12-12 12:26:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 12:26:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:26:00 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 12:28:00 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797047855
@@ -498,3 +494,7 @@
 2026-12-12 16:04:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 16:04:12 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 16:04:12 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 16:06:13 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797060949
+2026-12-12 16:06:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 16:06:13 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 16:06:13 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
