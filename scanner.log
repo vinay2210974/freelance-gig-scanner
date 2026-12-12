@@ -1,9 +1,3 @@
-2026-12-12 10:27:59 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797040654
-2026-12-12 10:27:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 10:27:59 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 10:27:59 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 10:30:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797040774
-2026-12-12 10:30:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:30:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:30:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 10:32:00 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797040894
@@ -498,3 +492,9 @@
 2026-12-12 14:04:01 IST pending: added 0, queue 1
 2026-12-12 14:04:01 IST webhook: holding 1 pending, 10m gap, next in ~2 min
 2026-12-12 14:04:01 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hindi Horror Cartoon Animator Needed=1.4
+2026-12-12 14:06:00 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797053734
+2026-12-12 14:06:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 14:06:01 IST fit 0.0/10 'Digital Software Store Website' matched=['api', 'website']
+2026-12-12 14:06:01 IST pending: added 0, queue 1
+2026-12-12 14:06:01 IST webhook: holding 1 pending, 10m gap, next in ~0 min
+2026-12-12 14:06:01 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Software Store Website=0.0
