@@ -1,8 +1,3 @@
-2026-12-12 12:20:00 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 12:22:00 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797047495
-2026-12-12 12:22:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 12:22:02 IST fit 0.0/10 'Bulk Email Marketing Solution' matched=[]
-2026-12-12 12:22:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:22:02 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bulk Email Marketing Solution=0.0
 2026-12-12 12:23:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797047614
 2026-12-12 12:23:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-12 16:00:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 16:00:13 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 16:00:13 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 16:02:13 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797060709
+2026-12-12 16:02:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 16:02:14 IST fit 3.0/10 'Japanese Business Development Specialist (EN/JP) | IT Outsourcing & Partnerships' matched=['web app', 'automation', 'ai']
+2026-12-12 16:02:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 16:02:14 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Japanese Business Development Specialist=3.0
