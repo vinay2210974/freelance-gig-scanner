@@ -1,8 +1,3 @@
-2026-12-11 22:25:31 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796997304
-2026-12-11 22:25:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 22:25:33 IST fit 1.6/10 'Indian Participants for AI Photo Study' matched=['ai']
-2026-12-11 22:25:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 22:25:33 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indian Participants for AI Photo Study=1.6
 2026-12-11 22:27:31 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1796997424
 2026-12-11 22:27:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 22:27:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-12 10:14:01 IST fit 0.0/10 'Admission Posters and AI Videos' matched=['ai']
 2026-12-12 10:14:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:14:01 IST scan done: 27 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Admission Posters and AI Videos=0.0
+2026-12-12 10:16:00 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797039934
+2026-12-12 10:16:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 10:16:01 IST fit 0.0/10 'Commission-Based UAE Client & Referral Partner Acquisition - 10/12/2026 23:34 EST' matched=['website', 'whatsapp']
+2026-12-12 10:16:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 10:16:01 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based UAE Client & Referral P=0.0
