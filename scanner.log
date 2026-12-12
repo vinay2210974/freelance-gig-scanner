@@ -1,12 +1,3 @@
-2026-12-11 22:39:32 IST fit 0.0/10 'Business Website for New Enquiries' matched=['website']
-2026-12-11 22:39:34 IST fit 3.6/10 'Classify 2025 Tax Expenses' matched=['ai agent', 'ai']
-2026-12-11 22:39:34 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 22:39:34 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Website for New Enquiries=0.0, Classify 2025 Tax Expenses=3.6
-2026-12-11 22:41:31 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1796998265
-2026-12-11 22:41:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 22:41:33 IST fit 0.0/10 'Repair Outlook Inbox Space Error -- 2' matched=[]
-2026-12-11 22:41:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 22:41:33 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Repair Outlook Inbox Space Error -- 2=0.0
 2026-12-11 22:43:30 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1796998384
 2026-12-11 22:43:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-11 22:43:30 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +489,12 @@
 2026-12-12 10:30:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:30:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:30:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 10:32:00 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797040894
+2026-12-12 10:32:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 10:32:01 IST fit 7.4/10 'Build AI-Powered EdTech Career development Platform with admin panel , CRM and SEO' matched=['voice agent', 'dashboard', 'api', 'website', 'ai', 'ai integration', 'whatsapp']
+2026-12-12 10:32:03 IST fit 0.8/10 'Tata Motors DCF Financial Model' matched=[]
+2026-12-12 10:32:03 IST pending: added 1, queue 1
+2026-12-12 10:32:03 IST webhook: flushing 1 (queue had 1)
+2026-12-12 10:32:03 IST webhook HTTP 200 (1 gig(s))
+2026-12-12 10:32:03 IST webhook flushed 1, 0 still pending
+2026-12-12 10:32:03 IST scan done: 28 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build AI-Powered EdTech Career developme=7.4, Tata Motors DCF Financial Model=0.8
