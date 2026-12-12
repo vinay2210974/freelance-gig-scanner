@@ -1,8 +1,3 @@
-2026-12-12 10:00:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 10:00:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 10:02:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797039094
-2026-12-12 10:02:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 10:02:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:02:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 10:04:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797039215
 2026-12-12 10:04:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-12 13:40:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 13:40:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 13:40:00 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 13:42:00 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797052295
+2026-12-12 13:42:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 13:42:02 IST fit 0.0/10 'Automate Excel Sales Data Sync' matched=['automation']
+2026-12-12 13:42:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 13:42:02 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Automate Excel Sales Data Sync=0.0
