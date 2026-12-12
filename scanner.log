@@ -1,9 +1,3 @@
-2026-12-11 23:01:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 23:01:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-11 23:01:31 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 23:03:31 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1796999584
-2026-12-11 23:03:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 23:03:31 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 23:03:31 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-11 23:05:31 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1796999705
 2026-12-11 23:05:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-12 10:50:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:50:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:50:00 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 10:52:00 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797042095
+2026-12-12 10:52:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 10:52:02 IST fit 0.3/10 'Live Chat Community Moderator' matched=[]
+2026-12-12 10:52:03 IST fit 0.8/10 'Live Chat Community Moderator -- 2' matched=[]
+2026-12-12 10:52:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 10:52:03 IST scan done: 30 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Live Chat Community Moderator=0.3, Live Chat Community Moderator -- 2=0.8
