@@ -1,9 +1,3 @@
-2026-12-12 19:48:13 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797074269
-2026-12-12 19:48:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 19:48:13 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 19:48:13 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 19:50:13 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797074388
-2026-12-12 19:50:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 19:50:13 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 19:50:13 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 19:52:12 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797074508
@@ -498,3 +492,9 @@
 2026-12-12 23:28:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 23:28:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 23:28:36 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 23:30:36 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797087610
+2026-12-12 23:30:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 23:30:38 IST fit 0.2/10 'Premium Sportswear E-Commerce Website' matched=['dashboard', 'website', 'whatsapp']
+2026-12-12 23:30:39 IST fit 1.3/10 'Local SEO and GEO Growth' matched=['website', 'ai']
+2026-12-12 23:30:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 23:30:39 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Sportswear E-Commerce Website=0.2, Local SEO and GEO Growth=1.3
