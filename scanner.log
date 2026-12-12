@@ -1,7 +1,3 @@
-2026-12-12 12:22:02 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bulk Email Marketing Solution=0.0
-2026-12-12 12:23:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797047614
-2026-12-12 12:23:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 12:24:01 IST fit 1.7/10 'Actress Needed for Newsreader Audio' matched=['ai']
 2026-12-12 12:24:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 12:24:01 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Actress Needed for Newsreader Audio=1.7
 2026-12-12 12:26:00 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797047734
@@ -498,3 +494,7 @@
 2026-12-12 16:02:14 IST fit 3.0/10 'Japanese Business Development Specialist (EN/JP) | IT Outsourcing & Partnerships' matched=['web app', 'automation', 'ai']
 2026-12-12 16:02:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 16:02:14 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Japanese Business Development Specialist=3.0
+2026-12-12 16:04:12 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797060828
+2026-12-12 16:04:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 16:04:12 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 16:04:12 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
