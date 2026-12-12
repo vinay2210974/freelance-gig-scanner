@@ -1,8 +1,3 @@
-2026-12-12 10:46:00 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797041734
-2026-12-12 10:46:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 10:46:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 10:46:00 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 10:48:00 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797041855
 2026-12-12 10:48:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:48:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:48:00 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-12 14:22:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 14:22:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 14:22:00 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 14:24:00 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797054814
+2026-12-12 14:24:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 14:24:01 IST fit 1.6/10 'Email Campaigns for More Bookings' matched=['automation']
+2026-12-12 14:24:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 14:24:01 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Email Campaigns for More Bookings=1.6
