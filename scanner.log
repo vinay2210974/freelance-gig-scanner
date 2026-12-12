@@ -1,8 +1,3 @@
-2026-12-12 18:48:13 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 18:48:13 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 18:50:14 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797070788
-2026-12-12 18:50:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 18:50:14 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 18:50:14 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-12 18:52:12 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797070908
 2026-12-12 18:52:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-12 22:26:40 IST fit 4.0/10 'AI Communication App for Separating Partners' matched=['chatbot', 'ai']
 2026-12-12 22:26:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 22:26:40 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Downtown Café Marketing Proposal=0.0, AI Communication App for Separating Part=4.0
+2026-12-12 22:28:36 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797083889
+2026-12-12 22:28:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 22:28:37 IST fit 0.0/10 'Sell Fully Functional Wallpaper App for Laptops - "LiveWall"' matched=['website']
+2026-12-12 22:28:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 22:28:37 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sell Fully Functional Wallpaper App for =0.0
