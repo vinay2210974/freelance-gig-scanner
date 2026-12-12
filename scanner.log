@@ -1,8 +1,3 @@
-2026-12-11 22:33:31 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-11 22:35:30 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796997904
-2026-12-11 22:35:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-11 22:35:32 IST fit 0.0/10 'Paquete Creativo para LístaloYa LATAM' matched=['whatsapp']
-2026-12-11 22:35:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-11 22:35:32 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Paquete Creativo para LístaloYa LATAM=0.0
 2026-12-11 22:37:31 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1796998025
 2026-12-11 22:37:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-12 10:24:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 10:24:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 10:24:00 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-12 10:26:00 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797040535
+2026-12-12 10:26:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-12 10:26:02 IST fit 0.0/10 'Energetic Gaming Shorts Editor' matched=[]
+2026-12-12 10:26:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-12 10:26:02 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Energetic Gaming Shorts Editor=0.0
