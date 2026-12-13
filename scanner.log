@@ -1,7 +1,3 @@
-2026-12-13 14:23:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 14:23:33 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 14:25:33 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797141307
-2026-12-13 14:25:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 14:25:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 14:25:33 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 14:27:32 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797141427
@@ -498,3 +494,7 @@
 2026-12-13 18:11:33 IST fit 1.6/10 'AI Product Explainer Animation' matched=['ai']
 2026-12-13 18:11:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 18:11:33 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Product Explainer Animation=1.6
+2026-12-13 18:13:33 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797154987
+2026-12-13 18:13:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 18:13:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 18:13:33 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
