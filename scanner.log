@@ -1,8 +1,3 @@
-2026-12-13 15:09:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 15:09:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 15:09:33 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 15:11:32 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797144067
-2026-12-13 15:11:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 15:11:33 IST fit 0.0/10 'Find Official Infinity Stars Audio' matched=[]
 2026-12-13 15:11:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 15:11:33 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Official Infinity Stars Audio=0.0
@@ -498,3 +493,8 @@
 2026-12-13 18:55:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 18:55:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 18:55:32 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 18:57:32 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797157626
+2026-12-13 18:57:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 18:57:34 IST fit 1.7/10 'Non-China channel partners wanted — up to 50% of project profit' matched=['ai']
+2026-12-13 18:57:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 18:57:34 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Non-China channel partners wanted — up t=1.7
