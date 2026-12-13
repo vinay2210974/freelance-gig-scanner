@@ -1,8 +1,3 @@
-2026-12-13 19:21:46 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 19:23:47 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797159201
-2026-12-13 19:23:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 19:23:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 19:23:47 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 19:25:46 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797159321
 2026-12-13 19:25:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 19:25:46 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-13 23:05:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 23:05:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 23:05:48 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 23:07:48 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797172642
+2026-12-13 23:07:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 23:07:49 IST fit 0.0/10 'Affiliate Marketing Expert Needed to Generate Real Sales for HP GoSlim in Serbia' matched=['website']
+2026-12-13 23:07:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 23:07:49 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affiliate Marketing Expert Needed to Gen=0.0
