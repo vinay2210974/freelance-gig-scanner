@@ -1,7 +1,3 @@
-2026-12-13 12:33:17 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 12:33:17 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 12:35:16 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797134690
-2026-12-13 12:35:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 12:35:18 IST fit 0.0/10 'Balasan WhatsApp untuk Meningkatkan Penjualan' matched=['chatbot', 'whatsapp']
 2026-12-13 12:35:18 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 12:35:18 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Balasan WhatsApp untuk Meningkatkan Penj=0.0
@@ -498,3 +494,7 @@
 2026-12-13 16:23:37 IST webhook HTTP 200 (1 gig(s))
 2026-12-13 16:23:37 IST webhook flushed 1, 0 still pending
 2026-12-13 16:23:37 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: android app=0.0, WhatsApp XR con IA y RA=6.7
+2026-12-13 16:25:32 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797148506
+2026-12-13 16:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 16:25:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 16:25:32 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
