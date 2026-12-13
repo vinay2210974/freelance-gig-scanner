@@ -1,9 +1,3 @@
-2026-12-13 18:21:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 18:21:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 18:21:32 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 18:23:32 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797155586
-2026-12-13 18:23:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 18:23:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 18:23:32 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 18:25:32 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797155706
 2026-12-13 18:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-13 22:05:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 22:05:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 22:05:47 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 22:07:47 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797169041
+2026-12-13 22:07:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 22:07:49 IST fit 0.0/10 "Grandma's Birthday Movie Editing" matched=[]
+2026-12-13 22:07:50 IST fit 0.0/10 'Sell Trademarked E-Commerce Website' matched=['website']
+2026-12-13 22:07:50 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 22:07:50 IST scan done: 43 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grandma's Birthday Movie Editing=0.0, Sell Trademarked E-Commerce Website=0.0
