@@ -1,7 +1,3 @@
-2026-12-13 17:35:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 17:35:32 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 17:37:32 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797152826
-2026-12-13 17:37:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 17:37:34 IST fit 1.2/10 'Professional Personal Biography Writer for only wikipedia' matched=['website', 'ai']
 2026-12-13 17:37:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 17:37:34 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Professional Personal Biography Writer f=1.2
@@ -498,3 +494,7 @@
 2026-12-13 21:15:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 21:15:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 21:15:47 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 21:17:47 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797166041
+2026-12-13 21:17:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 21:17:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 21:17:47 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
