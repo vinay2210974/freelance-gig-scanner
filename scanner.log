@@ -1,7 +1,3 @@
-2026-12-13 13:39:32 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 13:41:32 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797138666
-2026-12-13 13:41:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 13:41:34 IST fit 0.0/10 'SEO Articles for Customer Questions' matched=['website']
 2026-12-13 13:41:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 13:41:34 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Articles for Customer Questions=0.0
 2026-12-13 13:43:32 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797138786
@@ -498,3 +494,7 @@
 2026-12-13 17:31:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 17:31:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 17:31:32 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 17:33:32 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1797152587
+2026-12-13 17:33:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 17:33:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 17:33:32 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
