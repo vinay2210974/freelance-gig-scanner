@@ -1,7 +1,3 @@
-2026-12-13 14:39:33 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Nexrall AI Promo Video=2.1
-2026-12-13 14:41:32 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797142266
-2026-12-13 14:41:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 14:41:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 14:41:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 14:43:32 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797142386
 2026-12-13 14:43:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-13 18:27:34 IST fit 4.2/10 'AI Metal Fabrication Quote Generator' matched=['machine learning', 'automation', 'ai']
 2026-12-13 18:27:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 18:27:34 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Metal Fabrication Quote Generator=4.2
+2026-12-13 18:29:33 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797155947
+2026-12-13 18:29:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 18:29:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 18:29:33 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
