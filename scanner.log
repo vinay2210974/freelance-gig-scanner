@@ -1,11 +1,3 @@
-2026-12-12 23:26:38 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hand-Sketched Pet Portrait=0.0
-2026-12-12 23:28:36 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797087490
-2026-12-12 23:28:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 23:28:36 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 23:28:36 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 23:30:36 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797087610
-2026-12-12 23:30:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 23:30:38 IST fit 0.2/10 'Premium Sportswear E-Commerce Website' matched=['dashboard', 'website', 'whatsapp']
 2026-12-12 23:30:39 IST fit 1.3/10 'Local SEO and GEO Growth' matched=['website', 'ai']
 2026-12-12 23:30:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 23:30:39 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Sportswear E-Commerce Website=0.2, Local SEO and GEO Growth=1.3
@@ -498,3 +490,11 @@
 2026-12-13 11:09:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 11:09:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 11:09:16 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 11:11:16 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1797129650
+2026-12-13 11:11:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 11:11:18 IST fit 7.8/10 'CTO for AI Game Platform' matched=['llm', 'genai', 'machine learning', 'ai', 'prompt engineering']
+2026-12-13 11:11:18 IST pending: added 1, queue 1
+2026-12-13 11:11:18 IST webhook: flushing 1 (queue had 1)
+2026-12-13 11:11:19 IST webhook HTTP 200 (1 gig(s))
+2026-12-13 11:11:19 IST webhook flushed 1, 0 still pending
+2026-12-13 11:11:19 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: CTO for AI Game Platform=7.8
