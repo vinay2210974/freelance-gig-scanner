@@ -1,7 +1,3 @@
-2026-12-13 15:35:31 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797145506
-2026-12-13 15:35:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 15:35:31 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 15:35:31 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 15:37:32 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797145626
 2026-12-13 15:37:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 15:37:32 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-13 19:17:48 IST fit 0.0/10 'Music Academy Legal Policies Drafting' matched=['website']
 2026-12-13 19:17:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 19:17:48 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Music Academy Legal Policies Drafting=0.0
+2026-12-13 19:19:47 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797158962
+2026-12-13 19:19:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 19:19:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 19:19:47 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
