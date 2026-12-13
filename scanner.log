@@ -1,7 +1,3 @@
-2026-12-13 18:47:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 18:47:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 18:47:33 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 18:49:33 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797157147
 2026-12-13 18:49:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 18:49:34 IST fit 0.0/10 'Create Investigative Whistleblowing Website Project' matched=['website']
 2026-12-13 18:49:34 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-13 22:27:49 IST fit 1.6/10 'Performance Marketing Agency / Specialist (Meta & Google Ads) for AI English Learning App – Paid Subscriptions & ROAS' matched=['ai']
 2026-12-13 22:27:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 22:27:49 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Performance Marketing Agency / Specialis=1.6
+2026-12-13 22:29:47 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797170361
+2026-12-13 22:29:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 22:29:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 22:29:47 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
