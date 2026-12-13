@@ -1,8 +1,3 @@
-2026-12-13 16:39:32 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 16:41:33 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797149467
-2026-12-13 16:41:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 16:41:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 16:41:33 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 16:43:33 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797149587
 2026-12-13 16:43:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 16:43:33 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-13 20:21:49 IST fit 0.8/10 'Penulisan Dokumen Bisnis Profesional' matched=[]
 2026-12-13 20:21:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 20:21:49 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Penulisan Dokumen Bisnis Profesional=0.8
+2026-12-13 20:23:47 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797162801
+2026-12-13 20:23:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 20:23:48 IST fit 0.0/10 'Professional UI/UX Portfolio Design | 6 Case Studies | Figma & Editorial Design' matched=['website']
+2026-12-13 20:23:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 20:23:48 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Professional UI/UX Portfolio Design | 6 =0.0
