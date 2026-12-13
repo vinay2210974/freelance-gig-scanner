@@ -1,8 +1,3 @@
-2026-12-13 14:05:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 14:05:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 14:05:32 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 14:07:32 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797140226
-2026-12-13 14:07:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 14:07:34 IST fit 0.0/10 'NGO Website Content That Inspires' matched=['website']
 2026-12-13 14:07:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 14:07:34 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NGO Website Content That Inspires=0.0
@@ -498,3 +493,8 @@
 2026-12-13 17:53:34 IST fit 0.8/10 'Acquire Truck Owners for Transport App' matched=[]
 2026-12-13 17:53:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 17:53:34 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Acquire Truck Owners for Transport App=0.8
+2026-12-13 17:55:32 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797153906
+2026-12-13 17:55:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 17:55:34 IST fit 2.4/10 'Master’s Application Statement Writing' matched=['ai', 'prompt engineering']
+2026-12-13 17:55:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 17:55:34 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Master’s Application Statement Writing=2.4
