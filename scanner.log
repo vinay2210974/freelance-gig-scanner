@@ -1,7 +1,3 @@
-2026-12-13 08:03:36 IST fit 0.0/10 'Versatile Virtual Assistant and Design Support' matched=[]
-2026-12-13 08:03:37 IST fit 0.0/10 'Spring Boot Website Development' matched=['api', 'website']
-2026-12-13 08:03:39 IST fit 0.0/10 'Faith-Based Apparel Sales Boost' matched=[]
-2026-12-13 08:03:40 IST fit 0.0/10 'Shopify Sales Growth Marketing Expert' matched=[]
 2026-12-13 08:03:42 IST fit 0.0/10 'Virtual Assistant for Email Management' matched=[]
 2026-12-13 08:03:43 IST fit 2.3/10 'AI Recruitment Sales Automation' matched=['website', 'scraping', 'automation', 'ai']
 2026-12-13 08:03:45 IST fit 0.0/10 'Inspiring NGO Website Content' matched=['website']
@@ -498,3 +494,7 @@
 2026-12-13 11:41:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 11:41:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 11:41:16 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 11:43:16 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797131570
+2026-12-13 11:43:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 11:43:16 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 11:43:16 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
