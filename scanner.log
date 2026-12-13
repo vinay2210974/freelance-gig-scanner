@@ -1,9 +1,3 @@
-2026-12-13 18:53:33 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797157387
-2026-12-13 18:53:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 18:53:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 18:53:33 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 18:55:32 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797157507
-2026-12-13 18:55:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 18:55:32 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 18:55:32 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 18:57:32 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797157626
@@ -498,3 +492,9 @@
 2026-12-13 22:33:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 22:33:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 22:33:48 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 22:35:48 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797170722
+2026-12-13 22:35:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 22:35:49 IST fit 4.4/10 'Multi-Platform Social Media Automation Bot' matched=['python', 'automation']
+2026-12-13 22:35:51 IST fit 0.0/10 'Sell Tea and Spice Products Online' matched=['whatsapp']
+2026-12-13 22:35:51 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 22:35:51 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Multi-Platform Social Media Automation B=4.4, Sell Tea and Spice Products Online=0.0
