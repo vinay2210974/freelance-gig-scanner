@@ -1,7 +1,3 @@
-2026-12-13 11:31:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 11:31:18 IST fit 1.3/10 'Modern Multi-Page Brochure Redesign' matched=['ai']
-2026-12-13 11:31:18 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 11:31:18 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern Multi-Page Brochure Redesign=1.3
 2026-12-13 11:33:17 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1797130971
 2026-12-13 11:33:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 11:33:17 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-13 15:21:34 IST fit 0.8/10 'Tekla Steel Detailing Training' matched=[]
 2026-12-13 15:21:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 15:21:34 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tekla Steel Detailing Training=0.8
+2026-12-13 15:23:32 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797144786
+2026-12-13 15:23:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 15:23:32 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 15:23:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
