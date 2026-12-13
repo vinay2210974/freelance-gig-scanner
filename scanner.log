@@ -1,7 +1,3 @@
-2026-12-13 17:19:32 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 17:19:32 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 17:21:33 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1797151867
-2026-12-13 17:21:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 17:21:34 IST fit 0.2/10 'Promote Coding Contest to Developers' matched=['python', 'web app', 'whatsapp']
 2026-12-13 17:21:36 IST fit 0.0/10 'Product Purchase & Unboxing Video Collaboration – Collectible Blind Boxes -- 3' matched=['website']
 2026-12-13 17:21:36 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-13 20:59:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 20:59:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 20:59:47 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 21:01:47 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797165082
+2026-12-13 21:01:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 21:01:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 21:01:47 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
