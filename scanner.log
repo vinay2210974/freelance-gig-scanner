@@ -1,8 +1,3 @@
-2026-12-12 22:48:36 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 22:50:36 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797085210
-2026-12-12 22:50:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 22:50:37 IST fit 0.0/10 'Find Buyers for My Web App' matched=['web app']
-2026-12-12 22:50:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 22:50:37 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Buyers for My Web App=0.0
 2026-12-12 22:52:36 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797085330
 2026-12-12 22:52:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-13 10:33:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 10:33:17 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 10:33:17 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 10:35:16 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797127490
+2026-12-13 10:35:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 10:35:18 IST fit 0.8/10 'Solar Panel Marketplace Application' matched=['api integration', 'api']
+2026-12-13 10:35:18 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 10:35:18 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Solar Panel Marketplace Application=0.8
