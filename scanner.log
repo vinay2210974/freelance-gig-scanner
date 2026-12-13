@@ -1,8 +1,3 @@
-2026-12-12 22:12:35 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797082929
-2026-12-12 22:12:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-12 22:12:35 IST webhook: pending empty (fit_alert 5.0)
-2026-12-12 22:12:35 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-12 22:14:35 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797083049
 2026-12-12 22:14:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-12 22:14:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-12 22:14:35 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +493,8 @@
 2026-12-13 09:53:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 09:53:16 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 09:53:16 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-13 09:55:17 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797125091
+2026-12-13 09:55:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-13 09:55:18 IST fit 0.0/10 'CapCut Tutor for YouTube Vlogs' matched=[]
+2026-12-13 09:55:18 IST webhook: pending empty (fit_alert 5.0)
+2026-12-13 09:55:18 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: CapCut Tutor for YouTube Vlogs=0.0
