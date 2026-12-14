@@ -1,7 +1,3 @@
-2026-12-14 12:28:43 IST fit 0.0/10 'influencer needed to Drive Organic Website Signups' matched=['website']
-2026-12-14 12:28:43 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 12:28:43 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: influencer needed to Drive Organic Websi=0.0
-2026-12-14 12:30:42 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797220817
 2026-12-14 12:30:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 12:30:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 12:30:42 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-14 16:08:46 IST fit 1.2/10 'Quick Legal Review of Freelance Developer Agreement – Australia & India by a qualifies Commercial or IP lawyer ONLY' matched=['website']
 2026-12-14 16:08:46 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 16:08:46 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter Contact Details in Excel=0.0, Quick Legal Review of Freelance Develope=1.2
+2026-12-14 16:10:42 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797234016
+2026-12-14 16:10:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 16:10:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 16:10:42 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
