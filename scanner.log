@@ -1,9 +1,3 @@
-2026-12-13 22:47:49 IST fit 0.0/10 'Website Penjualan Jasa Digital' matched=['website']
-2026-12-13 22:47:49 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 22:47:49 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Penjualan Jasa Digital=0.0
-2026-12-13 22:49:48 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797171562
-2026-12-13 22:49:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 22:49:50 IST fit 1.5/10 'AI Mobile App Home Design' matched=['ai']
 2026-12-13 22:49:50 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 22:49:50 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Mobile App Home Design=1.5
 2026-12-13 22:51:47 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797171682
@@ -498,3 +492,9 @@
 2026-12-14 10:26:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 10:26:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 10:26:24 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 10:28:24 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797213479
+2026-12-14 10:28:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 10:28:26 IST fit 3.8/10 'Gujarati Spiritual Audiobook Production' matched=['ai calling', 'ai']
+2026-12-14 10:28:27 IST fit 0.0/10 'Admin Customer Service Media Sosial' matched=['whatsapp']
+2026-12-14 10:28:27 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 10:28:27 IST scan done: 38 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Gujarati Spiritual Audiobook Production=3.8, Admin Customer Service Media Sosial=0.0
