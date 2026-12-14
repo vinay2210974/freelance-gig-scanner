@@ -1,8 +1,3 @@
-2026-12-14 09:22:28 IST scan done: 44 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Motorcycle CAD Engineering and Panel Des=0.0, Multi-Tenant Election Voter Management P=2.9
-2026-12-14 09:24:25 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797209638
-2026-12-14 09:24:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 09:24:25 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 09:24:25 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 09:26:24 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797209758
 2026-12-14 09:26:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 09:26:24 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-14 13:00:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 13:00:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 13:00:42 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 13:02:42 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797222736
+2026-12-14 13:02:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 13:02:43 IST fit 2.6/10 'Digital Content and Social Media Management Virtual Assistant Services -- 2' matched=['gpt']
+2026-12-14 13:02:43 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 13:02:43 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Content and Social Media Managem=2.6
