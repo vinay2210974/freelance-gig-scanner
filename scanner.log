@@ -1,8 +1,3 @@
-2026-12-14 13:00:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 13:00:42 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 13:00:42 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 13:02:42 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797222736
-2026-12-14 13:02:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 13:02:43 IST fit 2.6/10 'Digital Content and Social Media Management Virtual Assistant Services -- 2' matched=['gpt']
 2026-12-14 13:02:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 13:02:43 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Content and Social Media Managem=2.6
@@ -498,3 +493,8 @@
 2026-12-14 16:42:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 16:42:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 16:42:42 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 16:44:42 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797236057
+2026-12-14 16:44:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 16:44:44 IST fit 0.0/10 'Ketik Daftar Produk ke Word' matched=[]
+2026-12-14 16:44:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 16:44:44 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Ketik Daftar Produk ke Word=0.0
