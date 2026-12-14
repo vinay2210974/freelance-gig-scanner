@@ -1,8 +1,3 @@
-2026-12-14 08:36:24 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797206759
-2026-12-14 08:36:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 08:36:27 IST fit 8.2/10 'Build AI Marketing Intelligence Platform' matched=['llm', 'ai agent', 'automation workflow', 'dashboard', 'api integration', 'api', 'automation', 'ai']
-2026-12-14 08:36:27 IST pending: added 1, queue 1
-2026-12-14 08:36:27 IST webhook: holding 1 pending, 10m gap, next in ~2 min
 2026-12-14 08:36:27 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build AI Marketing Intelligence Platform=8.2
 2026-12-14 08:38:24 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797206878
 2026-12-14 08:38:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-14 12:14:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 12:14:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 12:14:24 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 12:16:26 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797219959
+2026-12-14 12:16:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 12:16:27 IST fit 1.2/10 'Health and Wellness Blog Writing' matched=['website']
+2026-12-14 12:16:27 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 12:16:27 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Health and Wellness Blog Writing=1.2
