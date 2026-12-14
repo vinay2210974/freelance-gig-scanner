@@ -1,7 +1,3 @@
-2026-12-14 09:26:24 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797209758
-2026-12-14 09:26:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 09:26:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 09:26:24 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 09:28:24 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797209879
 2026-12-14 09:28:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 09:28:24 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-14 13:02:43 IST fit 2.6/10 'Digital Content and Social Media Management Virtual Assistant Services -- 2' matched=['gpt']
 2026-12-14 13:02:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 13:02:43 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Content and Social Media Managem=2.6
+2026-12-14 13:04:42 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797222856
+2026-12-14 13:04:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 13:04:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 13:04:42 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
