@@ -1,9 +1,3 @@
-2026-12-14 09:14:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 09:14:24 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 09:16:24 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797209158
-2026-12-14 09:16:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 09:16:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 09:16:24 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 09:18:24 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797209278
 2026-12-14 09:18:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 09:18:24 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-14 12:52:45 IST webhook HTTP 200 (1 gig(s))
 2026-12-14 12:52:45 IST webhook flushed 1, 0 still pending
 2026-12-14 12:52:45 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Billing Support Call Assistant=7.8
+2026-12-14 12:54:42 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797222256
+2026-12-14 12:54:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 12:54:44 IST fit 0.0/10 'Build Infantiv’s Trusted Brand Strategy' matched=['website']
+2026-12-14 12:54:45 IST fit 0.0/10 'Nigerian & Kenyan Influencer Traffic Campaign' matched=['website']
+2026-12-14 12:54:45 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 12:54:45 IST scan done: 58 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Infantiv’s Trusted Brand Strategy=0.0, Nigerian & Kenyan Influencer Traffic Cam=0.0
