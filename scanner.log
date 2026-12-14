@@ -1,7 +1,3 @@
-2026-12-14 11:02:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 11:02:26 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Online Product Support Telecaller=0.0
-2026-12-14 11:04:25 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797215639
-2026-12-14 11:04:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 11:04:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 11:04:25 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 11:06:24 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797215758
@@ -498,3 +494,7 @@
 2026-12-14 14:42:46 IST fit 0.0/10 'Mobile Accessories E-Commerce Storefront' matched=['website']
 2026-12-14 14:42:46 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 14:42:46 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Targeted U.S. Loan Company Leads=0.0, Mobile Accessories E-Commerce Storefront=0.0
+2026-12-14 14:44:42 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797228857
+2026-12-14 14:44:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 14:44:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 14:44:42 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
