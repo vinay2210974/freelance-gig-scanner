@@ -1,7 +1,3 @@
-2026-12-13 22:13:51 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 22:13:51 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Rustic Condiment Label Design=0.8, Urgent Gold Savings App UI=0.1
-2026-12-13 22:15:48 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797169522
-2026-12-13 22:15:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-13 22:15:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 22:15:48 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 22:17:47 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797169642
@@ -498,3 +494,7 @@
 2026-12-14 09:52:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 09:52:24 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 09:52:24 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 09:54:24 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797211438
+2026-12-14 09:54:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 09:54:24 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 09:54:24 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
