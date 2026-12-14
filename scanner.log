@@ -1,8 +1,3 @@
-2026-12-14 18:32:58 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 18:34:58 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797242672
-2026-12-14 18:34:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 18:34:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 18:34:58 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 18:36:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797242793
 2026-12-14 18:36:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 18:36:59 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-14 22:09:04 IST fit 0.0/10 'Enrich LinkedIn Contacts With Emails' matched=['scraping']
 2026-12-14 22:09:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 22:09:04 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Simple Data Labeling Task (Beginners Wel=0.0, Enrich LinkedIn Contacts With Emails=0.0
+2026-12-14 22:11:01 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797255635
+2026-12-14 22:11:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 22:11:03 IST fit 0.0/10 'Blender Mentor for Cozy YouTube Animation' matched=[]
+2026-12-14 22:11:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 22:11:03 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Blender Mentor for Cozy YouTube Animatio=0.0
