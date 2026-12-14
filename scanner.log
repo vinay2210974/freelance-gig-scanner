@@ -1,7 +1,3 @@
-2026-12-14 12:00:25 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 12:02:25 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797219118
-2026-12-14 12:02:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 12:02:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 12:02:25 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 12:04:25 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797219238
 2026-12-14 12:04:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-14 15:42:45 IST fit 0.0/10 'Lending Service Provider App Development' matched=[]
 2026-12-14 15:42:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 15:42:45 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Lending Service Provider App Development=0.0, Lending Service Provider App Development=0.0
+2026-12-14 15:44:42 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797232457
+2026-12-14 15:44:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 15:44:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 15:44:42 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
