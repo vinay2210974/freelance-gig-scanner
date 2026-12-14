@@ -1,7 +1,3 @@
-2026-12-14 15:36:45 IST webhook HTTP 200 (1 gig(s))
-2026-12-14 15:36:45 IST webhook flushed 1, 0 still pending
-2026-12-14 15:36:45 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Business Development Ex=0.0
-2026-12-14 15:38:42 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797232097
 2026-12-14 15:38:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 15:38:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 15:38:42 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-14 19:21:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 19:21:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 19:21:00 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 19:23:01 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797245555
+2026-12-14 19:23:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 19:23:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 19:23:01 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
