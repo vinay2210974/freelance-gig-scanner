@@ -1,7 +1,3 @@
-2026-12-14 08:28:26 IST fit 8.3/10 'AI Mentor for Marketing Agency Growth' matched=['gpt', 'ai agent', 'automation workflow', 'automation', 'ai']
-2026-12-14 08:28:28 IST fit 0.0/10 'Build IBADAT ISLAM Android App' matched=[]
-2026-12-14 08:28:29 IST fit 0.0/10 'E-commerce Website Design' matched=['website']
-2026-12-14 08:28:31 IST fit 8.2/10 'Agency Partners: Add Recurring Revenue Reselling an AI Front Desk to Your Local-Business Clients -- 2' matched=['chatbot', 'voice agent', 'automation', 'ai', 'ai integration']
 2026-12-14 08:28:31 IST pending: added 2, queue 2
 2026-12-14 08:28:31 IST webhook: flushing 2 (queue had 2)
 2026-12-14 08:28:32 IST webhook HTTP 200 (2 gig(s))
@@ -498,3 +494,7 @@
 2026-12-14 12:04:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 12:04:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 12:04:25 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 12:06:24 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797219359
+2026-12-14 12:06:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 12:06:24 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 12:06:24 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
