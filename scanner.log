@@ -1,7 +1,3 @@
-2026-12-14 14:22:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 14:22:45 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Targeted Business Contact List=0.0, Cold Calling Executives for Website Sale=2.4
-2026-12-14 14:24:42 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797227656
-2026-12-14 14:24:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 14:24:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 14:24:42 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 14:26:42 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797227777
@@ -498,3 +494,7 @@
 2026-12-14 18:00:45 IST fit 0.0/10 'Entry-Level Remote Marketing Assistant (Freelance)' matched=['website']
 2026-12-14 18:00:45 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 18:00:45 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Website Design and Build=0.0, Entry-Level Remote Marketing Assistant (=0.0
+2026-12-14 18:02:58 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797240752
+2026-12-14 18:02:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 18:02:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 18:02:58 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
