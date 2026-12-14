@@ -1,8 +1,3 @@
-2026-12-14 12:52:44 IST pending: added 1, queue 1
-2026-12-14 12:52:44 IST webhook: flushing 1 (queue had 1)
-2026-12-14 12:52:45 IST webhook HTTP 200 (1 gig(s))
-2026-12-14 12:52:45 IST webhook flushed 1, 0 still pending
-2026-12-14 12:52:45 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Billing Support Call Assistant=7.8
 2026-12-14 12:54:42 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797222256
 2026-12-14 12:54:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 12:54:44 IST fit 0.0/10 'Build Infantiv’s Trusted Brand Strategy' matched=['website']
@@ -498,3 +493,8 @@
 2026-12-14 16:32:44 IST fit 0.0/10 'Diagnose Google Traffic and CTR Decline' matched=['website']
 2026-12-14 16:32:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 16:32:44 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Diagnose Google Traffic and CTR Decline=0.0
+2026-12-14 16:34:42 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797235457
+2026-12-14 16:34:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 16:34:44 IST fit 0.0/10 'Drive UAE e-Invoicing Webinar Registrations -- 2' matched=[]
+2026-12-14 16:34:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 16:34:44 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive UAE e-Invoicing Webinar Registrati=0.0
