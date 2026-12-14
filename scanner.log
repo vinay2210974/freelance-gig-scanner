@@ -1,7 +1,3 @@
-2026-12-14 11:12:29 IST webhook: flushing 1 (queue had 1)
-2026-12-14 11:12:29 IST webhook HTTP 200 (1 gig(s))
-2026-12-14 11:12:29 IST webhook flushed 1, 0 still pending
-2026-12-14 11:12:29 IST scan done: 39 fetched, 3 page-checked, 3 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build an Integrated ISO Management Syste=5.8, Research Product Prices Online=0.0, Absolute Beginner Level YouTube Editor R=0.0
 2026-12-14 11:14:24 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797216238
 2026-12-14 11:14:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 11:14:25 IST fit 0.0/10 'Drive UAE e-Invoicing Webinar Registrations' matched=[]
@@ -498,3 +494,7 @@
 2026-12-14 14:52:44 IST fit 0.0/10 'Excel Book Copy Typing' matched=[]
 2026-12-14 14:52:44 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 14:52:44 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Book Copy Typing=0.0
+2026-12-14 14:54:42 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797229456
+2026-12-14 14:54:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 14:54:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 14:54:42 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
