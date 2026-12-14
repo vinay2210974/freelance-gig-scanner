@@ -1,9 +1,3 @@
-2026-12-14 14:58:42 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 15:00:42 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797229816
-2026-12-14 15:00:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 15:00:44 IST fit 0.0/10 'Human editor needed: review, fact-check and polish a 2,300-word tech article (24h)' matched=['ai']
-2026-12-14 15:00:44 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 15:00:44 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Human editor needed: review, fact-check =0.0
 2026-12-14 15:02:43 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797229937
 2026-12-14 15:02:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 15:02:43 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-14 18:39:05 IST fit 0.0/10 'Source Philippine Falcata Wood Factories' matched=['whatsapp']
 2026-12-14 18:39:05 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 18:39:05 IST scan done: 61 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: ESL KDP Book Course Producer=0.0, Modern Business Info Website Development=0.0, UK Tech SME Decision-Maker Research=0.0, Source Philippine Falcata Wood Factories=0.0
+2026-12-14 18:40:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797243032
+2026-12-14 18:40:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 18:41:00 IST fit 0.0/10 'Email Loyalty Blog Articles' matched=[]
+2026-12-14 18:41:02 IST fit 0.0/10 'Customer Relationship Account Management Web App' matched=['api', 'web app', 'website']
+2026-12-14 18:41:02 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 18:41:02 IST scan done: 63 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Email Loyalty Blog Articles=0.0, Customer Relationship Account Management=0.0
