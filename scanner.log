@@ -1,11 +1,3 @@
-2026-12-14 08:20:25 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797205798
-2026-12-14 08:20:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 08:20:27 IST fit 1.1/10 'Create Action-Adventure Manga AI Film' matched=['ai']
-2026-12-14 08:20:27 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 08:20:27 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Action-Adventure Manga AI Film=1.1
-2026-12-14 08:22:25 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797205918
-2026-12-14 08:22:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 08:22:27 IST fit 1.2/10 'Seamless repeat pattern for swimwear (Blue Series)' matched=['ai']
 2026-12-14 08:22:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 08:22:27 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Seamless repeat pattern for swimwear (Bl=1.2
 2026-12-14 08:24:24 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797206039
@@ -498,3 +490,11 @@
 2026-12-14 11:56:28 IST fit 0.8/10 'Input Data Word dan Excel' matched=[]
 2026-12-14 11:56:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 11:56:28 IST scan done: 38 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 寻找优质的广告投手 我们提供资金 测试达标可以按照服务费5%-7%进行结算 每天=1.2, Input Data Word dan Excel=0.8
+2026-12-14 11:58:24 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797218878
+2026-12-14 11:58:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 11:58:26 IST fit 0.8/10 'Stand-Up Pouch Designs for Dry Fruits' matched=['ai']
+2026-12-14 11:58:27 IST fit 1.5/10 'Create 20 AI Promotional Videos' matched=['ai']
+2026-12-14 11:58:29 IST fit 0.0/10 'SEO Content for Website and Blog -- 2' matched=['website']
+2026-12-14 11:58:31 IST fit 0.0/10 'Print-Ready CR80 Card Vector Recreation' matched=['ai']
+2026-12-14 11:58:31 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 11:58:31 IST scan done: 42 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Stand-Up Pouch Designs for Dry Fruits=0.8, Create 20 AI Promotional Videos=1.5, SEO Content for Website and Blog -- 2=0.0, Print-Ready CR80 Card Vector Recreation=0.0
