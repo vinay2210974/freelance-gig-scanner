@@ -1,8 +1,3 @@
-2026-12-14 16:52:44 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 16:52:44 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 16:54:42 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797236656
-2026-12-14 16:54:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 16:54:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 16:54:42 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 16:56:43 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797236777
 2026-12-14 16:56:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-14 20:37:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 20:37:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 20:37:00 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 20:39:01 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797250114
+2026-12-14 20:39:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 20:39:03 IST fit 1.3/10 'Hindi YouTube Documentary Scriptwriter Needed' matched=['ai']
+2026-12-14 20:39:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 20:39:03 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hindi YouTube Documentary Scriptwriter N=1.3
