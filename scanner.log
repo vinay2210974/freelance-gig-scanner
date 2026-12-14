@@ -1,9 +1,3 @@
-2026-12-14 12:06:24 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797219359
-2026-12-14 12:06:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 12:06:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 12:06:24 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 12:08:24 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797219478
-2026-12-14 12:08:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 12:08:25 IST fit 1.5/10 '$80 - 10-Minute AI Training Video - English Speaker (iPhone, White Background)' matched=['ai']
 2026-12-14 12:08:25 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 12:08:25 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: $80 - 10-Minute AI Training Video - Engl=1.5
@@ -498,3 +492,9 @@
 2026-12-14 15:46:43 IST fit 0.0/10 'Maryland License Plate Research' matched=[]
 2026-12-14 15:46:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 15:46:43 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Maryland License Plate Research=0.0
+2026-12-14 15:48:42 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797232697
+2026-12-14 15:48:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 15:48:44 IST fit 0.0/10 'Photo Resizing for Website' matched=['website']
+2026-12-14 15:48:45 IST fit 0.7/10 '(Qualitative Study) Research Proposal: Exploring the Role of Strategic and Sustainable Leadership in Addressing Talent Retention and Employee Wellbeing Challenges for Technology Organisations in the Saudi Market' matched=[]
+2026-12-14 15:48:45 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 15:48:45 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Photo Resizing for Website=0.0, (Qualitative Study) Research Proposal: E=0.7
