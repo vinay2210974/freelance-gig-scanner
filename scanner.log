@@ -1,7 +1,3 @@
-2026-12-14 19:51:02 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pranshudhi Hindi Telesales - Warm Leads =1.6
-2026-12-14 19:53:00 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797247354
-2026-12-14 19:53:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 19:53:02 IST fit 5.5/10 'Asistente Técnico Programador Remoto' matched=['python', 'api integration', 'api', 'automation']
 2026-12-14 19:53:02 IST pending: added 1, queue 1
 2026-12-14 19:53:02 IST webhook: flushing 1 (queue had 1)
 2026-12-14 19:53:03 IST webhook HTTP 200 (1 gig(s))
@@ -498,3 +494,7 @@
 2026-12-14 23:25:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 23:25:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 23:25:00 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 23:27:01 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797260195
+2026-12-14 23:27:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 23:27:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 23:27:01 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
