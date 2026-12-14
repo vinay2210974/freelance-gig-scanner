@@ -1,9 +1,3 @@
-2026-12-13 21:05:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-13 21:05:47 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 21:07:47 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797165441
-2026-12-13 21:07:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 21:07:48 IST fit 0.0/10 'Grow Our Card Gaming Community -- 2' matched=['website']
-2026-12-13 21:07:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 21:07:48 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow Our Card Gaming Community -- 2=0.0
 2026-12-13 21:09:47 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797165561
 2026-12-13 21:09:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-14 08:38:24 IST pending: added 0, queue 1
 2026-12-14 08:38:24 IST webhook: holding 1 pending, 10m gap, next in ~0 min
 2026-12-14 08:38:24 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 08:40:25 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797206999
+2026-12-14 08:40:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 08:40:25 IST pending: added 0, queue 1
+2026-12-14 08:40:25 IST webhook: drop api-integration/Build-Marketing-Intelligence-Platform live bids 72 status active
+2026-12-14 08:40:25 IST webhook: nothing biddable after live recheck
+2026-12-14 08:40:25 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
