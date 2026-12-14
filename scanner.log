@@ -1,7 +1,3 @@
-2026-12-13 20:53:47 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-13 20:55:47 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797164721
-2026-12-13 20:55:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-13 20:55:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-13 20:55:47 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-13 20:57:47 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797164842
 2026-12-13 20:57:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-14 08:28:32 IST webhook HTTP 200 (2 gig(s))
 2026-12-14 08:28:32 IST webhook flushed 2, 0 still pending
 2026-12-14 08:28:32 IST scan done: 52 fetched, 4 page-checked, 4 passed hard filters, 2 shortlisted (>= fit_alert 5.0), scores: AI Mentor for Marketing Agency Growth=8.3, Build IBADAT ISLAM Android App=0.0, E-commerce Website Design=0.0, Agency Partners: Add Recurring Revenue R=8.2
+2026-12-14 08:30:24 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797206399
+2026-12-14 08:30:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 08:30:24 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 08:30:24 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
