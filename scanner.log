@@ -1,7 +1,3 @@
-2026-12-14 17:44:45 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 17:44:45 IST scan done: 62 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Redesign our German water treatment webs=0.0, COBOL Codebase with Version Control Need=1.3
-2026-12-14 17:46:42 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797239776
-2026-12-14 17:46:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 17:46:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 17:46:42 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 17:48:42 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797239896
@@ -498,3 +494,7 @@
 2026-12-14 21:25:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 21:25:00 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 21:25:00 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 21:27:01 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797252995
+2026-12-14 21:27:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 21:27:01 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 21:27:01 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
