@@ -1,8 +1,3 @@
-2026-12-14 13:40:44 IST fit 0.0/10 'Jewelry-Focused ZBrush and Rhino Training' matched=[]
-2026-12-14 13:40:44 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 13:40:44 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Jewelry-Focused ZBrush and Rhino Trainin=0.0
-2026-12-14 13:42:43 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797225137
-2026-12-14 13:42:43 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 13:42:43 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 13:42:43 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 13:44:42 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797225257
@@ -498,3 +493,8 @@
 2026-12-14 17:20:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 17:20:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 17:20:42 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 17:22:42 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797238336
+2026-12-14 17:22:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 17:22:44 IST fit 1.2/10 'YouTube Editor (Premiere Pro) for an Australian Teaching Channel' matched=['ai']
+2026-12-14 17:22:44 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 17:22:44 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: YouTube Editor (Premiere Pro) for an Aus=1.2
