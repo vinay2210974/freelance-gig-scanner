@@ -1,7 +1,3 @@
-2026-12-14 18:53:00 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 18:54:59 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797243873
-2026-12-14 18:54:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 18:55:01 IST fit 0.0/10 'Villa Renovation Technical CAD Drawings' matched=[]
 2026-12-14 18:55:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 18:55:01 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Villa Renovation Technical CAD Drawings=0.0
 2026-12-14 18:57:00 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797243993
@@ -498,3 +494,7 @@
 2026-12-14 22:29:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 22:29:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 22:29:02 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 22:31:00 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797256834
+2026-12-14 22:31:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 22:31:00 IST webhook: pending empty (fit_alert 5.0)
+2026-12-14 22:31:00 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
