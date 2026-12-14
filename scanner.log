@@ -1,9 +1,3 @@
-2026-12-14 11:48:23 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 11:48:23 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 11:50:24 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1797218398
-2026-12-14 11:50:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 11:50:24 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 11:50:24 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 11:52:25 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797218519
 2026-12-14 11:52:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 11:52:27 IST fit 0.0/10 'Customer Support WhatsApp Freelance' matched=['whatsapp']
@@ -498,3 +492,9 @@
 2026-12-14 15:30:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 15:30:42 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 15:30:42 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-14 15:32:42 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797231737
+2026-12-14 15:32:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-14 15:32:44 IST fit 6.1/10 'IEEE Journal Article Writers Needed' matched=['genai', 'ai agent', 'ai']
+2026-12-14 15:32:44 IST pending: added 1, queue 1
+2026-12-14 15:32:44 IST webhook: holding 1 pending, 10m gap, next in ~2 min
+2026-12-14 15:32:44 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: IEEE Journal Article Writers Needed=6.1
