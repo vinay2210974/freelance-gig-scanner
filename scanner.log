@@ -1,8 +1,3 @@
-2026-12-15 10:25:28 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 10:27:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797299821
-2026-12-15 10:27:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 10:27:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 10:27:26 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 10:29:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797299941
 2026-12-15 10:29:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 10:29:28 IST fit 0.0/10 'Atlanta Kitchen Cleaning Photo Study' matched=[]
@@ -498,3 +493,8 @@
 2026-12-15 14:05:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 14:05:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 14:05:38 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 14:07:38 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797313033
+2026-12-15 14:07:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 14:07:40 IST fit 0.0/10 'Recruiter / Outreach — Find Independent Appliance Repair Techs in NYC (Paid Trial)' matched=['dashboard', 'website']
+2026-12-15 14:07:40 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 14:07:40 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruiter / Outreach — Find Independent =0.0
