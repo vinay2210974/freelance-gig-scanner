@@ -1,11 +1,3 @@
-2026-12-15 09:57:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 09:57:26 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 09:59:25 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797298141
-2026-12-15 09:59:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 09:59:25 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 09:59:25 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 10:01:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797298261
-2026-12-15 10:01:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 10:01:28 IST fit 0.0/10 'Fully Managed France Email Campaign' matched=['website']
 2026-12-15 10:01:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:01:28 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Fully Managed France Email Campaign=0.0
@@ -498,3 +490,11 @@
 2026-12-15 13:37:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 13:37:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 13:37:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 13:39:39 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797311354
+2026-12-15 13:39:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 13:39:40 IST fit 7.5/10 'Shopping Research Automation & Monthly Subscription service' matched=['python', 'api integration', 'api', 'scraping', 'automation']
+2026-12-15 13:39:40 IST pending: added 1, queue 1
+2026-12-15 13:39:41 IST webhook: flushing 1 (queue had 1)
+2026-12-15 13:39:41 IST webhook HTTP 200 (1 gig(s))
+2026-12-15 13:39:41 IST webhook flushed 1, 0 still pending
+2026-12-15 13:39:41 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Shopping Research Automation & Monthly S=7.5
