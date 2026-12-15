@@ -1,8 +1,3 @@
-2026-12-14 21:19:03 IST fit 4.3/10 'Commission-Based AI Lead Generation' matched=['genai', 'chatbot', 'ai lead gen', 'ai', 'ai integration']
-2026-12-14 21:19:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 21:19:03 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based AI Lead Generation=4.3
-2026-12-14 21:21:00 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797252635
-2026-12-14 21:21:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 21:21:02 IST fit 0.7/10 'Protect Written Content in UK/EU' matched=['website']
 2026-12-14 21:21:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 21:21:02 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Protect Written Content in UK/EU=0.7
@@ -498,3 +493,8 @@
 2026-12-15 08:43:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 08:43:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 08:43:27 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 08:45:26 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797293701
+2026-12-15 08:45:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 08:45:28 IST fit 4.4/10 'Realistic AI Beach Walk Video' matched=['ai calling', 'ai']
+2026-12-15 08:45:28 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 08:45:28 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Realistic AI Beach Walk Video=4.4
