@@ -1,7 +1,3 @@
-2026-12-14 23:15:02 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 23:17:01 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797259594
-2026-12-14 23:17:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 23:17:02 IST fit 2.7/10 'Excel Expense Dashboard Reporting' matched=['dashboard']
 2026-12-14 23:17:04 IST fit 0.0/10 'Audit Keamanan APK Android' matched=[]
 2026-12-14 23:17:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 23:17:04 IST scan done: 62 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Expense Dashboard Reporting=2.7, Audit Keamanan APK Android=0.0
@@ -498,3 +494,7 @@
 2026-12-15 10:41:28 IST fit 0.0/10 'Client Records and Document Support' matched=[]
 2026-12-15 10:41:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:41:28 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Client Records and Document Support=0.0
+2026-12-15 10:43:25 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797300781
+2026-12-15 10:43:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 10:43:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 10:43:25 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
