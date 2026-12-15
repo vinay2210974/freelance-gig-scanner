@@ -1,8 +1,3 @@
-2026-12-15 16:13:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 16:13:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 16:13:38 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 16:15:37 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797320713
-2026-12-15 16:15:37 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 16:15:39 IST fit 0.0/10 'Casual Fashion Model for Campaigns' matched=['website']
 2026-12-15 16:15:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 16:15:39 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Casual Fashion Model for Campaigns=0.0
@@ -498,3 +493,8 @@
 2026-12-15 19:39:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 19:39:54 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 19:39:54 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 19:41:54 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1797333088
+2026-12-15 19:41:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 19:41:55 IST fit 0.3/10 'Edit Documents and Articles' matched=[]
+2026-12-15 19:41:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 19:41:55 IST scan done: 72 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Edit Documents and Articles=0.3
