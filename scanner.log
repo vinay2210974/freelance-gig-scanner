@@ -1,7 +1,3 @@
-2026-12-15 15:11:38 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 15:13:38 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797316993
-2026-12-15 15:13:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 15:13:40 IST fit 0.0/10 'Administrative and Digital Marketing Support' matched=['website']
 2026-12-15 15:13:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 15:13:40 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Administrative and Digital Marketing Sup=0.0
 2026-12-15 15:15:39 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797317114
@@ -498,3 +494,7 @@
 2026-12-15 18:49:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 18:49:53 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 18:49:53 IST scan done: 67 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 18:51:53 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1797330087
+2026-12-15 18:51:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 18:51:53 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 18:51:53 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
