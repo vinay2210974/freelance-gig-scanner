@@ -1,7 +1,3 @@
-2026-12-15 17:35:53 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797325527
-2026-12-15 17:35:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 17:35:53 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 17:35:53 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 17:37:53 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1797325647
 2026-12-15 17:37:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 17:37:55 IST fit 0.0/10 'Shopify Growth Marketing Expert Needed -- 2' matched=[]
@@ -498,3 +494,7 @@
 2026-12-15 21:01:56 IST fit 4.7/10 'NO UPFRONT PAYMENT REQUIRED! Need a Website, Mobile App, AI Agent, or Custom Software?' matched=['ai agent', 'chatbot', 'website', 'ai']
 2026-12-15 21:01:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 21:01:56 IST scan done: 75 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NO UPFRONT PAYMENT REQUIRED! Need a Webs=4.7
+2026-12-15 21:03:55 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1797338008
+2026-12-15 21:03:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 21:03:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 21:03:55 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
