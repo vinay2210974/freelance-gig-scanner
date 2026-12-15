@@ -1,11 +1,3 @@
-2026-12-14 22:55:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 22:55:02 IST fit 0.0/10 'Video Annotation Quality Reviewer' matched=[]
-2026-12-14 22:55:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 22:55:02 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Video Annotation Quality Reviewer=0.0
-2026-12-14 22:57:01 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797258394
-2026-12-14 22:57:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 22:57:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 22:57:01 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-14 22:59:01 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797258514
 2026-12-14 22:59:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 22:59:01 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +490,11 @@
 2026-12-15 10:21:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 10:21:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:21:26 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 10:23:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797299581
+2026-12-15 10:23:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 10:23:27 IST fit 8.2/10 'Full-Stack DevOps AI Partner Needed' matched=['rag', 'llm', 'python', 'website', 'react+ai', 'automation', 'ai', 'ai integration']
+2026-12-15 10:23:27 IST pending: added 1, queue 1
+2026-12-15 10:23:27 IST webhook: flushing 1 (queue had 1)
+2026-12-15 10:23:28 IST webhook HTTP 200 (1 gig(s))
+2026-12-15 10:23:28 IST webhook flushed 1, 0 still pending
+2026-12-15 10:23:28 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Full-Stack DevOps AI Partner Needed=8.2
