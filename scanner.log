@@ -1,7 +1,3 @@
-2026-12-15 16:55:56 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Approved Meta Messenger Apps Supply=0.9, Pendampingan Pembelian 1 Kartu SIM Praba=0.0
-2026-12-15 16:57:53 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797323247
-2026-12-15 16:57:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 16:57:55 IST fit 1.6/10 'Monthly AI Reels Creator Needed' matched=['ai']
 2026-12-15 16:57:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 16:57:55 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Monthly AI Reels Creator Needed=1.6
 2026-12-15 16:59:52 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797323367
@@ -498,3 +494,7 @@
 2026-12-15 20:19:58 IST fit 0.0/10 'SQL Sales Reporting Dashboard' matched=['dashboard']
 2026-12-15 20:19:58 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 20:19:58 IST scan done: 78 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow 4umrah.com Social Presence=0.0, SQL Sales Reporting Dashboard=0.0
+2026-12-15 20:21:55 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1797335488
+2026-12-15 20:21:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 20:21:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 20:21:55 IST scan done: 77 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
