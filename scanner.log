@@ -1,48 +1,3 @@
-2026-12-14 20:19:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:19:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:19:01 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:21:01 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797249035
-2026-12-14 20:21:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:21:03 IST fit 2.7/10 'Website Development Lead Generation Expert' matched=['genai', 'website', 'ai', 'whatsapp']
-2026-12-14 20:21:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:21:03 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Development Lead Generation Expe=2.7
-2026-12-14 20:23:01 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797249155
-2026-12-14 20:23:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:23:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:23:01 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:25:00 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797249274
-2026-12-14 20:25:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:25:02 IST fit 1.6/10 'Create Manga-Style AI Film' matched=['ai']
-2026-12-14 20:25:02 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:25:02 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Manga-Style AI Film=1.6
-2026-12-14 20:27:01 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797249394
-2026-12-14 20:27:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:27:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:27:01 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:29:00 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797249514
-2026-12-14 20:29:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:29:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:29:00 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:31:01 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797249634
-2026-12-14 20:31:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:31:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:31:01 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:33:01 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797249754
-2026-12-14 20:33:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:33:01 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:33:01 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:35:01 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797249874
-2026-12-14 20:35:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:35:03 IST fit 0.3/10 'Port REAL4K GO to iPhone' matched=[]
-2026-12-14 20:35:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:35:03 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Port REAL4K GO to iPhone=0.3
-2026-12-14 20:37:00 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797249994
-2026-12-14 20:37:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:37:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 20:37:00 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 20:39:01 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797250114
-2026-12-14 20:39:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 20:39:03 IST fit 1.3/10 'Hindi YouTube Documentary Scriptwriter Needed' matched=['ai']
 2026-12-14 20:39:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 20:39:03 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hindi YouTube Documentary Scriptwriter N=1.3
 2026-12-14 20:41:01 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797250234
@@ -498,3 +453,48 @@
 2026-12-15 07:31:02 IST outside scan window (now 2026-12-15 07:31 IST), skipping
 2026-12-15 07:41:01 IST outside scan window (now 2026-12-15 07:41 IST), skipping
 2026-12-15 07:51:01 IST outside scan window (now 2026-12-15 07:51 IST), skipping
+2026-12-15 08:01:28 IST freelancer.in API: 22/22 queries ok, 128 unique projects since 1797270934
+2026-12-15 08:01:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 08:01:29 IST fit 3.9/10 'B2B Leads for Web Scraping Services' matched=['python', 'website', 'scraping', 'automation']
+2026-12-15 08:01:31 IST fit 0.0/10 'Validate Sealed Mycelium Cartridge Cultivation' matched=[]
+2026-12-15 08:01:33 IST fit 0.1/10 'Build Five Coin Games Platform' matched=['dashboard', 'website']
+2026-12-15 08:01:34 IST fit 0.0/10 'Remove Negative Google Review' matched=['dashboard']
+2026-12-15 08:01:36 IST fit 0.0/10 'Tamil Telecaller for Cardamom Leads' matched=['whatsapp']
+2026-12-15 08:01:38 IST fit 0.6/10 'Create 10 AI Beauty UGC Ads' matched=['automation', 'ai']
+2026-12-15 08:01:40 IST fit 0.0/10 'Fire-damaged Apartment Unit Reconstruction Plans' matched=[]
+2026-12-15 08:01:41 IST fit 0.0/10 'Test a Fire TV (Vega OS) app in Amazon Vega Virtual Device - Mac with Apple Silicon required' matched=[]
+2026-12-15 08:01:43 IST fit 0.7/10 'Chicago Real Estate Outreach Specialist' matched=[]
+2026-12-15 08:01:45 IST fit 1.1/10 'Medical Researchers / Dermatology Specialists for De-Identified Skin Dataset (AI Research)' matched=['ai']
+2026-12-15 08:01:47 IST fit 0.0/10 'Close Website Sales for Contractors' matched=['website']
+2026-12-15 08:01:48 IST fit 2.1/10 'Smart Education Automation System' matched=['dashboard', 'automation', 'whatsapp']
+2026-12-15 08:01:50 IST fit 0.0/10 'AI Product Sales Video Creation' matched=['ai']
+2026-12-15 08:01:52 IST fit 1.2/10 'Urgent ₹50,000 Loan Assistance' matched=[]
+2026-12-15 08:01:54 IST fit 0.0/10 'Find Indian Real Estate Video Leads' matched=[]
+2026-12-15 08:01:55 IST fit 0.8/10 'Teach Beginner Swahili Through Chat' matched=[]
+2026-12-15 08:01:57 IST fit 0.0/10 'City of Knoxville ACFR Analysis' matched=['website']
+2026-12-15 08:01:59 IST fit 0.0/10 'Warsaw Lifestyle Writer for Social Discovery App' matched=[]
+2026-12-15 08:02:01 IST fit 0.0/10 'Find Active Indian Real Estate Leads' matched=[]
+2026-12-15 08:02:02 IST fit 2.7/10 'Growth Marketing Strategy Consultant (Part-Time): Paid Acquisition for an AI Digital Twin Platform (India)' matched=['dashboard', 'website', 'ai']
+2026-12-15 08:02:04 IST fit 0.0/10 'Fill Governance Peer-Work Event' matched=[]
+2026-12-15 08:02:07 IST fit 0.0/10 'Bangalore Data Analyst Interview Referrals' matched=[]
+2026-12-15 08:02:09 IST fit 0.0/10 'Post Financial Deals on RedFlagDeals' matched=['website']
+2026-12-15 08:02:11 IST fit 2.5/10 'Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry' matched=['dashboard', 'automation']
+2026-12-15 08:02:13 IST fit 0.0/10 'US Telecom Sales Call Center Partnership' matched=[]
+2026-12-15 08:02:14 IST fit 0.8/10 '90s Style Humorous Infomercial -- 2' matched=['ai']
+2026-12-15 08:02:16 IST fit 0.0/10 'Sell Websites to US Local Businesses' matched=['website']
+2026-12-15 08:02:18 IST fit 0.0/10 'U.S. B2B Appointment Setting Calls' matched=[]
+2026-12-15 08:02:20 IST fit 0.1/10 'Grow Arabic Literary Author Community' matched=['automation', 'ai']
+2026-12-15 08:02:22 IST fit 0.3/10 '90s Style Humorous Infomercial' matched=[]
+2026-12-15 08:02:24 IST fit 0.0/10 'B2B Seafood Sales Agents Needed' matched=[]
+2026-12-15 08:02:26 IST fit 3.0/10 'Airline ops expert: review a simulated disruption-recovery scenario set (3-4 hrs, remote)' matched=['llm', 'ai']
+2026-12-15 08:02:27 IST fit 0.0/10 'Advanced SQL Conceptual Training Mentor' matched=[]
+2026-12-15 08:02:29 IST fit 0.0/10 'Carrier Acquisition & Onboarding for Freight Dispatching Company' matched=[]
+2026-12-15 08:02:31 IST fit 0.0/10 'Physical Product Prototype Development' matched=[]
+2026-12-15 08:02:32 IST fit 3.4/10 'Patient-Focused Healthcare AI Prompts' matched=['ai', 'prompt engineering']
+2026-12-15 08:02:34 IST fit 0.0/10 'TallyPrime Silver chain Manufacturing TDL Customization' matched=['automation']
+2026-12-15 08:02:36 IST fit 0.0/10 'Accredited ISO 27001 Remote Certification Audit' matched=['ai']
+2026-12-15 08:02:38 IST fit 0.0/10 'Ohio Restaurant Business Research' matched=['website']
+2026-12-15 08:02:40 IST fit 0.0/10 'Enrich 30 Million Contact Records' matched=[]
+2026-12-15 08:02:42 IST fit 1.1/10 'Performance Marketing Agency Needed: Scale AI Spoken English App (10k to 1M+ Users) with High Trial-to-Paid Conversion' matched=['ai']
+2026-12-15 08:02:42 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 08:02:42 IST scan done: 128 fetched, 41 page-checked, 41 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Leads for Web Scraping Services=3.9, Validate Sealed Mycelium Cartridge Culti=0.0, Build Five Coin Games Platform=0.1, Remove Negative Google Review=0.0, Tamil Telecaller for Cardamom Leads=0.0, Create 10 AI Beauty UGC Ads=0.6, Fire-damaged Apartment Unit Reconstructi=0.0, Test a Fire TV (Vega OS) app in Amazon V=0.0, Chicago Real Estate Outreach Specialist=0.7, Medical Researchers / Dermatology Specia=1.1, Close Website Sales for Contractors=0.0, Smart Education Automation System=2.1, AI Product Sales Video Creation=0.0, Urgent ₹50,000 Loan Assistance=1.2, Find Indian Real Estate Video Leads=0.0, Teach Beginner Swahili Through Chat=0.8, City of Knoxville ACFR Analysis=0.0, Warsaw Lifestyle Writer for Social Disco=0.0, Find Active Indian Real Estate Leads=0.0, Growth Marketing Strategy Consultant (Pa=2.7, Fill Governance Peer-Work Event=0.0, Bangalore Data Analyst Interview Referra=0.0, Post Financial Deals on RedFlagDeals=0.0, Weintek HMI developer (EasyBuilder Pro, =2.5, US Telecom Sales Call Center Partnership=0.0, 90s Style Humorous Infomercial -- 2=0.8, Sell Websites to US Local Businesses=0.0, U.S. B2B Appointment Setting Calls=0.0, Grow Arabic Literary Author Community=0.1, 90s Style Humorous Infomercial=0.3, B2B Seafood Sales Agents Needed=0.0, Airline ops expert: review a simulated d=3.0, Advanced SQL Conceptual Training Mentor=0.0, Carrier Acquisition & Onboarding for Fre=0.0, Physical Product Prototype Development=0.0, Patient-Focused Healthcare AI Prompts=3.4, TallyPrime Silver chain Manufacturing TD=0.0, Accredited ISO 27001 Remote Certificatio=0.0, Ohio Restaurant Business Research=0.0, Enrich 30 Million Contact Records=0.0, Performance Marketing Agency Needed: Sca=1.1
