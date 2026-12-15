@@ -1,7 +1,3 @@
-2026-12-15 08:01:54 IST fit 0.0/10 'Find Indian Real Estate Video Leads' matched=[]
-2026-12-15 08:01:55 IST fit 0.8/10 'Teach Beginner Swahili Through Chat' matched=[]
-2026-12-15 08:01:57 IST fit 0.0/10 'City of Knoxville ACFR Analysis' matched=['website']
-2026-12-15 08:01:59 IST fit 0.0/10 'Warsaw Lifestyle Writer for Social Discovery App' matched=[]
 2026-12-15 08:02:01 IST fit 0.0/10 'Find Active Indian Real Estate Leads' matched=[]
 2026-12-15 08:02:02 IST fit 2.7/10 'Growth Marketing Strategy Consultant (Part-Time): Paid Acquisition for an AI Digital Twin Platform (India)' matched=['dashboard', 'website', 'ai']
 2026-12-15 08:02:04 IST fit 0.0/10 'Fill Governance Peer-Work Event' matched=[]
@@ -498,3 +494,7 @@
 2026-12-15 11:31:39 IST fit 1.1/10 'AI Educational Video Creation' matched=['ai']
 2026-12-15 11:31:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 11:31:39 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Educational Video Creation=1.1
+2026-12-15 11:33:38 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797303793
+2026-12-15 11:33:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 11:33:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 11:33:38 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
