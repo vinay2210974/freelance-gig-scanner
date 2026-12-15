@@ -1,9 +1,3 @@
-2026-12-15 11:35:43 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 11:35:43 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Shopify Growth Marketing Expert Needed=0.0, 10–15 Minute Voice Study for an Interact=1.4
-2026-12-15 11:37:38 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797304033
-2026-12-15 11:37:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 11:37:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 11:37:38 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 11:39:38 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797304154
 2026-12-15 11:39:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 11:39:40 IST fit 0.0/10 'Employee Document Submission Portal' matched=['api']
@@ -498,3 +492,9 @@
 2026-12-15 15:09:41 IST pending: added 1, queue 1
 2026-12-15 15:09:41 IST webhook: holding 1 pending, 10m gap, next in ~0 min
 2026-12-15 15:09:41 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Automation Strategy architect=7.8, AI expert: partition wall detection and =3.6
+2026-12-15 15:11:38 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797316873
+2026-12-15 15:11:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 15:11:38 IST pending: added 0, queue 1
+2026-12-15 15:11:38 IST webhook: drop ai-automation/Automation-Strategy-architect live bids 60 status active
+2026-12-15 15:11:38 IST webhook: nothing biddable after live recheck
+2026-12-15 15:11:38 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
