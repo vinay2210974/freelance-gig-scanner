@@ -1,7 +1,3 @@
-2026-12-15 12:39:38 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797307753
-2026-12-15 12:39:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 12:39:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 12:39:38 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 12:41:39 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797307873
 2026-12-15 12:41:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 12:41:41 IST fit 0.0/10 'Add WhatsApp Contact to Portfolio' matched=['website', 'whatsapp']
@@ -498,3 +494,7 @@
 2026-12-15 16:15:39 IST fit 0.0/10 'Casual Fashion Model for Campaigns' matched=['website']
 2026-12-15 16:15:39 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 16:15:39 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Casual Fashion Model for Campaigns=0.0
+2026-12-15 16:17:38 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797320833
+2026-12-15 16:17:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 16:17:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 16:17:38 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
