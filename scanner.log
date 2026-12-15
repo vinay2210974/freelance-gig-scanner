@@ -1,7 +1,3 @@
-2026-12-14 21:45:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 21:45:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 21:45:03 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 21:47:01 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797254195
 2026-12-14 21:47:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-14 21:47:01 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 21:47:01 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-15 09:11:27 IST fit 0.8/10 'eBay Automotive Parts Growth Specialist | Shopify | 300,000+ Products' matched=['automation workflow', 'automation']
 2026-12-15 09:11:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 09:11:27 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: eBay Automotive Parts Growth Specialist =0.8
+2026-12-15 09:13:26 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797295381
+2026-12-15 09:13:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 09:13:26 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 09:13:26 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
