@@ -1,7 +1,3 @@
-2026-12-14 23:11:01 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 23:13:01 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797259354
-2026-12-14 23:13:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 23:13:02 IST fit 2.4/10 'Cold Calling Executive for Website Sales' matched=['genai', 'website', 'ai']
 2026-12-14 23:13:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 23:13:02 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cold Calling Executive for Website Sales=2.4
 2026-12-14 23:15:02 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797259475
@@ -498,3 +494,7 @@
 2026-12-15 10:37:30 IST fit 0.0/10 'Atención WhatsApp para Clientes' matched=['whatsapp']
 2026-12-15 10:37:30 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:37:30 IST scan done: 48 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Men’s Fashion Store=0.0, Atención WhatsApp para Clientes=0.0
+2026-12-15 10:39:26 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797300541
+2026-12-15 10:39:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 10:39:26 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 10:39:26 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
