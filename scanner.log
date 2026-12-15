@@ -1,8 +1,3 @@
-2026-12-15 10:51:29 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 10:51:29 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 美国游戏平台用户测试员=1.7, Delivery Riders for Packages Needed=0.8
-2026-12-15 10:53:25 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797301381
-2026-12-15 10:53:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 10:53:27 IST fit 0.0/10 'Modern Website Design Needed -- 2' matched=['website']
 2026-12-15 10:53:27 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:53:27 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern Website Design Needed -- 2=0.0
 2026-12-15 10:55:25 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797301501
@@ -498,3 +493,8 @@
 2026-12-15 14:31:40 IST fit 1.6/10 'Arabic AI Red Team Testing' matched=['ai']
 2026-12-15 14:31:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 14:31:40 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Arabic AI Red Team Testing=1.6
+2026-12-15 14:33:38 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797314593
+2026-12-15 14:33:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 14:33:39 IST fit 0.0/10 'Jiomart Meesho Product Promotion Articles' matched=['website']
+2026-12-15 14:33:39 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 14:33:39 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Jiomart Meesho Product Promotion Article=0.0
