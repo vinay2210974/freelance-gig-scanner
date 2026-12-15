@@ -1,9 +1,3 @@
-2026-12-15 16:53:56 IST scan done: 54 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: New PLC Program for Conveyor=1.8, New PLC Program for Conveyor -- 2=1.8
-2026-12-15 16:55:53 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797323127
-2026-12-15 16:55:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 16:55:55 IST fit 0.9/10 'Approved Meta Messenger Apps Supply' matched=['api integration', 'api']
-2026-12-15 16:55:56 IST fit 0.0/10 'Pendampingan Pembelian 1 Kartu SIM Prabayar di Indonesia' matched=[]
-2026-12-15 16:55:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 16:55:56 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Approved Meta Messenger Apps Supply=0.9, Pendampingan Pembelian 1 Kartu SIM Praba=0.0
 2026-12-15 16:57:53 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797323247
 2026-12-15 16:57:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +492,9 @@
 2026-12-15 20:17:56 IST fit 0.0/10 'Full-Time Remote Voice Gateway NOC' matched=[]
 2026-12-15 20:17:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 20:17:56 IST scan done: 76 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Full-Time Remote Voice Gateway NOC=0.0
+2026-12-15 20:19:54 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1797335369
+2026-12-15 20:19:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 20:19:56 IST fit 0.0/10 'Grow 4umrah.com Social Presence' matched=['website']
+2026-12-15 20:19:58 IST fit 0.0/10 'SQL Sales Reporting Dashboard' matched=['dashboard']
+2026-12-15 20:19:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 20:19:58 IST scan done: 78 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow 4umrah.com Social Presence=0.0, SQL Sales Reporting Dashboard=0.0
