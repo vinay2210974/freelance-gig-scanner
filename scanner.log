@@ -1,9 +1,3 @@
-2026-12-15 15:33:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 15:35:38 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797318313
-2026-12-15 15:35:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 15:35:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 15:35:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 15:37:38 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797318433
 2026-12-15 15:37:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 15:37:39 IST fit 0.8/10 'Ouba (ouba.art) - Interactive Romance & Visual Novel Story Blueprints' matched=['ai']
 2026-12-15 15:37:39 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +492,9 @@
 2026-12-15 19:05:59 IST pending: added 1, queue 1
 2026-12-15 19:05:59 IST webhook: holding 1 pending, 10m gap, next in ~8 min
 2026-12-15 19:05:59 IST scan done: 75 fetched, 3 page-checked, 3 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Pirate Mobile Game Illustration Assets=0.0, Presentation & Graphic Design | Zyzy Stu=0.0, Parasite Guest post to rank in chatgpt, =7.2
+2026-12-15 19:07:53 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1797331047
+2026-12-15 19:07:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 19:07:55 IST fit 0.0/10 'Office- und Kundenkommunikation' matched=['website']
+2026-12-15 19:07:55 IST pending: added 0, queue 1
+2026-12-15 19:07:55 IST webhook: holding 1 pending, 10m gap, next in ~6 min
+2026-12-15 19:07:55 IST scan done: 74 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Office- und Kundenkommunikation=0.0
