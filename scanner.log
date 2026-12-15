@@ -1,8 +1,3 @@
-2026-12-15 08:21:26 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797292261
-2026-12-15 08:21:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 08:21:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 08:21:26 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 08:23:29 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797292382
 2026-12-15 08:23:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 08:23:31 IST fit 3.3/10 'US Outbound Sales & Lead Follow-Up **Need someone to Start Monday** Will Train Saturday -- 2' matched=['dashboard', 'website', 'ai']
 2026-12-15 08:23:31 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-15 11:59:40 IST fit 0.3/10 'Build Android App From Brief' matched=['gpt']
 2026-12-15 11:59:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 11:59:40 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Android App From Brief=0.3
+2026-12-15 12:01:38 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797305473
+2026-12-15 12:01:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 12:01:40 IST fit 2.4/10 'Cold Calling Executives for Website Sales -- 4' matched=['genai', 'website', 'ai']
+2026-12-15 12:01:40 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 12:01:40 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cold Calling Executives for Website Sale=2.4
