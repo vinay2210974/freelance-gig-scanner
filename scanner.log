@@ -1,8 +1,3 @@
-2026-12-15 19:01:55 IST fit 1.3/10 'Online PC Game Tester - U.S Only' matched=['automation']
-2026-12-15 19:01:57 IST fit 0.0/10 'Accurate PDF-to-Excel Transfer' matched=[]
-2026-12-15 19:01:57 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 19:01:57 IST scan done: 74 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Online PC Game Tester - U.S Only=1.3, Accurate PDF-to-Excel Transfer=0.0
-2026-12-15 19:03:53 IST freelancer.in API: 22/22 queries ok, 74 unique projects since 1797330807
 2026-12-15 19:03:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 19:03:55 IST fit 6.2/10 'AI Platform Parasite Guest Posts' matched=['gpt', 'chatbot', 'ai']
 2026-12-15 19:03:55 IST pending: added 1, queue 1
@@ -498,3 +493,8 @@
 2026-12-15 22:25:57 IST fit 4.5/10 'Open-Source Data Engineering Mentor Needed' matched=['python', 'dashboard', 'api']
 2026-12-15 22:25:57 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 22:25:57 IST scan done: 78 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Open-Source Data Engineering Mentor Need=4.5
+2026-12-15 22:27:56 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797343048
+2026-12-15 22:27:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 22:27:58 IST fit 3.8/10 'Saudi Industrial AI looks for Marketing Agency' matched=['gpt', 'website', 'ai']
+2026-12-15 22:27:58 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 22:27:58 IST scan done: 79 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Saudi Industrial AI looks for Marketing =3.8
