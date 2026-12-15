@@ -1,9 +1,3 @@
-2026-12-15 19:07:55 IST fit 0.0/10 'Office- und Kundenkommunikation' matched=['website']
-2026-12-15 19:07:55 IST pending: added 0, queue 1
-2026-12-15 19:07:55 IST webhook: holding 1 pending, 10m gap, next in ~6 min
-2026-12-15 19:07:55 IST scan done: 74 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Office- und Kundenkommunikation=0.0
-2026-12-15 19:09:53 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1797331167
-2026-12-15 19:09:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 19:09:55 IST fit 0.0/10 'Vertrieb für Private Dining' matched=['website']
 2026-12-15 19:09:56 IST fit 1.0/10 'Multi-Marketplace Amazon Pricing Automation' matched=['api', 'automation']
 2026-12-15 19:09:58 IST fit 0.0/10 'Part-Time Data Retrieval Support in Saudi Arabia' matched=[]
@@ -498,3 +492,9 @@
 2026-12-15 22:36:12 IST fit 1.8/10 'Transport SEO Growth Campaign company that has strong logistics and transport experience background' matched=['website', 'ai']
 2026-12-15 22:36:12 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 22:36:12 IST scan done: 78 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Transport SEO Growth Campaign company th=1.8
+2026-12-15 22:38:10 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797343664
+2026-12-15 22:38:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 22:38:12 IST fit 0.0/10 'Gmail Lead Outreach and Delivery Testing' matched=[]
+2026-12-15 22:38:14 IST fit 1.6/10 'Data Analysis Reporting Automation' matched=['automation']
+2026-12-15 22:38:14 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 22:38:14 IST scan done: 79 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Gmail Lead Outreach and Delivery Testing=0.0, Data Analysis Reporting Automation=1.6
