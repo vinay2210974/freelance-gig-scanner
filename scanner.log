@@ -1,7 +1,3 @@
-2026-12-15 08:17:26 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797292022
-2026-12-15 08:17:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 08:17:29 IST fit 0.2/10 'Part-time Online Teachers: Cambridge Lower Secondary and IGCSE' matched=['website']
-2026-12-15 08:17:29 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 08:17:29 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Part-time Online Teachers: Cambridge Low=0.2
 2026-12-15 08:19:27 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797292142
 2026-12-15 08:19:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-15 11:55:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 11:55:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 11:55:38 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 11:57:38 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797305233
+2026-12-15 11:57:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 11:57:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 11:57:38 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
