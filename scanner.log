@@ -1,8 +1,3 @@
-2026-12-15 11:39:38 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797304154
-2026-12-15 11:39:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 11:39:40 IST fit 0.0/10 'Employee Document Submission Portal' matched=['api']
-2026-12-15 11:39:41 IST fit 0.0/10 'Employee Document Submission Portal -- 2' matched=['api']
-2026-12-15 11:39:41 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 11:39:41 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Employee Document Submission Portal=0.0, Employee Document Submission Portal -- 2=0.0
 2026-12-15 11:41:38 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797304273
 2026-12-15 11:41:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-15 15:11:38 IST webhook: drop ai-automation/Automation-Strategy-architect live bids 60 status active
 2026-12-15 15:11:38 IST webhook: nothing biddable after live recheck
 2026-12-15 15:11:38 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 15:13:38 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797316993
+2026-12-15 15:13:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 15:13:40 IST fit 0.0/10 'Administrative and Digital Marketing Support' matched=['website']
+2026-12-15 15:13:40 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 15:13:40 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Administrative and Digital Marketing Sup=0.0
