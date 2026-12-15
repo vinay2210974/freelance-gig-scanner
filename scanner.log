@@ -1,10 +1,3 @@
-2026-12-14 22:45:00 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797257674
-2026-12-14 22:45:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 22:45:00 IST webhook: pending empty (fit_alert 5.0)
-2026-12-14 22:45:00 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-14 22:47:01 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1797257794
-2026-12-14 22:47:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 22:47:02 IST fit 0.8/10 'Publish Apps With Store Compliance' matched=[]
 2026-12-14 22:47:02 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 22:47:02 IST scan done: 64 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Publish Apps With Store Compliance=0.8
 2026-12-14 22:49:02 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797257915
@@ -498,3 +491,10 @@
 2026-12-15 10:11:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 10:11:26 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 10:11:26 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 10:13:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797298982
+2026-12-15 10:13:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 10:13:29 IST fit 0.0/10 'Ramadan Google Ads Lead Campaign' matched=['whatsapp']
+2026-12-15 10:13:31 IST fit 3.0/10 'Lens and Frame WhatsApp Store' matched=['api integration', 'api', 'website', 'whatsapp']
+2026-12-15 10:13:33 IST fit 0.0/10 'Boost Online Service Sales' matched=[]
+2026-12-15 10:13:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 10:13:33 IST scan done: 44 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Ramadan Google Ads Lead Campaign=0.0, Lens and Frame WhatsApp Store=3.0, Boost Online Service Sales=0.0
