@@ -1,7 +1,3 @@
-2026-12-15 02:20:48 IST outside scan window (now 2026-12-15 02:20 IST), skipping
-2026-12-15 02:30:48 IST outside scan window (now 2026-12-15 02:30 IST), skipping
-2026-12-15 02:40:49 IST outside scan window (now 2026-12-15 02:40 IST), skipping
-2026-12-15 02:50:48 IST outside scan window (now 2026-12-15 02:50 IST), skipping
 2026-12-15 03:00:48 IST outside scan window (now 2026-12-15 03:00 IST), skipping
 2026-12-15 03:10:48 IST outside scan window (now 2026-12-15 03:10 IST), skipping
 2026-12-15 03:20:48 IST outside scan window (now 2026-12-15 03:20 IST), skipping
@@ -498,3 +494,7 @@
 2026-12-15 11:07:28 IST fit 0.0/10 'Enter PDF Invoices in QuickBooks' matched=[]
 2026-12-15 11:07:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 11:07:28 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter PDF Invoices in QuickBooks=0.0
+2026-12-15 11:09:25 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797302341
+2026-12-15 11:09:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 11:09:25 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 11:09:25 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
