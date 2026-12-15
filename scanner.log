@@ -1,8 +1,3 @@
-2026-12-15 09:43:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 09:43:26 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 09:43:26 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 09:45:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797297301
-2026-12-15 09:45:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 09:45:28 IST fit 0.0/10 'UX/UI Design for Lead-Gen Website' matched=['website']
 2026-12-15 09:45:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 09:45:28 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UX/UI Design for Lead-Gen Website=0.0
@@ -498,3 +493,8 @@
 2026-12-15 13:21:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 13:21:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 13:21:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 13:23:38 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797310393
+2026-12-15 13:23:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 13:23:40 IST fit 2.4/10 'Cold Calling Executives for Website Sales -- 5' matched=['genai', 'website', 'ai']
+2026-12-15 13:23:40 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 13:23:40 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cold Calling Executives for Website Sale=2.4
