@@ -1,7 +1,3 @@
-2026-12-15 17:29:53 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797325168
-2026-12-15 17:29:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 17:29:55 IST fit 0.0/10 'Drive Clothing Sales With Instagram Ads' matched=['website']
-2026-12-15 17:29:55 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 17:29:55 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Clothing Sales With Instagram Ads=0.0
 2026-12-15 17:31:53 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797325287
 2026-12-15 17:31:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-15 20:55:56 IST fit 1.3/10 'Luxury Private Jet Billboard Compositing' matched=['ai']
 2026-12-15 20:55:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 20:55:56 IST scan done: 74 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury Private Jet Billboard Compositing=1.3
+2026-12-15 20:57:55 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1797337649
+2026-12-15 20:57:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 20:57:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 20:57:55 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
