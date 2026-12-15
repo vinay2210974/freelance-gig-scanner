@@ -1,7 +1,3 @@
-2026-12-15 09:27:27 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797296221
-2026-12-15 09:27:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 09:27:29 IST fit 6.5/10 'Interns for Sales and Tech' matched=['llm', 'genai', 'chatbot', 'python', 'automation workflow', 'api', 'web app', 'react+ai', 'automation', 'ai']
-2026-12-15 09:27:30 IST fit 7.2/10 'Portfolio web site' matched=['openai', 'dashboard', 'api integration', 'api', 'react+ai', 'ai']
 2026-12-15 09:27:30 IST pending: added 2, queue 2
 2026-12-15 09:27:31 IST webhook: flushing 2 (queue had 2)
 2026-12-15 09:27:31 IST webhook HTTP 200 (2 gig(s))
@@ -498,3 +494,7 @@
 2026-12-15 13:05:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 13:05:38 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 13:05:38 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 13:07:38 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797309433
+2026-12-15 13:07:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 13:07:38 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 13:07:38 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
