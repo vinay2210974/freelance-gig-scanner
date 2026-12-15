@@ -1,7 +1,3 @@
-2026-12-14 21:23:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-14 21:23:03 IST fit 0.0/10 'AI UGC Ads for Shopify Brand' matched=['ai']
-2026-12-14 21:23:05 IST fit 0.8/10 'Professional Book Cover and Spine' matched=['ai']
-2026-12-14 21:23:07 IST fit 4.5/10 'Manual QA tester for a WhatsApp logistics bot and web console (Hindi, phone),1 hour a day, 2–3 months' matched=['chatbot', 'whatsapp']
 2026-12-14 21:23:08 IST fit 0.0/10 'Set Up Google Workspace Emails' matched=[]
 2026-12-14 21:23:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-14 21:23:08 IST scan done: 58 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI UGC Ads for Shopify Brand=0.0, Professional Book Cover and Spine=0.8, Manual QA tester for a WhatsApp logistic=4.5, Set Up Google Workspace Emails=0.0
@@ -498,3 +494,7 @@
 2026-12-15 08:47:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 08:47:28 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 08:47:28 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-15 08:49:27 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797293941
+2026-12-15 08:49:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 08:49:27 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 08:49:27 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
