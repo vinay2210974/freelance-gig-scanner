@@ -1,12 +1,3 @@
-2026-12-15 13:31:39 IST fit 0.0/10 'Campsite Booking System Development' matched=['web app', 'website']
-2026-12-15 13:31:39 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 13:31:39 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Campsite Booking System Development=0.0
-2026-12-15 13:33:38 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797310993
-2026-12-15 13:33:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 13:33:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 13:33:38 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 13:35:38 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797311113
-2026-12-15 13:35:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 13:35:40 IST fit 0.0/10 'Kenya & Nigeria Influencers needed to promote a website traffic' matched=['website']
 2026-12-15 13:35:40 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 13:35:40 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Kenya & Nigeria Influencers needed to pr=0.0
@@ -498,3 +489,12 @@
 2026-12-15 17:07:56 IST fit 0.0/10 'Natural Child Voice-Over Needed' matched=[]
 2026-12-15 17:07:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 17:07:56 IST scan done: 55 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Tutoring for Website Growth=0.0, Natural Child Voice-Over Needed=0.0
+2026-12-15 17:09:53 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797323967
+2026-12-15 17:09:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 17:09:55 IST fit 0.0/10 'Desain UI/UX Aplikasi Mobile' matched=['website']
+2026-12-15 17:09:56 IST fit 6.4/10 'WhatsApp Automation for Managed Home Tutoring System' matched=['whatsapp bot', 'n8n', 'automation workflow', 'dashboard', 'api', 'website', 'automation', 'ai', 'whatsapp']
+2026-12-15 17:09:56 IST pending: added 1, queue 1
+2026-12-15 17:09:57 IST webhook: flushing 1 (queue had 1)
+2026-12-15 17:09:57 IST webhook HTTP 200 (1 gig(s))
+2026-12-15 17:09:57 IST webhook flushed 1, 0 still pending
+2026-12-15 17:09:57 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Desain UI/UX Aplikasi Mobile=0.0, WhatsApp Automation for Managed Home Tut=6.4
