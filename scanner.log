@@ -1,8 +1,3 @@
-2026-12-15 14:23:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 14:25:38 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797314113
-2026-12-15 14:25:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 14:25:38 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 14:25:38 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 14:27:38 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797314233
 2026-12-15 14:27:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 14:27:40 IST fit 0.0/10 'Mumbai Based Social Media Manager for SocietyRun' matched=[]
@@ -498,3 +493,8 @@
 2026-12-15 17:55:56 IST fit 1.7/10 'Flat Vector Portrait Illustration Series' matched=['ai']
 2026-12-15 17:55:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 17:55:56 IST scan done: 70 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: QUICKK Food Delivery Ad Creatives=0.3, Flat Vector Portrait Illustration Series=1.7
+2026-12-15 17:57:54 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1797326848
+2026-12-15 17:57:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-15 17:57:55 IST fit 0.0/10 'Grow Shopify Sales and Traffic' matched=[]
+2026-12-15 17:57:55 IST webhook: pending empty (fit_alert 5.0)
+2026-12-15 17:57:55 IST scan done: 71 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow Shopify Sales and Traffic=0.0
