@@ -1,7 +1,3 @@
-2026-12-16 09:36:37 IST webhook flushed 1, 0 still pending
-2026-12-16 09:36:37 IST scan done: 26 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: E-commerce Website Development=0.0, Automate WhatsApp Sales Orders=7.8
-2026-12-16 09:38:33 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797383287
-2026-12-16 09:38:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 09:38:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 09:38:33 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 09:40:33 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797383407
@@ -498,3 +494,7 @@
 2026-12-16 13:14:48 IST fit 0.0/10 'Tableau KPI Scorecard for Food Brand' matched=['dashboard']
 2026-12-16 13:14:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 13:14:48 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tableau KPI Scorecard for Food Brand=0.0
+2026-12-16 13:16:47 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797396382
+2026-12-16 13:16:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 13:16:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 13:16:47 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
