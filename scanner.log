@@ -1,7 +1,3 @@
-2026-12-16 18:29:06 IST fit 0.0/10 'Japanese-English Dialogue Recording Project' matched=[]
-2026-12-16 18:29:06 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 18:29:06 IST scan done: 68 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Guru Piano=0.0, Japanese-English Dialogue Recording Proj=0.0
-2026-12-16 18:31:03 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1797415238
 2026-12-16 18:31:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 18:31:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 18:31:03 IST scan done: 67 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +494,7 @@
 2026-12-16 22:07:37 IST fit 2.0/10 'Build AI Insights for My App' matched=['api integration', 'api', 'automation', 'ai']
 2026-12-16 22:07:37 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 22:07:37 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US-Based AI Training and Data Evaluation=1.6, Build AI Insights for My App=2.0
+2026-12-16 22:09:34 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797428349
+2026-12-16 22:09:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 22:09:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 22:09:34 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
