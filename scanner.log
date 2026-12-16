@@ -1,38 +1,3 @@
-2026-12-15 20:19:56 IST fit 0.0/10 'Grow 4umrah.com Social Presence' matched=['website']
-2026-12-15 20:19:58 IST fit 0.0/10 'SQL Sales Reporting Dashboard' matched=['dashboard']
-2026-12-15 20:19:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:19:58 IST scan done: 78 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow 4umrah.com Social Presence=0.0, SQL Sales Reporting Dashboard=0.0
-2026-12-15 20:21:55 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1797335488
-2026-12-15 20:21:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:21:55 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:21:55 IST scan done: 77 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 20:23:54 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797335608
-2026-12-15 20:23:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:23:56 IST fit 0.0/10 'Shopify-Shops für drei Marken' matched=['website']
-2026-12-15 20:23:58 IST fit 0.0/10 'Remote School Facilities Planning Support' matched=[]
-2026-12-15 20:23:58 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:23:58 IST scan done: 79 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Shopify-Shops für drei Marken=0.0, Remote School Facilities Planning Suppor=0.0
-2026-12-15 20:25:54 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1797335728
-2026-12-15 20:25:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:25:56 IST fit 0.0/10 'SEO Website and Blog Content' matched=['website']
-2026-12-15 20:25:56 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:25:56 IST scan done: 80 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Website and Blog Content=0.0
-2026-12-15 20:27:54 IST freelancer.in API: 22/22 queries ok, 77 unique projects since 1797335848
-2026-12-15 20:27:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:27:54 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:27:54 IST scan done: 77 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 20:29:55 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1797335969
-2026-12-15 20:29:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:29:55 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:29:55 IST scan done: 76 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 20:31:54 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1797336088
-2026-12-15 20:31:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:31:54 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 20:31:54 IST scan done: 76 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 20:33:56 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1797336208
-2026-12-15 20:33:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 20:33:57 IST fit 0.0/10 'SofaScore Historical Player Data Editor' matched=['scraping']
-2026-12-15 20:33:59 IST fit 0.0/10 'Enter Customer Contact Data' matched=[]
 2026-12-15 20:33:59 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 20:33:59 IST scan done: 78 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SofaScore Historical Player Data Editor=0.0, Enter Customer Contact Data=0.0
 2026-12-15 20:35:54 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1797336328
@@ -498,3 +463,38 @@
 2026-12-16 07:32:07 IST outside scan window (now 2026-12-16 07:32 IST), skipping
 2026-12-16 07:42:07 IST outside scan window (now 2026-12-16 07:42 IST), skipping
 2026-12-16 07:52:07 IST outside scan window (now 2026-12-16 07:52 IST), skipping
+2026-12-16 08:02:33 IST freelancer.in API: 22/22 queries ok, 101 unique projects since 1797357284
+2026-12-16 08:02:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 08:02:35 IST fit 0.8/10 'GSTR-9 Reconciliation and Filing' matched=[]
+2026-12-16 08:02:37 IST fit 0.0/10 'Wisconsin Counties Electrical Inspectors Directory- 72 Counties in Wisconsin so just 72 Listings Maximum' matched=['website']
+2026-12-16 08:02:38 IST fit 0.0/10 'Remote Customer Support Assistant' matched=[]
+2026-12-16 08:02:40 IST fit 5.3/10 'Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings)' matched=['ai agent', 'website', 'ai']
+2026-12-16 08:02:42 IST fit 0.8/10 'Looking for a Long-Term Business Partner – US or Europe' matched=['ai']
+2026-12-16 08:02:43 IST fit 0.0/10 'Pencatatan Keuangan via WhatsApp' matched=['whatsapp']
+2026-12-16 08:02:45 IST fit 0.0/10 'Boost Online Service Sales--' matched=[]
+2026-12-16 08:02:47 IST fit 0.0/10 'Virtual Assistant for Research Data' matched=['website']
+2026-12-16 08:02:49 IST fit 0.8/10 'Social Media Content Creation' matched=[]
+2026-12-16 08:02:51 IST fit 2.6/10 'Secure Storage for Small Gadgets' matched=['gpt', 'ai']
+2026-12-16 08:02:53 IST fit 0.0/10 'Generate Individual Customer Leads' matched=[]
+2026-12-16 08:02:54 IST fit 0.0/10 'Athlete/ Executive Development Client Acquisition Partner' matched=[]
+2026-12-16 08:02:56 IST fit 0.0/10 'Campaña Social para Vender App' matched=[]
+2026-12-16 08:02:58 IST fit 0.0/10 'Review Children’s Coloring Storybook Unicorn and Friends Visiting Great Wall During Lunar New Year' matched=['ai']
+2026-12-16 08:03:00 IST fit 0.8/10 'Saudi Private School Education Experts' matched=['ai']
+2026-12-16 08:03:02 IST fit 0.0/10 'Real Estate Cold Calling and Email Outreach' matched=[]
+2026-12-16 08:03:04 IST fit 0.0/10 'AI Health and Wellbeing Business Plan' matched=['ai']
+2026-12-16 08:03:05 IST fit 1.2/10 'Growth Marketer for Agency Client Acquisition' matched=['website', 'ai']
+2026-12-16 08:03:07 IST fit 0.3/10 'Fix Mobile App Functionality' matched=[]
+2026-12-16 08:03:09 IST fit 0.0/10 'Commission Sales for Contractor Websites' matched=['website']
+2026-12-16 08:03:11 IST fit 0.3/10 'CAD Datasets and Business Workflows' matched=[]
+2026-12-16 08:03:12 IST fit 4.2/10 'Employee Contact Data Web Scraping' matched=['python', 'website', 'scraping']
+2026-12-16 08:03:14 IST fit 1.2/10 'Hand-Drawn Funny 2D Animations' matched=['ai']
+2026-12-16 08:03:16 IST fit 0.0/10 'Onsite Document Verification Brussels' matched=[]
+2026-12-16 08:03:18 IST fit 0.0/10 'Buat Profil Freelance Admin -- 2' matched=[]
+2026-12-16 08:03:19 IST fit 1.1/10 'Growth Marketer | Entrepreneurial Opportunities' matched=['automation']
+2026-12-16 08:03:21 IST fit 0.8/10 'Custom Hand-Painted Realistic Oil Painting – Elegant Wine and Fruit Still Life' matched=['ai']
+2026-12-16 08:03:23 IST fit 0.0/10 'Test Websites and Mobile Apps' matched=['website']
+2026-12-16 08:03:23 IST pending: added 1, queue 1
+2026-12-16 08:03:23 IST webhook: flushing 1 (queue had 1)
+2026-12-16 08:03:24 IST webhook HTTP 200 (1 gig(s))
+2026-12-16 08:03:24 IST webhook flushed 1, 0 still pending
+2026-12-16 08:03:24 IST scan done: 101 fetched, 28 page-checked, 28 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: GSTR-9 Reconciliation and Filing=0.8, Wisconsin Counties Electrical Inspectors=0.0, Remote Customer Support Assistant=0.0, Experts Wanted: Get Paid to Build an AI =5.3, Looking for a Long-Term Business Partner=0.8, Pencatatan Keuangan via WhatsApp=0.0, Boost Online Service Sales--=0.0, Virtual Assistant for Research Data=0.0, Social Media Content Creation=0.8, Secure Storage for Small Gadgets=2.6, Generate Individual Customer Leads=0.0, Athlete/ Executive Development Client Ac=0.0, Campaña Social para Vender App=0.0, Review Children’s Coloring Storybook Uni=0.0, Saudi Private School Education Experts=0.8, Real Estate Cold Calling and Email Outre=0.0, AI Health and Wellbeing Business Plan=0.0, Growth Marketer for Agency Client Acquis=1.2, Fix Mobile App Functionality=0.3, Commission Sales for Contractor Websites=0.0, CAD Datasets and Business Workflows=0.3, Employee Contact Data Web Scraping=4.2, Hand-Drawn Funny 2D Animations=1.2, Onsite Document Verification Brussels=0.0, Buat Profil Freelance Admin -- 2=0.0, Growth Marketer | Entrepreneurial Opport=1.1, Custom Hand-Painted Realistic Oil Painti=0.8, Test Websites and Mobile Apps=0.0
