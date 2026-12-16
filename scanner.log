@@ -1,7 +1,3 @@
-2026-12-15 23:02:12 IST scan done: 80 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Latin American Call Centre Audio Data=0.0
-2026-12-15 23:04:10 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797345224
-2026-12-15 23:04:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 23:04:10 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 23:04:10 IST scan done: 79 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 23:06:10 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1797345344
 2026-12-15 23:06:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-16 10:38:49 IST fit 0.0/10 'Create 60 Branded Real Estate Posts' matched=[]
 2026-12-16 10:38:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 10:38:49 IST scan done: 30 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create 60 Branded Real Estate Posts=0.0
+2026-12-16 10:40:47 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797387022
+2026-12-16 10:40:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 10:40:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 10:40:47 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
