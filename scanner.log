@@ -1,7 +1,3 @@
-2026-12-16 12:14:48 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797392662
-2026-12-16 12:14:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 12:14:48 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 12:14:48 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 12:16:48 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797392782
 2026-12-16 12:16:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 12:16:48 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-16 15:39:06 IST fit 0.0/10 'Affiliate Promotion Campaign' matched=[]
 2026-12-16 15:39:06 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 15:39:06 IST scan done: 66 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modernise Ideaworx Website Experience=0.0, Affiliate Promotion Campaign=0.0
+2026-12-16 15:41:03 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797405038
+2026-12-16 15:41:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 15:41:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 15:41:03 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
