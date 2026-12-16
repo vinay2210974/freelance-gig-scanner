@@ -1,7 +1,3 @@
-2026-12-15 22:38:14 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 22:38:14 IST scan done: 79 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Gmail Lead Outreach and Delivery Testing=0.0, Data Analysis Reporting Automation=1.6
-2026-12-15 22:40:11 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1797343785
-2026-12-15 22:40:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 22:40:13 IST fit 0.0/10 'Ejecutivo de Prospección Hotelera por Comisión' matched=['whatsapp']
 2026-12-15 22:40:13 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 22:40:13 IST scan done: 81 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Ejecutivo de Prospección Hotelera por Co=0.0
@@ -498,3 +494,7 @@
 2026-12-16 10:12:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 10:12:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 10:12:47 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 10:14:47 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797385461
+2026-12-16 10:14:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 10:14:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 10:14:47 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
