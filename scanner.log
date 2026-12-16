@@ -1,7 +1,3 @@
-2026-12-16 15:55:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 15:55:03 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 15:57:03 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797405998
-2026-12-16 15:57:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 15:57:04 IST fit 0.8/10 'Android Chess King App Testing' matched=[]
 2026-12-16 15:57:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 15:57:04 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android Chess King App Testing=0.8
@@ -498,3 +494,7 @@
 2026-12-16 19:33:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 19:33:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 19:33:03 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 19:35:03 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797419079
+2026-12-16 19:35:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 19:35:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 19:35:03 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
