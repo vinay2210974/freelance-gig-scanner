@@ -1,7 +1,3 @@
-2026-12-16 08:56:36 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 08:56:36 IST scan done: 29 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Fashion Retail POS & Inventory Software=2.8, Launch Menswear Store and Marketing=0.0
-2026-12-16 08:58:33 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797380887
-2026-12-16 08:58:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 08:58:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 08:58:33 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 09:00:34 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797381008
@@ -498,3 +494,7 @@
 2026-12-16 12:38:49 IST fit 0.0/10 'FL Studio Vocal Production Coaching' matched=[]
 2026-12-16 12:38:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 12:38:49 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: FL Studio Vocal Production Coaching=0.0
+2026-12-16 12:40:47 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797394221
+2026-12-16 12:40:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 12:40:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 12:40:47 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
