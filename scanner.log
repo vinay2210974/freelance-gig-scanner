@@ -1,7 +1,3 @@
-2026-12-16 08:16:35 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 08:16:35 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Portfolio Website Review=0.0
-2026-12-16 08:18:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797378487
-2026-12-16 08:18:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 08:18:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 08:18:33 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 08:20:33 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797378607
@@ -498,3 +494,7 @@
 2026-12-16 12:00:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 12:00:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 12:00:47 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 12:02:46 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797391941
+2026-12-16 12:02:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 12:02:46 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 12:02:46 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
