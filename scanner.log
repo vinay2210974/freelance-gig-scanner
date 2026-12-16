@@ -1,8 +1,3 @@
-2026-12-16 09:40:33 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 09:42:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797383527
-2026-12-16 09:42:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 09:42:34 IST fit 0.0/10 'Recipe Site complete SEO and two page updat - 9 products -- 2' matched=['website']
-2026-12-16 09:42:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 09:42:34 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recipe Site complete SEO and two page up=0.0
 2026-12-16 09:44:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797383648
 2026-12-16 09:44:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-16 13:18:49 IST fit 2.7/10 'Tableau HR Workforce Analytics Dashboard' matched=['dashboard']
 2026-12-16 13:18:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 13:18:49 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tableau HR Workforce Analytics Dashboard=2.7
+2026-12-16 13:20:46 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797396621
+2026-12-16 13:20:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 13:20:48 IST fit 2.7/10 'Power BI Field Service Operations Dashboard' matched=['dashboard']
+2026-12-16 13:20:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 13:20:48 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Power BI Field Service Operations Dashbo=2.7
