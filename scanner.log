@@ -1,8 +1,3 @@
-2026-12-16 17:35:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 17:35:03 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 17:37:04 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797411999
-2026-12-16 17:37:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 17:37:05 IST fit 0.0/10 'Review Residential Plumbing Job Data' matched=[]
 2026-12-16 17:37:07 IST fit 0.0/10 'Recruit WaavOS Affiliate Partners' matched=[]
 2026-12-16 17:37:07 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 17:37:07 IST scan done: 59 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Review Residential Plumbing Job Data=0.0, Recruit WaavOS Affiliate Partners=0.0
@@ -498,3 +493,8 @@
 2026-12-16 21:11:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 21:11:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 21:11:03 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 21:13:35 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797424990
+2026-12-16 21:13:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 21:13:36 IST fit 0.0/10 'SaaS Booking Platform Product Review' matched=['website']
+2026-12-16 21:13:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 21:13:36 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SaaS Booking Platform Product Review=0.0
