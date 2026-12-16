@@ -1,7 +1,3 @@
-2026-12-15 21:13:55 IST scan done: 75 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 21:15:55 IST freelancer.in API: 22/22 queries ok, 75 unique projects since 1797338728
-2026-12-15 21:15:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 21:15:56 IST fit 1.0/10 'Premium AI App UI Redesign' matched=['dashboard', 'ai']
 2026-12-15 21:15:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 21:15:56 IST scan done: 75 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium AI App UI Redesign=1.0
 2026-12-15 21:17:55 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1797338849
@@ -498,3 +494,7 @@
 2026-12-16 08:42:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 08:42:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 08:42:33 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 08:44:34 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797380048
+2026-12-16 08:44:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 08:44:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 08:44:34 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
