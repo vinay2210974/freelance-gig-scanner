@@ -1,4 +1,3 @@
-2026-12-15 20:15:55 IST scan done: 74 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 20:17:55 IST freelancer.in API: 22/22 queries ok, 76 unique projects since 1797335249
 2026-12-15 20:17:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 20:17:56 IST fit 0.0/10 'Full-Time Remote Voice Gateway NOC' matched=[]
@@ -498,3 +497,4 @@
 2026-12-16 06:12:07 IST outside scan window (now 2026-12-16 06:12 IST), skipping
 2026-12-16 06:22:07 IST outside scan window (now 2026-12-16 06:22 IST), skipping
 2026-12-16 06:32:07 IST outside scan window (now 2026-12-16 06:32 IST), skipping
+2026-12-16 06:42:07 IST outside scan window (now 2026-12-16 06:42 IST), skipping
