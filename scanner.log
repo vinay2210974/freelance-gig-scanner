@@ -1,8 +1,3 @@
-2026-12-16 09:42:34 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recipe Site complete SEO and two page up=0.0
-2026-12-16 09:44:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797383648
-2026-12-16 09:44:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 09:44:35 IST fit 4.6/10 'customer need - Service Website With Payment Links' matched=['chatbot', 'api integration', 'api', 'website', 'whatsapp']
-2026-12-16 09:44:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 09:44:35 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: customer need - Service Website With Pay=4.6
 2026-12-16 09:46:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797383767
 2026-12-16 09:46:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-16 13:20:48 IST fit 2.7/10 'Power BI Field Service Operations Dashboard' matched=['dashboard']
 2026-12-16 13:20:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 13:20:48 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Power BI Field Service Operations Dashbo=2.7
+2026-12-16 13:22:47 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797396741
+2026-12-16 13:22:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 13:22:49 IST fit 0.0/10 'Computer File, Email & Account Help' matched=[]
+2026-12-16 13:22:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 13:22:49 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Computer File, Email & Account Help=0.0
