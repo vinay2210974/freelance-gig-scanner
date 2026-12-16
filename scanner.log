@@ -1,7 +1,3 @@
-2026-12-15 21:49:56 IST scan done: 84 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-15 21:51:56 IST freelancer.in API: 22/22 queries ok, 83 unique projects since 1797340888
-2026-12-15 21:51:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 21:51:56 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 21:51:56 IST scan done: 83 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-15 21:53:55 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1797341009
 2026-12-15 21:53:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-16 09:26:34 IST fit 0.0/10 'Input Data Produk dan Kontak -- 2' matched=[]
 2026-12-16 09:26:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 09:26:34 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Input Data Produk dan Kontak -- 2=0.0
+2026-12-16 09:28:33 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1797382687
+2026-12-16 09:28:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 09:28:33 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 09:28:33 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
