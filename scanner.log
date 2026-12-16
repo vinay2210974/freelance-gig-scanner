@@ -1,12 +1,3 @@
-2026-12-16 10:40:47 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 10:42:46 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797387141
-2026-12-16 10:42:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 10:42:46 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 10:42:46 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 10:44:47 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797387261
-2026-12-16 10:44:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 10:44:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 10:44:47 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 10:46:48 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797387382
 2026-12-16 10:46:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 10:46:48 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +489,12 @@
 2026-12-16 14:14:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 14:14:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 14:14:47 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 14:16:47 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797399981
+2026-12-16 14:16:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 14:16:49 IST fit 0.4/10 'Mobile App and Website Development' matched=['website']
+2026-12-16 14:16:50 IST fit 8.2/10 'AI Agent Platform Feasibility & PoC' matched=['openai', 'ai agent', 'python', 'automation workflow', 'api integration', 'api', 'automation', 'ai', 'ai integration']
+2026-12-16 14:16:50 IST pending: added 1, queue 1
+2026-12-16 14:16:50 IST webhook: flushing 1 (queue had 1)
+2026-12-16 14:16:51 IST webhook HTTP 200 (1 gig(s))
+2026-12-16 14:16:51 IST webhook flushed 1, 0 still pending
+2026-12-16 14:16:51 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Mobile App and Website Development=0.4, AI Agent Platform Feasibility & PoC=8.2
