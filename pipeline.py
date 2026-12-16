@@ -612,6 +612,8 @@ def scan():
         skills = ", ".join(j.get("name", "") for j in (p.get("jobs") or []))
         if SKIP_TITLE.search(title):
             continue
+        if (p.get("language") or "en") != "en":  # 16 Dec 2026: non-English projects (it/id/es) block bids unless that language is on the profile
+            continue
         if LOC_ONLY.search(desc):  # 14 Dec 2026: location-restricted hires (e.g. US/Canada-only) cannot be won from India
             continue
         if not CORE_RE.search(title + " " + skills + " " + desc):
