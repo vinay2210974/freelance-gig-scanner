@@ -1,7 +1,3 @@
-2026-12-15 22:36:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 22:36:12 IST fit 1.8/10 'Transport SEO Growth Campaign company that has strong logistics and transport experience background' matched=['website', 'ai']
-2026-12-15 22:36:12 IST webhook: pending empty (fit_alert 5.0)
-2026-12-15 22:36:12 IST scan done: 78 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Transport SEO Growth Campaign company th=1.8
 2026-12-15 22:38:10 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797343664
 2026-12-15 22:38:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-15 22:38:12 IST fit 0.0/10 'Gmail Lead Outreach and Delivery Testing' matched=[]
@@ -498,3 +494,7 @@
 2026-12-16 10:08:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 10:08:46 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 10:08:46 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 10:10:47 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797385221
+2026-12-16 10:10:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 10:10:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 10:10:47 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
