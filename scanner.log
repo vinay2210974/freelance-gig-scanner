@@ -1,7 +1,3 @@
-2026-12-16 09:34:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 09:34:33 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 09:36:33 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797383167
-2026-12-16 09:36:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 09:36:35 IST fit 0.0/10 'E-commerce Website Development' matched=['website']
 2026-12-16 09:36:36 IST fit 7.8/10 'Automate WhatsApp Sales Orders' matched=['chatbot', 'automation workflow', 'api integration', 'api', 'automation', 'whatsapp']
 2026-12-16 09:36:36 IST pending: added 1, queue 1
@@ -498,3 +494,7 @@
 2026-12-16 13:10:51 IST fit 0.0/10 'Appointment Booking Mobile App Development -- 2' matched=[]
 2026-12-16 13:10:51 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 13:10:51 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Appointment Booking Mobile App Developme=0.0, Appointment Booking Mobile App Developme=0.0
+2026-12-16 13:12:47 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797396142
+2026-12-16 13:12:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 13:12:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 13:12:47 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
