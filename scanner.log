@@ -1,8 +1,3 @@
-2026-12-16 09:38:33 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 09:38:33 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 09:40:33 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797383407
-2026-12-16 09:40:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 09:40:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 09:40:33 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 09:42:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797383527
 2026-12-16 09:42:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-16 13:16:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 13:16:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 13:16:47 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 13:18:47 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797396501
+2026-12-16 13:18:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 13:18:49 IST fit 2.7/10 'Tableau HR Workforce Analytics Dashboard' matched=['dashboard']
+2026-12-16 13:18:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 13:18:49 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tableau HR Workforce Analytics Dashboard=2.7
