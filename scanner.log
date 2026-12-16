@@ -1,7 +1,3 @@
-2026-12-16 11:08:47 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797388701
-2026-12-16 11:08:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 11:08:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 11:08:47 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 11:10:48 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797388822
 2026-12-16 11:10:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 11:10:49 IST fit 0.0/10 'Shopify Store for Beauty Products' matched=['website']
@@ -498,3 +494,7 @@
 2026-12-16 14:38:49 IST fit 1.7/10 'Humanize Academic Manuscript Naturally' matched=['ai']
 2026-12-16 14:38:49 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 14:38:49 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Humanize Academic Manuscript Naturally=1.7
+2026-12-16 14:40:47 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797401421
+2026-12-16 14:40:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 14:40:47 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 14:40:47 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
