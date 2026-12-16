@@ -1,8 +1,3 @@
-2026-12-16 12:50:47 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 12:52:47 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797394941
-2026-12-16 12:52:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 12:52:49 IST fit 6.5/10 'AI Strategy and ML Leadership' matched=['chatbot', 'machine learning', 'data science', 'automation', 'ai', 'ai integration']
-2026-12-16 12:52:49 IST pending: added 1, queue 1
 2026-12-16 12:52:49 IST webhook: holding 1 pending, 10m gap, next in ~2 min
 2026-12-16 12:52:49 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Strategy and ML Leadership=6.5
 2026-12-16 12:54:46 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797395061
@@ -498,3 +493,8 @@
 2026-12-16 16:21:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 16:21:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 16:21:03 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 16:23:03 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797407558
+2026-12-16 16:23:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 16:23:04 IST fit 1.4/10 'Excel to Visual Dashboard Conversion' matched=['dashboard', 'automation']
+2026-12-16 16:23:04 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 16:23:04 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel to Visual Dashboard Conversion=1.4
