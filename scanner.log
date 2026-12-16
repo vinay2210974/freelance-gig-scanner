@@ -1,11 +1,3 @@
-2026-12-16 14:48:47 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797401901
-2026-12-16 14:48:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 14:48:47 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 14:48:47 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 14:50:47 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797402022
-2026-12-16 14:50:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 14:50:49 IST fit 7.2/10 'QA Automation for Reliable Software Delivery' matched=['ai agent', 'python', 'api', 'automation', 'ai']
-2026-12-16 14:50:49 IST pending: added 1, queue 1
 2026-12-16 14:50:49 IST webhook: holding 1 pending, 10m gap, next in ~6 min
 2026-12-16 14:50:49 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: QA Automation for Reliable Software Deli=7.2
 2026-12-16 14:52:48 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797402142
@@ -498,3 +490,11 @@
 2026-12-16 18:23:05 IST fit 0.0/10 'Generate School Fee Software Leads' matched=[]
 2026-12-16 18:23:05 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 18:23:05 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Generate School Fee Software Leads=0.0
+2026-12-16 18:25:03 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1797414878
+2026-12-16 18:25:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 18:25:05 IST fit 7.8/10 'AI Consultant – Business Automation, AI Integration & Strategy' matched=['llm', 'genai', 'ai agent', 'machine learning', 'data science', 'automation workflow', 'api integration', 'api', 'website', 'automation', 'ai', 'ai integration']
+2026-12-16 18:25:05 IST pending: added 1, queue 1
+2026-12-16 18:25:05 IST webhook: flushing 1 (queue had 1)
+2026-12-16 18:25:05 IST webhook HTTP 200 (1 gig(s))
+2026-12-16 18:25:05 IST webhook flushed 1, 0 still pending
+2026-12-16 18:25:05 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Consultant – Business Automation, AI =7.8
