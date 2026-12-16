@@ -1,7 +1,3 @@
-2026-12-15 23:12:13 IST scan done: 81 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create an AI Animated Short Film=0.2, Consolidate Separate Outlook 2019 Mail D=0.0
-2026-12-15 23:14:11 IST freelancer.in API: 22/22 queries ok, 78 unique projects since 1797345825
-2026-12-15 23:14:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-15 23:14:12 IST fit 1.6/10 'Collect Dermatology Photos for AI' matched=['ai']
 2026-12-15 23:14:12 IST webhook: pending empty (fit_alert 5.0)
 2026-12-15 23:14:12 IST scan done: 78 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Collect Dermatology Photos for AI=1.6
 2026-12-15 23:16:12 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1797345945
@@ -498,3 +494,7 @@
 2026-12-16 10:50:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 10:50:47 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 10:50:47 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 10:52:46 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797387741
+2026-12-16 10:52:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 10:52:46 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 10:52:46 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
