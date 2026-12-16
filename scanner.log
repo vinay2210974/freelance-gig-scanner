@@ -1,8 +1,3 @@
-2026-12-16 08:03:24 IST scan done: 101 fetched, 28 page-checked, 28 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: GSTR-9 Reconciliation and Filing=0.8, Wisconsin Counties Electrical Inspectors=0.0, Remote Customer Support Assistant=0.0, Experts Wanted: Get Paid to Build an AI =5.3, Looking for a Long-Term Business Partner=0.8, Pencatatan Keuangan via WhatsApp=0.0, Boost Online Service Sales--=0.0, Virtual Assistant for Research Data=0.0, Social Media Content Creation=0.8, Secure Storage for Small Gadgets=2.6, Generate Individual Customer Leads=0.0, Athlete/ Executive Development Client Ac=0.0, Campaña Social para Vender App=0.0, Review Children’s Coloring Storybook Uni=0.0, Saudi Private School Education Experts=0.8, Real Estate Cold Calling and Email Outre=0.0, AI Health and Wellbeing Business Plan=0.0, Growth Marketer for Agency Client Acquis=1.2, Fix Mobile App Functionality=0.3, Commission Sales for Contractor Websites=0.0, CAD Datasets and Business Workflows=0.3, Employee Contact Data Web Scraping=4.2, Hand-Drawn Funny 2D Animations=1.2, Onsite Document Verification Brussels=0.0, Buat Profil Freelance Admin -- 2=0.0, Growth Marketer | Entrepreneurial Opport=1.1, Custom Hand-Painted Realistic Oil Painti=0.8, Test Websites and Mobile Apps=0.0
-2026-12-16 08:04:39 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797377648
-2026-12-16 08:04:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 08:04:39 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 08:04:39 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 08:06:33 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797377767
 2026-12-16 08:06:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 08:06:33 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-16 11:46:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 11:46:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 11:46:48 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 11:48:47 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797391102
+2026-12-16 11:48:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 11:48:49 IST fit 0.0/10 'Indonesian Mental Health Text Annotator' matched=['ai']
+2026-12-16 11:48:49 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 11:48:49 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indonesian Mental Health Text Annotator=0.0
