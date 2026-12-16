@@ -1,9 +1,3 @@
-2026-12-16 19:47:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 19:47:04 IST fit 0.0/10 'Drive Growth for Career-Tech Platform' matched=['website', 'ai']
-2026-12-16 19:47:04 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 19:47:04 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Growth for Career-Tech Platform=0.0
-2026-12-16 19:49:04 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797419919
-2026-12-16 19:49:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 19:49:04 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 19:49:04 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 19:51:03 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797420038
@@ -498,3 +492,9 @@
 2026-12-16 23:27:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 23:27:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 23:27:34 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 23:29:34 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797433149
+2026-12-16 23:29:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 23:29:35 IST fit 0.0/10 'Modern Bold Business Card Design' matched=['website']
+2026-12-16 23:29:37 IST fit 0.0/10 'Tello eSIM USA Speed Test' matched=[]
+2026-12-16 23:29:37 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 23:29:37 IST scan done: 49 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern Bold Business Card Design=0.0, Tello eSIM USA Speed Test=0.0
