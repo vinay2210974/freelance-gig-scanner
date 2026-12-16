@@ -1,8 +1,3 @@
-2026-12-16 18:05:03 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 18:07:03 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797413798
-2026-12-16 18:07:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 18:07:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 18:07:03 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 18:09:03 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797413919
 2026-12-16 18:09:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 18:09:03 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +493,8 @@
 2026-12-16 21:45:36 IST fit 0.3/10 'Head and Neck 3D Imaging' matched=[]
 2026-12-16 21:45:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 21:45:36 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Head and Neck 3D Imaging=0.3
+2026-12-16 21:47:34 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797427029
+2026-12-16 21:47:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 21:47:36 IST fit 0.0/10 'Theatrical Musical Scene Sketch' matched=['website']
+2026-12-16 21:47:36 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 21:47:36 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Theatrical Musical Scene Sketch=0.0
