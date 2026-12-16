@@ -1,7 +1,3 @@
-2026-12-16 14:34:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 14:34:48 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 14:34:48 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 14:36:46 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797401181
 2026-12-16 14:36:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 14:36:48 IST fit 0.0/10 'Site Verification Needed in Gothenburg Sweden' matched=[]
 2026-12-16 14:36:48 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-16 18:07:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 18:07:03 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 18:07:03 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 18:09:03 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797413919
+2026-12-16 18:09:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 18:09:03 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 18:09:03 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
