@@ -1,7 +1,3 @@
-2026-12-16 19:33:03 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797418959
-2026-12-16 19:33:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 19:33:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 19:33:03 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 19:35:03 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797419079
 2026-12-16 19:35:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 19:35:03 IST webhook: pending empty (fit_alert 5.0)
@@ -498,3 +494,7 @@
 2026-12-16 23:11:35 IST fit 0.0/10 'Results-Driven Marketing Manager Needed' matched=[]
 2026-12-16 23:11:35 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 23:11:35 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Results-Driven Marketing Manager Needed=0.0
+2026-12-16 23:13:34 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797432189
+2026-12-16 23:13:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 23:13:34 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 23:13:34 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
