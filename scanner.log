@@ -1,7 +1,3 @@
-2026-12-16 08:10:35 IST scan done: 30 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Minnesota Electrical Inspectors Director=0.0
-2026-12-16 08:12:33 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797378127
-2026-12-16 08:12:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 08:12:33 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 08:12:33 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 08:14:33 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797378247
 2026-12-16 08:14:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +494,7 @@
 2026-12-16 11:54:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 11:54:48 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 11:54:48 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-16 11:56:48 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797391582
+2026-12-16 11:56:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-16 11:56:48 IST webhook: pending empty (fit_alert 5.0)
+2026-12-16 11:56:48 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
