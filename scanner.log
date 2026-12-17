@@ -1,11 +1,3 @@
-2026-12-17 19:16:35 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 19:18:35 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797504491
-2026-12-17 19:18:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:18:35 IST pending: added 0, queue 4
-2026-12-17 19:18:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:18:36 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 19:18:36 IST webhook flush failed, pending kept
-2026-12-17 19:18:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 19:20:35 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797504611
 2026-12-17 19:20:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 19:20:35 IST pending: added 0, queue 4
@@ -498,3 +490,11 @@
 2026-12-17 21:30:52 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:30:52 IST webhook flush failed, pending kept
 2026-12-17 21:30:52 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 21:32:50 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797512546
+2026-12-17 21:32:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:32:52 IST fit 0.0/10 'Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($10 Per Job Post)' matched=['dashboard']
+2026-12-17 21:32:52 IST pending: added 0, queue 6
+2026-12-17 21:32:52 IST webhook: flushing 6 (queue had 6)
+2026-12-17 21:32:52 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 21:32:52 IST webhook flush failed, pending kept
+2026-12-17 21:32:52 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0
