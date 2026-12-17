@@ -1,8 +1,3 @@
-2026-12-17 08:15:49 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797464725
-2026-12-17 08:15:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 08:15:52 IST fit 0.0/10 'Build Lead Rescue Prototype Demo' matched=['dashboard', 'api']
-2026-12-17 08:15:52 IST webhook: pending empty (fit_alert 5.0)
-2026-12-17 08:15:52 IST scan done: 30 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Lead Rescue Prototype Demo=0.0
 2026-12-17 08:17:49 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797464845
 2026-12-17 08:17:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 08:17:52 IST fit 0.0/10 'Build Interactive AgePanel Dashboard Prototype' matched=['dashboard', 'api', 'website']
@@ -498,3 +493,8 @@
 2026-12-17 11:54:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 11:54:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-17 11:54:08 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 11:56:09 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797477943
+2026-12-17 11:56:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 11:56:10 IST fit 1.3/10 'Hand-Painted & Hand-Drawn Custom Portrait Artists (24-Hour Turnaround, Ongoing)' matched=['ai']
+2026-12-17 11:56:10 IST webhook: pending empty (fit_alert 5.0)
+2026-12-17 11:56:10 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hand-Painted & Hand-Drawn Custom Portrai=1.3
