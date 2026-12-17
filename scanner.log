@@ -1,13 +1,3 @@
-2026-12-17 19:04:36 IST webhook flush failed, pending kept
-2026-12-17 19:04:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 19:06:36 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797503772
-2026-12-17 19:06:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:06:36 IST pending: added 0, queue 4
-2026-12-17 19:06:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:06:36 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 19:06:36 IST webhook flush failed, pending kept
-2026-12-17 19:06:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 19:08:35 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797503891
 2026-12-17 19:08:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 19:08:37 IST fit 0.9/10 'Manual Website QA Testing' matched=['website']
 2026-12-17 19:08:38 IST fit 0.0/10 'Launch Marketing for Clean Skincare' matched=['website']
@@ -498,3 +488,13 @@
 2026-12-17 21:18:53 IST webhook HTTP 401 (7 gig(s))
 2026-12-17 21:18:53 IST webhook flush failed, pending kept
 2026-12-17 21:18:53 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Lead Automation Dashboard Setup=5.3
+2026-12-17 21:20:50 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797511826
+2026-12-17 21:20:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:20:52 IST fit 0.0/10 'Commission-Based Website Client Acquisition' matched=['website', 'scraping']
+2026-12-17 21:20:54 IST fit 0.0/10 'Google Play App Testing Needed' matched=[]
+2026-12-17 21:20:55 IST fit 0.0/10 'Promote Online Training Courses' matched=['whatsapp']
+2026-12-17 21:20:55 IST pending: added 0, queue 7
+2026-12-17 21:20:56 IST webhook: flushing 7 (queue had 7)
+2026-12-17 21:20:56 IST webhook HTTP 401 (7 gig(s))
+2026-12-17 21:20:56 IST webhook flush failed, pending kept
+2026-12-17 21:20:56 IST scan done: 53 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Website Client Acquisit=0.0, Google Play App Testing Needed=0.0, Promote Online Training Courses=0.0
