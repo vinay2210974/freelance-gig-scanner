@@ -1,10 +1,3 @@
-2026-12-17 18:30:38 IST webhook flush failed, pending kept
-2026-12-17 18:30:38 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Klaviyo Account Manager Needed=0.0
-2026-12-17 18:32:36 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797501732
-2026-12-17 18:32:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 18:32:36 IST pending: added 0, queue 4
-2026-12-17 18:32:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 18:32:36 IST webhook HTTP 401 (4 gig(s))
 2026-12-17 18:32:36 IST webhook flush failed, pending kept
 2026-12-17 18:32:36 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 18:34:35 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797501851
@@ -498,3 +491,10 @@
 2026-12-17 20:46:52 IST webhook HTTP 401 (4 gig(s))
 2026-12-17 20:46:52 IST webhook flush failed, pending kept
 2026-12-17 20:46:52 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 20:48:51 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797509906
+2026-12-17 20:48:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 20:48:51 IST pending: added 0, queue 4
+2026-12-17 20:48:51 IST webhook: flushing 4 (queue had 4)
+2026-12-17 20:48:51 IST webhook HTTP 401 (4 gig(s))
+2026-12-17 20:48:51 IST webhook flush failed, pending kept
+2026-12-17 20:48:51 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
