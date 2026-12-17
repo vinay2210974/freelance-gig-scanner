@@ -1,12 +1,3 @@
-2026-12-17 18:36:36 IST webhook flush failed, pending kept
-2026-12-17 18:36:36 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 18:38:35 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797502091
-2026-12-17 18:38:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 18:38:35 IST pending: added 0, queue 4
-2026-12-17 18:38:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 18:38:36 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 18:38:36 IST webhook flush failed, pending kept
-2026-12-17 18:38:36 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 18:40:35 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797502211
 2026-12-17 18:40:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 18:40:35 IST pending: added 0, queue 4
@@ -498,3 +489,12 @@
 2026-12-17 20:52:52 IST webhook HTTP 401 (4 gig(s))
 2026-12-17 20:52:52 IST webhook flush failed, pending kept
 2026-12-17 20:52:52 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 20:54:51 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797510266
+2026-12-17 20:54:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 20:54:53 IST fit 0.0/10 'Website Hero Banners Design' matched=['website']
+2026-12-17 20:54:55 IST fit 0.0/10 'Apply to 100+ Marketing Jobs' matched=[]
+2026-12-17 20:54:55 IST pending: added 0, queue 4
+2026-12-17 20:54:55 IST webhook: flushing 4 (queue had 4)
+2026-12-17 20:54:56 IST webhook HTTP 401 (4 gig(s))
+2026-12-17 20:54:56 IST webhook flush failed, pending kept
+2026-12-17 20:54:56 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Hero Banners Design=0.0, Apply to 100+ Marketing Jobs=0.0
