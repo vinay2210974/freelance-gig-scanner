@@ -1,8 +1,3 @@
-2026-12-16 22:19:34 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 22:19:34 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 22:21:34 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797429069
-2026-12-16 22:21:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 22:21:34 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 22:21:34 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-16 22:23:34 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797429189
 2026-12-16 22:23:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +493,8 @@
 2026-12-17 09:56:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 09:56:09 IST webhook: pending empty (fit_alert 5.0)
 2026-12-17 09:56:09 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 09:58:10 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797470862
+2026-12-17 09:58:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 09:58:12 IST fit 1.2/10 'Saharan Folktale Graphic Novel Illustrator' matched=['website', 'ai']
+2026-12-17 09:58:12 IST webhook: pending empty (fit_alert 5.0)
+2026-12-17 09:58:12 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Saharan Folktale Graphic Novel Illustrat=1.2
