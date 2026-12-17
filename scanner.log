@@ -1,11 +1,3 @@
-2026-12-17 13:04:08 IST webhook HTTP 401 (2 gig(s))
-2026-12-17 13:04:08 IST webhook flush failed, pending kept
-2026-12-17 13:04:08 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 13:06:08 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797482142
-2026-12-17 13:06:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 13:06:10 IST fit 1.2/10 'Excel-Driven Form Automation' matched=['api integration', 'api', 'website', 'automation']
-2026-12-17 13:06:10 IST pending: added 0, queue 2
-2026-12-17 13:06:10 IST webhook: flushing 2 (queue had 2)
 2026-12-17 13:06:10 IST webhook HTTP 401 (2 gig(s))
 2026-12-17 13:06:10 IST webhook flush failed, pending kept
 2026-12-17 13:06:10 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel-Driven Form Automation=1.2
@@ -498,3 +490,11 @@
 2026-12-17 15:16:35 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 15:16:35 IST webhook flush failed, pending kept
 2026-12-17 15:16:35 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 15:18:35 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797490091
+2026-12-17 15:18:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 15:18:38 IST fit 7.3/10 'AI Sports Betting Predictions MVP' matched=['machine learning', 'api integration', 'api', 'website', 'scraping', 'ai']
+2026-12-17 15:18:38 IST pending: added 1, queue 4
+2026-12-17 15:18:38 IST webhook: flushing 4 (queue had 4)
+2026-12-17 15:18:38 IST webhook HTTP 401 (4 gig(s))
+2026-12-17 15:18:38 IST webhook flush failed, pending kept
+2026-12-17 15:18:38 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Sports Betting Predictions MVP=7.3
