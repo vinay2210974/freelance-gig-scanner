@@ -1,8 +1,3 @@
-2026-12-17 08:01:58 IST fit 3.4/10 'Business Optix Knowledge Library Setup' matched=['automation workflow', 'automation']
-2026-12-17 08:01:59 IST fit 0.0/10 '3D Printing & Professional Hand-Painting Supplier for Premium House Miniatures — Long-Term Collaboration' matched=[]
-2026-12-17 08:02:01 IST fit 0.0/10 'Deltek Vantagepoint ERP Specialist' matched=[]
-2026-12-17 08:02:03 IST fit 4.4/10 'Data Analyst Resume Preparation' matched=['gpt', 'python']
-2026-12-17 08:02:05 IST fit 0.0/10 'Close Home Service Website Sales' matched=['website']
 2026-12-17 08:02:07 IST fit 2.3/10 'Reddit Community Manager for AI Brand' matched=['website', 'automation', 'ai']
 2026-12-17 08:02:09 IST fit 3.3/10 'US Outlook Expert for AI Training' matched=['gpt', 'ai']
 2026-12-17 08:02:11 IST fit 3.2/10 'Social Media Engagement & Intelligence Manager' matched=['website', 'automation', 'ai', 'prompt engineering']
@@ -498,3 +493,8 @@
 2026-12-17 11:32:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 11:32:09 IST webhook: pending empty (fit_alert 5.0)
 2026-12-17 11:32:09 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 11:34:09 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797476623
+2026-12-17 11:34:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 11:34:11 IST fit 0.0/10 'Contact Data Spreadsheet Entry' matched=['scraping']
+2026-12-17 11:34:11 IST webhook: pending empty (fit_alert 5.0)
+2026-12-17 11:34:11 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Contact Data Spreadsheet Entry=0.0
