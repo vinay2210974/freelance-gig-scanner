@@ -1,10 +1,3 @@
-2026-12-17 14:20:10 IST webhook flush failed, pending kept
-2026-12-17 14:20:10 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 14:22:35 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797486731
-2026-12-17 14:22:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 14:22:36 IST fit 0.0/10 'Vietnamese Dofollow Backlink Building(1000 back links)' matched=['website']
-2026-12-17 14:22:36 IST pending: added 0, queue 2
-2026-12-17 14:22:36 IST webhook: flushing 2 (queue had 2)
 2026-12-17 14:22:37 IST webhook HTTP 401 (2 gig(s))
 2026-12-17 14:22:37 IST webhook flush failed, pending kept
 2026-12-17 14:22:37 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Vietnamese Dofollow Backlink Building(10=0.0
@@ -498,3 +491,10 @@
 2026-12-17 16:32:36 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 16:32:36 IST webhook flush failed, pending kept
 2026-12-17 16:32:36 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 16:34:35 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797494651
+2026-12-17 16:34:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 16:34:35 IST pending: added 0, queue 3
+2026-12-17 16:34:36 IST webhook: flushing 3 (queue had 3)
+2026-12-17 16:34:36 IST webhook HTTP 401 (3 gig(s))
+2026-12-17 16:34:36 IST webhook flush failed, pending kept
+2026-12-17 16:34:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
