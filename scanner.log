@@ -1,11 +1,3 @@
-2026-12-17 14:12:12 IST webhook HTTP 401 (2 gig(s))
-2026-12-17 14:12:12 IST webhook flush failed, pending kept
-2026-12-17 14:12:12 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Personalised Christmas Card=0.0
-2026-12-17 14:14:09 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797486223
-2026-12-17 14:14:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 14:14:09 IST pending: added 0, queue 2
-2026-12-17 14:14:10 IST webhook: flushing 2 (queue had 2)
-2026-12-17 14:14:10 IST webhook HTTP 401 (2 gig(s))
 2026-12-17 14:14:10 IST webhook flush failed, pending kept
 2026-12-17 14:14:10 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 14:16:09 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797486343
@@ -498,3 +490,11 @@
 2026-12-17 16:24:36 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 16:24:36 IST webhook flush failed, pending kept
 2026-12-17 16:24:36 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 16:26:36 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797494172
+2026-12-17 16:26:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 16:26:37 IST fit 0.0/10 'Helicopter Charter Booking Website Development' matched=['website']
+2026-12-17 16:26:37 IST pending: added 0, queue 3
+2026-12-17 16:26:38 IST webhook: flushing 3 (queue had 3)
+2026-12-17 16:26:38 IST webhook HTTP 401 (3 gig(s))
+2026-12-17 16:26:38 IST webhook flush failed, pending kept
+2026-12-17 16:26:38 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Helicopter Charter Booking Website Devel=0.0
