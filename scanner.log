@@ -1,12 +1,3 @@
-2026-12-17 15:38:36 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797491292
-2026-12-17 15:38:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 15:38:36 IST pending: added 0, queue 3
-2026-12-17 15:38:36 IST webhook: flushing 3 (queue had 3)
-2026-12-17 15:38:36 IST webhook HTTP 401 (3 gig(s))
-2026-12-17 15:38:36 IST webhook flush failed, pending kept
-2026-12-17 15:38:36 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 15:40:36 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1797491412
-2026-12-17 15:40:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 15:40:36 IST pending: added 0, queue 3
 2026-12-17 15:40:36 IST webhook: flushing 3 (queue had 3)
 2026-12-17 15:40:36 IST webhook HTTP 401 (3 gig(s))
@@ -498,3 +489,12 @@
 2026-12-17 17:50:37 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 17:50:37 IST webhook flush failed, pending kept
 2026-12-17 17:50:37 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Registered Nurses: Review NCLEX-RN Conte=1.7
+2026-12-17 17:52:35 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1797499331
+2026-12-17 17:52:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 17:52:37 IST fit 0.0/10 'Bilingual PYQ CSV Data Specialist' matched=['ai']
+2026-12-17 17:52:38 IST fit 0.0/10 'AWS Data Architect Interview Preparation -- 2' matched=[]
+2026-12-17 17:52:38 IST pending: added 0, queue 3
+2026-12-17 17:52:39 IST webhook: flushing 3 (queue had 3)
+2026-12-17 17:52:39 IST webhook HTTP 401 (3 gig(s))
+2026-12-17 17:52:39 IST webhook flush failed, pending kept
+2026-12-17 17:52:39 IST scan done: 65 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bilingual PYQ CSV Data Specialist=0.0, AWS Data Architect Interview Preparation=0.0
