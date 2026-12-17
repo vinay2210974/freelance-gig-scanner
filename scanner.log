@@ -1,10 +1,3 @@
-2026-12-17 15:08:37 IST pending: added 0, queue 3
-2026-12-17 15:08:37 IST webhook: flushing 3 (queue had 3)
-2026-12-17 15:08:37 IST webhook HTTP 401 (3 gig(s))
-2026-12-17 15:08:37 IST webhook flush failed, pending kept
-2026-12-17 15:08:37 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Amazon Furniture Visual Designer=0.0
-2026-12-17 15:10:36 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797489612
-2026-12-17 15:10:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 15:10:39 IST fit 0.0/10 'Mobile App UI/UX Design' matched=[]
 2026-12-17 15:10:39 IST pending: added 0, queue 3
 2026-12-17 15:10:39 IST webhook: flushing 3 (queue had 3)
@@ -498,3 +491,10 @@
 2026-12-17 17:20:37 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 17:20:37 IST webhook flush failed, pending kept
 2026-12-17 17:20:37 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Creative Career Path Guidance=3.6
+2026-12-17 17:22:35 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797497531
+2026-12-17 17:22:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 17:22:35 IST pending: added 0, queue 3
+2026-12-17 17:22:35 IST webhook: flushing 3 (queue had 3)
+2026-12-17 17:22:36 IST webhook HTTP 401 (3 gig(s))
+2026-12-17 17:22:36 IST webhook flush failed, pending kept
+2026-12-17 17:22:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
