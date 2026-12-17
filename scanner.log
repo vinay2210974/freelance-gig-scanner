@@ -1,4 +1,3 @@
-2026-12-17 21:22:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 21:22:50 IST pending: added 0, queue 7
 2026-12-17 21:22:51 IST webhook: flushing 7 (queue had 7)
 2026-12-17 21:22:51 IST webhook HTTP 401 (7 gig(s))
@@ -498,3 +497,4 @@
 2026-12-18 00:52:27 IST outside scan window (now 2026-12-18 00:52 IST), skipping
 2026-12-18 01:02:26 IST outside scan window (now 2026-12-18 01:02 IST), skipping
 2026-12-18 01:12:26 IST outside scan window (now 2026-12-18 01:12 IST), skipping
+2026-12-18 01:22:27 IST outside scan window (now 2026-12-18 01:22 IST), skipping
