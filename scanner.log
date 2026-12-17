@@ -1,10 +1,3 @@
-2026-12-17 19:08:39 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Manual Website QA Testing=0.9, Launch Marketing for Clean Skincare=0.0
-2026-12-17 19:10:36 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797504012
-2026-12-17 19:10:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:10:36 IST pending: added 0, queue 4
-2026-12-17 19:10:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:10:36 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 19:10:36 IST webhook flush failed, pending kept
 2026-12-17 19:10:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 19:12:35 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797504131
 2026-12-17 19:12:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-17 21:22:51 IST webhook HTTP 401 (7 gig(s))
 2026-12-17 21:22:51 IST webhook flush failed, pending kept
 2026-12-17 21:22:51 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 21:24:51 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797512066
+2026-12-17 21:24:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:24:51 IST pending: added 0, queue 7
+2026-12-17 21:24:51 IST webhook: flushing 7 (queue had 7)
+2026-12-17 21:24:51 IST webhook HTTP 401 (7 gig(s))
+2026-12-17 21:24:51 IST webhook flush failed, pending kept
+2026-12-17 21:24:51 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
