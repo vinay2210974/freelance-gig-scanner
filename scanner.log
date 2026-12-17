@@ -1,7 +1,3 @@
-2026-12-17 08:01:51 IST fit 2.5/10 'Approved Reward Ad Viewer' matched=['automation workflow', 'api', 'automation']
-2026-12-17 08:01:53 IST fit 0.0/10 'Audio Mixer Adjustment for Clarity' matched=[]
-2026-12-17 08:01:55 IST fit 0.9/10 'Music Promotion and Sales Strategy' matched=['ai']
-2026-12-17 08:01:56 IST fit 0.3/10 'Consultant Candidate Relationship Management' matched=[]
 2026-12-17 08:01:58 IST fit 3.4/10 'Business Optix Knowledge Library Setup' matched=['automation workflow', 'automation']
 2026-12-17 08:01:59 IST fit 0.0/10 '3D Printing & Professional Hand-Painting Supplier for Premium House Miniatures — Long-Term Collaboration' matched=[]
 2026-12-17 08:02:01 IST fit 0.0/10 'Deltek Vantagepoint ERP Specialist' matched=[]
@@ -498,3 +494,7 @@
 2026-12-17 11:30:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 11:30:08 IST webhook: pending empty (fit_alert 5.0)
 2026-12-17 11:30:08 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 11:32:09 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797476503
+2026-12-17 11:32:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 11:32:09 IST webhook: pending empty (fit_alert 5.0)
+2026-12-17 11:32:09 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
