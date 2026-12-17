@@ -1,11 +1,3 @@
-2026-12-17 18:26:36 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797501372
-2026-12-17 18:26:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 18:26:38 IST fit 1.6/10 'Humanize AI Blog Introduction' matched=['ai']
-2026-12-17 18:26:40 IST fit 8.2/10 'AI Testing Trainer for Online Program' matched=['rag', 'genai', 'ai agent', 'automation workflow', 'automation', 'ai']
-2026-12-17 18:26:40 IST pending: added 1, queue 4
-2026-12-17 18:26:40 IST webhook: flushing 4 (queue had 4)
-2026-12-17 18:26:40 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 18:26:40 IST webhook flush failed, pending kept
 2026-12-17 18:26:40 IST scan done: 62 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Humanize AI Blog Introduction=1.6, AI Testing Trainer for Online Program=8.2
 2026-12-17 18:28:35 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797501491
 2026-12-17 18:28:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-17 20:40:53 IST webhook HTTP 401 (5 gig(s))
 2026-12-17 20:40:53 IST webhook flush failed, pending kept
 2026-12-17 20:40:53 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Lead Follow-Up Automation=8.3
+2026-12-17 20:42:52 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797509547
+2026-12-17 20:42:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 20:42:52 IST pending: added 0, queue 5
+2026-12-17 20:42:52 IST webhook: drop ai-automation/Lead-Follow-Automation live bids 71 status active
+2026-12-17 20:42:52 IST webhook: flushing 4 (queue had 4)
+2026-12-17 20:42:52 IST webhook HTTP 401 (4 gig(s))
+2026-12-17 20:42:52 IST webhook flush failed, pending kept
+2026-12-17 20:42:52 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
