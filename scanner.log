@@ -1,4 +1,3 @@
-2026-12-17 21:20:55 IST fit 0.0/10 'Promote Online Training Courses' matched=['whatsapp']
 2026-12-17 21:20:55 IST pending: added 0, queue 7
 2026-12-17 21:20:56 IST webhook: flushing 7 (queue had 7)
 2026-12-17 21:20:56 IST webhook HTTP 401 (7 gig(s))
@@ -498,3 +497,4 @@
 2026-12-17 23:42:26 IST outside scan window (now 2026-12-17 23:42 IST), skipping
 2026-12-17 23:52:26 IST outside scan window (now 2026-12-17 23:52 IST), skipping
 2026-12-18 00:02:26 IST outside scan window (now 2026-12-18 00:02 IST), skipping
+2026-12-18 00:12:26 IST outside scan window (now 2026-12-18 00:12 IST), skipping
