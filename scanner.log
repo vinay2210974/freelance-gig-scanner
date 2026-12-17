@@ -1,11 +1,3 @@
-2026-12-17 20:54:51 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797510266
-2026-12-17 20:54:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 20:54:53 IST fit 0.0/10 'Website Hero Banners Design' matched=['website']
-2026-12-17 20:54:55 IST fit 0.0/10 'Apply to 100+ Marketing Jobs' matched=[]
-2026-12-17 20:54:55 IST pending: added 0, queue 4
-2026-12-17 20:54:55 IST webhook: flushing 4 (queue had 4)
-2026-12-17 20:54:56 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 20:54:56 IST webhook flush failed, pending kept
 2026-12-17 20:54:56 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Hero Banners Design=0.0, Apply to 100+ Marketing Jobs=0.0
 2026-12-17 20:56:51 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797510387
 2026-12-17 20:56:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-17 23:04:54 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 23:04:54 IST webhook flush failed, pending kept
 2026-12-17 23:04:54 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Powered Photoshop Plug-in for Automat=1.5
+2026-12-17 23:06:51 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797518186
+2026-12-17 23:06:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 23:06:52 IST fit 0.0/10 'Build Domestic Money Transfer Platform' matched=['api']
+2026-12-17 23:06:52 IST pending: added 0, queue 6
+2026-12-17 23:06:53 IST webhook: flushing 6 (queue had 6)
+2026-12-17 23:06:53 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 23:06:53 IST webhook flush failed, pending kept
+2026-12-17 23:06:53 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Domestic Money Transfer Platform=0.0
