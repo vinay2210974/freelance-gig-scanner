@@ -1,10 +1,3 @@
-2026-12-17 19:22:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:22:37 IST fit 0.0/10 'Brand Marketing and Video Content' matched=['website']
-2026-12-17 19:22:37 IST pending: added 0, queue 4
-2026-12-17 19:22:37 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:22:37 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 19:22:37 IST webhook flush failed, pending kept
-2026-12-17 19:22:37 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Brand Marketing and Video Content=0.0
 2026-12-17 19:24:35 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797504851
 2026-12-17 19:24:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 19:24:37 IST fit 0.0/10 'Build a Shipping-Ready Online Store' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-17 21:34:53 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:34:53 IST webhook flush failed, pending kept
 2026-12-17 21:34:53 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Photorealistic Architectural Board Game =0.8
+2026-12-17 21:36:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797512787
+2026-12-17 21:36:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:36:51 IST pending: added 0, queue 6
+2026-12-17 21:36:51 IST webhook: flushing 6 (queue had 6)
+2026-12-17 21:36:52 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 21:36:52 IST webhook flush failed, pending kept
+2026-12-17 21:36:52 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
