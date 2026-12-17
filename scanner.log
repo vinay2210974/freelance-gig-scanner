@@ -1,10 +1,3 @@
-2026-12-17 19:36:37 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Ads Specialist for Real Estate Pr=2.1
-2026-12-17 19:38:35 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797505691
-2026-12-17 19:38:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:38:37 IST fit 2.3/10 'AI Music Video for CHHATTISGARHI (INDIA) Folk Song' matched=['ai', 'prompt engineering']
-2026-12-17 19:38:37 IST pending: added 0, queue 4
-2026-12-17 19:38:37 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:38:37 IST webhook HTTP 401 (4 gig(s))
 2026-12-17 19:38:37 IST webhook flush failed, pending kept
 2026-12-17 19:38:37 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Music Video for CHHATTISGARHI (INDIA)=2.3
 2026-12-17 19:40:36 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797505811
@@ -498,3 +491,10 @@
 2026-12-17 21:50:51 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:50:51 IST webhook flush failed, pending kept
 2026-12-17 21:50:51 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 21:52:51 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797513746
+2026-12-17 21:52:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:52:51 IST pending: added 0, queue 6
+2026-12-17 21:52:52 IST webhook: flushing 6 (queue had 6)
+2026-12-17 21:52:52 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 21:52:52 IST webhook flush failed, pending kept
+2026-12-17 21:52:52 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
