@@ -1,10 +1,3 @@
-2026-12-17 14:26:35 IST webhook flush failed, pending kept
-2026-12-17 14:26:35 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 14:28:36 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797487092
-2026-12-17 14:28:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 14:28:36 IST pending: added 0, queue 2
-2026-12-17 14:28:36 IST webhook: flushing 2 (queue had 2)
-2026-12-17 14:28:36 IST webhook HTTP 401 (2 gig(s))
 2026-12-17 14:28:36 IST webhook flush failed, pending kept
 2026-12-17 14:28:36 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 14:30:35 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797487211
@@ -498,3 +491,10 @@
 2026-12-17 16:38:38 IST webhook HTTP 401 (3 gig(s))
 2026-12-17 16:38:38 IST webhook flush failed, pending kept
 2026-12-17 16:38:38 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build a Customer Web App - 17/12/2026 05=3.6
+2026-12-17 16:40:36 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797495011
+2026-12-17 16:40:36 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 16:40:36 IST pending: added 0, queue 3
+2026-12-17 16:40:36 IST webhook: flushing 3 (queue had 3)
+2026-12-17 16:40:36 IST webhook HTTP 401 (3 gig(s))
+2026-12-17 16:40:36 IST webhook flush failed, pending kept
+2026-12-17 16:40:36 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
