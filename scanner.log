@@ -1,11 +1,3 @@
-2026-12-17 20:50:53 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Conversational SEO Promotional Articles =0.0
-2026-12-17 20:52:52 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797510147
-2026-12-17 20:52:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 20:52:52 IST pending: added 0, queue 4
-2026-12-17 20:52:52 IST webhook: flushing 4 (queue had 4)
-2026-12-17 20:52:52 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 20:52:52 IST webhook flush failed, pending kept
-2026-12-17 20:52:52 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 20:54:51 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797510266
 2026-12-17 20:54:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 20:54:53 IST fit 0.0/10 'Website Hero Banners Design' matched=['website']
@@ -498,3 +490,11 @@
 2026-12-17 23:02:53 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 23:02:53 IST webhook flush failed, pending kept
 2026-12-17 23:02:53 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: White-Label Web & App Developer Availabl=0.0
+2026-12-17 23:04:52 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797518067
+2026-12-17 23:04:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 23:04:53 IST fit 1.5/10 'AI-Powered Photoshop Plug-in for Automated Image Sourcing, Editing, and Layout' matched=['ai']
+2026-12-17 23:04:53 IST pending: added 0, queue 6
+2026-12-17 23:04:54 IST webhook: flushing 6 (queue had 6)
+2026-12-17 23:04:54 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 23:04:54 IST webhook flush failed, pending kept
+2026-12-17 23:04:54 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Powered Photoshop Plug-in for Automat=1.5
