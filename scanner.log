@@ -1,36 +1,3 @@
-2026-12-16 20:11:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:11:04 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:11:04 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 20:13:03 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797421359
-2026-12-16 20:13:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:13:05 IST fit 0.0/10 'Grow Retail SaaS Customer Leads' matched=['web app', 'website']
-2026-12-16 20:13:05 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:13:05 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow Retail SaaS Customer Leads=0.0
-2026-12-16 20:15:03 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797421478
-2026-12-16 20:15:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:15:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:15:03 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 20:17:04 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797421599
-2026-12-16 20:17:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:17:04 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:17:04 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 20:19:03 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797421719
-2026-12-16 20:19:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:19:03 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:19:03 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 20:21:03 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797421839
-2026-12-16 20:21:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:21:05 IST fit 0.0/10 'Drive Sales for PaperRack Studio' matched=['web app', 'website']
-2026-12-16 20:21:05 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 20:21:05 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Sales for PaperRack Studio=0.0
-2026-12-16 20:23:03 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797421959
-2026-12-16 20:23:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-16 20:23:05 IST fit 5.6/10 'Django Security Review Before Launch' matched=['python', 'web app', 'website', 'django']
-2026-12-16 20:23:05 IST pending: added 1, queue 1
-2026-12-16 20:23:05 IST webhook: flushing 1 (queue had 1)
-2026-12-16 20:23:05 IST webhook HTTP 200 (1 gig(s))
-2026-12-16 20:23:05 IST webhook flushed 1, 0 still pending
-2026-12-16 20:23:05 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Django Security Review Before Launch=5.6
 2026-12-16 20:25:04 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797422079
 2026-12-16 20:25:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 20:25:05 IST fit 0.0/10 'Build a Profitable Digital Income Asset' matched=['website']
@@ -498,3 +465,36 @@
 2026-12-17 07:31:24 IST outside scan window (now 2026-12-17 07:31 IST), skipping
 2026-12-17 07:41:23 IST outside scan window (now 2026-12-17 07:41 IST), skipping
 2026-12-17 07:51:24 IST outside scan window (now 2026-12-17 07:51 IST), skipping
+2026-12-17 08:01:49 IST freelancer.in API: 22/22 queries ok, 96 unique projects since 1797443649
+2026-12-17 08:01:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 08:01:51 IST fit 2.5/10 'Approved Reward Ad Viewer' matched=['automation workflow', 'api', 'automation']
+2026-12-17 08:01:53 IST fit 0.0/10 'Audio Mixer Adjustment for Clarity' matched=[]
+2026-12-17 08:01:55 IST fit 0.9/10 'Music Promotion and Sales Strategy' matched=['ai']
+2026-12-17 08:01:56 IST fit 0.3/10 'Consultant Candidate Relationship Management' matched=[]
+2026-12-17 08:01:58 IST fit 3.4/10 'Business Optix Knowledge Library Setup' matched=['automation workflow', 'automation']
+2026-12-17 08:01:59 IST fit 0.0/10 '3D Printing & Professional Hand-Painting Supplier for Premium House Miniatures — Long-Term Collaboration' matched=[]
+2026-12-17 08:02:01 IST fit 0.0/10 'Deltek Vantagepoint ERP Specialist' matched=[]
+2026-12-17 08:02:03 IST fit 4.4/10 'Data Analyst Resume Preparation' matched=['gpt', 'python']
+2026-12-17 08:02:05 IST fit 0.0/10 'Close Home Service Website Sales' matched=['website']
+2026-12-17 08:02:07 IST fit 2.3/10 'Reddit Community Manager for AI Brand' matched=['website', 'automation', 'ai']
+2026-12-17 08:02:09 IST fit 3.3/10 'US Outlook Expert for AI Training' matched=['gpt', 'ai']
+2026-12-17 08:02:11 IST fit 3.2/10 'Social Media Engagement & Intelligence Manager' matched=['website', 'automation', 'ai', 'prompt engineering']
+2026-12-17 08:02:12 IST fit 0.0/10 'B2B Lead Gen & Telegram/Facebook Outreach Specialist' matched=['whatsapp']
+2026-12-17 08:02:14 IST fit 0.0/10 'Montana Electrical Inspectors Directory' matched=['website']
+2026-12-17 08:02:16 IST fit 0.0/10 'Wyoming Electrical Inspectors Directory' matched=['website']
+2026-12-17 08:02:18 IST fit 0.0/10 'Website Sales Specialist Needed' matched=['website']
+2026-12-17 08:02:19 IST fit 5.6/10 'Looking for a Professional Cybersecurity & Ethical Hacking Mentor – 1-on-1 Practical Training' matched=['python', 'dashboard', 'web app', 'website', 'automation']
+2026-12-17 08:02:21 IST fit 5.2/10 'Physics Researchers for AI Training' matched=['python', 'data science', 'ai']
+2026-12-17 08:02:23 IST fit 0.3/10 'Call center agent' matched=[]
+2026-12-17 08:02:25 IST fit 1.7/10 'AcquiGauge Red Flags Promo Video' matched=['ai calling', 'ai']
+2026-12-17 08:02:27 IST fit 1.1/10 'ACCA Review for UK Pay Calculators' matched=['website']
+2026-12-17 08:02:29 IST fit 0.0/10 'US Political Prediction Market Analyst' matched=[]
+2026-12-17 08:02:30 IST fit 1.1/10 'Source Verified Wholesale Electronics Suppliers' matched=['website']
+2026-12-17 08:02:32 IST fit 0.0/10 'Test Tello eSIM Data Speeds' matched=[]
+2026-12-17 08:02:34 IST fit 0.0/10 'QR Payment Wallet Testing' matched=[]
+2026-12-17 08:02:35 IST fit 0.0/10 'Grow Our Indian Astrology Platform' matched=['website', 'ai', 'whatsapp']
+2026-12-17 08:02:35 IST pending: added 2, queue 2
+2026-12-17 08:02:36 IST webhook: flushing 2 (queue had 2)
+2026-12-17 08:02:36 IST webhook HTTP 200 (2 gig(s))
+2026-12-17 08:02:36 IST webhook flushed 2, 0 still pending
+2026-12-17 08:02:36 IST scan done: 96 fetched, 26 page-checked, 26 passed hard filters, 2 shortlisted (>= fit_alert 5.0), scores: Approved Reward Ad Viewer=2.5, Audio Mixer Adjustment for Clarity=0.0, Music Promotion and Sales Strategy=0.9, Consultant Candidate Relationship Manage=0.3, Business Optix Knowledge Library Setup=3.4, 3D Printing & Professional Hand-Painting=0.0, Deltek Vantagepoint ERP Specialist=0.0, Data Analyst Resume Preparation=4.4, Close Home Service Website Sales=0.0, Reddit Community Manager for AI Brand=2.3, US Outlook Expert for AI Training=3.3, Social Media Engagement & Intelligence M=3.2, B2B Lead Gen & Telegram/Facebook Outreac=0.0, Montana Electrical Inspectors Directory=0.0, Wyoming Electrical Inspectors Directory=0.0, Website Sales Specialist Needed=0.0, Looking for a Professional Cybersecurity=5.6, Physics Researchers for AI Training=5.2, Call center agent=0.3, AcquiGauge Red Flags Promo Video=1.7, ACCA Review for UK Pay Calculators=1.1, US Political Prediction Market Analyst=0.0, Source Verified Wholesale Electronics Su=1.1, Test Tello eSIM Data Speeds=0.0, QR Payment Wallet Testing=0.0, Grow Our Indian Astrology Platform=0.0
