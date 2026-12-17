@@ -1,11 +1,3 @@
-2026-12-17 19:32:36 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 19:34:35 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797505451
-2026-12-17 19:34:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 19:34:35 IST pending: added 0, queue 4
-2026-12-17 19:34:36 IST webhook: flushing 4 (queue had 4)
-2026-12-17 19:34:36 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 19:34:36 IST webhook flush failed, pending kept
-2026-12-17 19:34:36 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 19:36:35 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797505571
 2026-12-17 19:36:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 19:36:37 IST fit 2.1/10 'Google Ads Specialist for Real Estate Projects In India (NO AGENCIES PLEASE)' matched=['website', 'whatsapp']
@@ -498,3 +490,11 @@
 2026-12-17 21:46:52 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:46:52 IST webhook flush failed, pending kept
 2026-12-17 21:46:52 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 21:48:51 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797513507
+2026-12-17 21:48:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 21:48:53 IST fit 0.0/10 'Find Local Website Design Clients (Clients That Need A Website)' matched=['website']
+2026-12-17 21:48:53 IST pending: added 0, queue 6
+2026-12-17 21:48:53 IST webhook: flushing 6 (queue had 6)
+2026-12-17 21:48:53 IST webhook HTTP 401 (6 gig(s))
+2026-12-17 21:48:53 IST webhook flush failed, pending kept
+2026-12-17 21:48:53 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Local Website Design Clients (Clien=0.0
