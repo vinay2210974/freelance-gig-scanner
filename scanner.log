@@ -1,12 +1,3 @@
-2026-12-17 21:10:51 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797511226
-2026-12-17 21:10:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:10:52 IST fit 1.2/10 'Record 800 Greek Sentences in App 12' matched=[]
-2026-12-17 21:10:52 IST pending: added 0, queue 5
-2026-12-17 21:10:53 IST webhook: flushing 5 (queue had 5)
-2026-12-17 21:10:53 IST webhook HTTP 401 (5 gig(s))
-2026-12-17 21:10:53 IST webhook flush failed, pending kept
-2026-12-17 21:10:53 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Record 800 Greek Sentences in App 12=1.2
-2026-12-17 21:12:50 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797511346
 2026-12-17 21:12:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 21:12:52 IST fit 7.4/10 'Bilingual SDRs & Closers for AI Sales' matched=['ai agent', 'ai lead gen', 'automation', 'ai']
 2026-12-17 21:12:53 IST fit 0.0/10 'Verified Vape Shop Owner Meetings' matched=[]
@@ -498,3 +489,12 @@
 2026-12-17 23:20:52 IST webhook HTTP 401 (5 gig(s))
 2026-12-17 23:20:52 IST webhook flush failed, pending kept
 2026-12-17 23:20:52 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 23:22:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797519146
+2026-12-17 23:22:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 23:22:53 IST fit 1.7/10 'Polish Kiswahili Crossword Clues' matched=['ai']
+2026-12-17 23:22:54 IST fit 1.5/10 'SEO Blogs for AI Semiconductors' matched=['website', 'ai']
+2026-12-17 23:22:54 IST pending: added 0, queue 5
+2026-12-17 23:22:54 IST webhook: flushing 5 (queue had 5)
+2026-12-17 23:22:55 IST webhook HTTP 401 (5 gig(s))
+2026-12-17 23:22:55 IST webhook flush failed, pending kept
+2026-12-17 23:22:55 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Polish Kiswahili Crossword Clues=1.7, SEO Blogs for AI Semiconductors=1.5
