@@ -1,7 +1,3 @@
-2026-12-16 21:23:34 IST webhook: pending empty (fit_alert 5.0)
-2026-12-16 21:23:34 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-16 21:25:34 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797425709
-2026-12-16 21:25:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-16 21:25:36 IST fit 0.0/10 'Admin WA Promosi & Balas Chat' matched=['whatsapp']
 2026-12-16 21:25:36 IST webhook: pending empty (fit_alert 5.0)
 2026-12-16 21:25:36 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Admin WA Promosi & Balas Chat=0.0
@@ -498,3 +494,7 @@
 2026-12-17 09:02:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 09:02:09 IST webhook: pending empty (fit_alert 5.0)
 2026-12-17 09:02:09 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-17 09:04:08 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1797467622
+2026-12-17 09:04:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-17 09:04:08 IST webhook: pending empty (fit_alert 5.0)
+2026-12-17 09:04:08 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
