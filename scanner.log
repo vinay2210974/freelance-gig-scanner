@@ -1,4 +1,3 @@
-2026-12-17 21:30:52 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:30:52 IST webhook flush failed, pending kept
 2026-12-17 21:30:52 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 21:32:50 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797512546
@@ -498,3 +497,4 @@
 2026-12-18 06:12:41 IST outside scan window (now 2026-12-18 06:12 IST), skipping
 2026-12-18 06:22:41 IST outside scan window (now 2026-12-18 06:22 IST), skipping
 2026-12-18 06:32:42 IST outside scan window (now 2026-12-18 06:32 IST), skipping
+2026-12-18 06:42:42 IST outside scan window (now 2026-12-18 06:42 IST), skipping
