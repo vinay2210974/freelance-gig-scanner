@@ -1,33 +1,3 @@
-2026-12-17 21:32:52 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 21:32:52 IST webhook flush failed, pending kept
-2026-12-17 21:32:52 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0
-2026-12-17 21:34:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797512666
-2026-12-17 21:34:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:34:52 IST fit 0.8/10 'Photorealistic Architectural Board Game Art -- 2' matched=['ai']
-2026-12-17 21:34:52 IST pending: added 0, queue 6
-2026-12-17 21:34:53 IST webhook: flushing 6 (queue had 6)
-2026-12-17 21:34:53 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 21:34:53 IST webhook flush failed, pending kept
-2026-12-17 21:34:53 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Photorealistic Architectural Board Game =0.8
-2026-12-17 21:36:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797512787
-2026-12-17 21:36:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:36:51 IST pending: added 0, queue 6
-2026-12-17 21:36:51 IST webhook: flushing 6 (queue had 6)
-2026-12-17 21:36:52 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 21:36:52 IST webhook flush failed, pending kept
-2026-12-17 21:36:52 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 21:38:51 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797512907
-2026-12-17 21:38:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:38:51 IST pending: added 0, queue 6
-2026-12-17 21:38:52 IST webhook: flushing 6 (queue had 6)
-2026-12-17 21:38:52 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 21:38:52 IST webhook flush failed, pending kept
-2026-12-17 21:38:52 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 21:40:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797513027
-2026-12-17 21:40:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:40:51 IST pending: added 0, queue 6
-2026-12-17 21:40:52 IST webhook: flushing 6 (queue had 6)
-2026-12-17 21:40:52 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:40:52 IST webhook flush failed, pending kept
 2026-12-17 21:40:52 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 21:42:53 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797513146
@@ -498,3 +468,33 @@
 2026-12-18 07:32:55 IST outside scan window (now 2026-12-18 07:32 IST), skipping
 2026-12-18 07:42:55 IST outside scan window (now 2026-12-18 07:42 IST), skipping
 2026-12-18 07:52:55 IST outside scan window (now 2026-12-18 07:52 IST), skipping
+2026-12-18 08:03:24 IST freelancer.in API: 22/22 queries ok, 92 unique projects since 1797530126
+2026-12-18 08:03:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 08:03:26 IST fit 0.0/10 'WhatsApp Status Matrimony Campaign' matched=['website', 'whatsapp']
+2026-12-18 08:03:28 IST fit 0.0/10 'Spanish Help for Website Ads' matched=['website']
+2026-12-18 08:03:30 IST fit 0.0/10 'Commercial Interior Rendering Project' matched=[]
+2026-12-18 08:03:31 IST fit 2.8/10 'Photorealistic Industrial Facility VFX Shots' matched=['genai', 'ai']
+2026-12-18 08:03:33 IST fit 1.7/10 'RN Review for NCLEX Prep Content' matched=['ai']
+2026-12-18 08:03:35 IST fit 0.0/10 'Academic Article Presentation Creation' matched=[]
+2026-12-18 08:03:37 IST fit 0.0/10 'Academic Article Presentation Creation -- 2' matched=[]
+2026-12-18 08:03:39 IST fit 0.0/10 'Virtual Assistant for Email and Data' matched=[]
+2026-12-18 08:03:41 IST fit 3.1/10 'Multilingual AI Content Specialists Needed' matched=['genai', 'ai']
+2026-12-18 08:03:44 IST fit 1.6/10 'Sign Me Up As PODCAST GUEST' matched=['website', 'ai']
+2026-12-18 08:03:45 IST fit 0.0/10 'جرد رقمي شامل لمعجم لسان العرب' matched=['website']
+2026-12-18 08:03:47 IST fit 0.1/10 'قاموس أشجار بالصور' matched=['website', 'ai']
+2026-12-18 08:03:49 IST fit 1.5/10 'SIS Business Analyst, Data Migration Business Analyst' matched=['api']
+2026-12-18 08:03:51 IST fit 0.0/10 'Google Ads Puppy Lead Campaign' matched=['website']
+2026-12-18 08:03:53 IST fit 0.7/10 'Online Review & Reputation Management (Trustpilot, GoodFirms & More)' matched=[]
+2026-12-18 08:03:55 IST fit 2.3/10 'Build Social Media Auto-Posting System' matched=['automation workflow', 'api integration', 'api', 'automation', 'ai']
+2026-12-18 08:03:57 IST fit 1.1/10 'X Retweets and Posts' matched=['python', 'api', 'automation']
+2026-12-18 08:03:59 IST fit 0.0/10 'AI Text Annotation Contractors Needed (US ONLY)' matched=['ai']
+2026-12-18 08:04:01 IST fit 0.0/10 'UK Video Recording Task' matched=[]
+2026-12-18 08:04:03 IST fit 0.0/10 'Senior ERPNext Manufacturing Implementation Manager' matched=['api']
+2026-12-18 08:04:05 IST fit 0.0/10 'Grow Elite PDF Downloads and Revenue' matched=['website']
+2026-12-18 08:04:07 IST fit 0.0/10 'Legal Expert - Derivatives ($80 - $180/hr)' matched=['ai']
+2026-12-18 08:04:09 IST fit 0.3/10 'Technical Report Writing and Documentation - 17/12/2026 12:48 EST' matched=[]
+2026-12-18 08:04:09 IST pending: added 0, queue 4
+2026-12-18 08:04:09 IST webhook: flushing 4 (queue had 4)
+2026-12-18 08:04:09 IST webhook HTTP 401 (4 gig(s))
+2026-12-18 08:04:09 IST webhook flush failed, pending kept
+2026-12-18 08:04:09 IST scan done: 92 fetched, 23 page-checked, 23 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WhatsApp Status Matrimony Campaign=0.0, Spanish Help for Website Ads=0.0, Commercial Interior Rendering Project=0.0, Photorealistic Industrial Facility VFX S=2.8, RN Review for NCLEX Prep Content=1.7, Academic Article Presentation Creation=0.0, Academic Article Presentation Creation -=0.0, Virtual Assistant for Email and Data=0.0, Multilingual AI Content Specialists Need=3.1, Sign Me Up As PODCAST GUEST=1.6, جرد رقمي شامل لمعجم لسان العرب=0.0, قاموس أشجار بالصور=0.1, SIS Business Analyst, Data Migration Bus=1.5, Google Ads Puppy Lead Campaign=0.0, Online Review & Reputation Management (T=0.7, Build Social Media Auto-Posting System=2.3, X Retweets and Posts=1.1, AI Text Annotation Contractors Needed (U=0.0, UK Video Recording Task=0.0, Senior ERPNext Manufacturing Implementat=0.0, Grow Elite PDF Downloads and Revenue=0.0, Legal Expert - Derivatives ($80 - $180/h=0.0, Technical Report Writing and Documentati=0.3
