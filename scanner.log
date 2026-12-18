@@ -1,11 +1,3 @@
-2026-12-18 10:35:24 IST fit 2.5/10 'Remote Image Editing QA Specialist' matched=['ai', 'prompt engineering']
-2026-12-18 10:35:24 IST pending: added 0, queue 5
-2026-12-18 10:35:24 IST webhook: flushing 5 (queue had 5)
-2026-12-18 10:35:25 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 10:35:25 IST webhook flush failed, pending kept
-2026-12-18 10:35:25 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter 200 Contacts Into Excel=0.0, Remote Image Editing QA Specialist=2.5
-2026-12-18 10:37:21 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797559616
-2026-12-18 10:37:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 10:37:21 IST pending: added 0, queue 5
 2026-12-18 10:37:22 IST webhook: flushing 5 (queue had 5)
 2026-12-18 10:37:22 IST webhook HTTP 401 (5 gig(s))
@@ -498,3 +490,11 @@
 2026-12-18 12:45:24 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 12:45:24 IST webhook flush failed, pending kept
 2026-12-18 12:45:24 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Clients for Business Websites -- 2=0.0
+2026-12-18 12:47:21 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797567416
+2026-12-18 12:47:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 12:47:24 IST fit 0.0/10 'Specialist Clinic Website Development' matched=['website', 'whatsapp']
+2026-12-18 12:47:24 IST pending: added 0, queue 8
+2026-12-18 12:47:25 IST webhook: flushing 8 (queue had 8)
+2026-12-18 12:47:25 IST webhook HTTP 401 (8 gig(s))
+2026-12-18 12:47:25 IST webhook flush failed, pending kept
+2026-12-18 12:47:25 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Specialist Clinic Website Development=0.0
