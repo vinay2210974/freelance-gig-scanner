@@ -1,12 +1,3 @@
-2026-12-18 10:27:20 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797559016
-2026-12-18 10:27:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 10:27:20 IST pending: added 0, queue 5
-2026-12-18 10:27:21 IST webhook: flushing 5 (queue had 5)
-2026-12-18 10:27:21 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 10:27:21 IST webhook flush failed, pending kept
-2026-12-18 10:27:21 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 10:29:23 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797559137
-2026-12-18 10:29:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 10:29:23 IST pending: added 0, queue 5
 2026-12-18 10:29:23 IST webhook: flushing 5 (queue had 5)
 2026-12-18 10:29:23 IST webhook HTTP 401 (5 gig(s))
@@ -498,3 +489,12 @@
 2026-12-18 12:37:28 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:37:28 IST webhook flush failed, pending kept
 2026-12-18 12:37:28 IST scan done: 53 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: MM2 Site Affiliate Marketers Needed=0.0, Commission-Based Website Sales person=0.0, Fix Mobile App Login Issue=0.0
+2026-12-18 12:39:21 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797566936
+2026-12-18 12:39:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 12:39:22 IST fit 0.0/10 'Add Logos and Website Links -- 2' matched=['website']
+2026-12-18 12:39:24 IST fit 5.8/10 'Engaging AI Presentation for Students' matched=['genai', 'machine learning', 'ai']
+2026-12-18 12:39:24 IST pending: added 1, queue 8
+2026-12-18 12:39:25 IST webhook: flushing 8 (queue had 8)
+2026-12-18 12:39:25 IST webhook HTTP 401 (8 gig(s))
+2026-12-18 12:39:25 IST webhook flush failed, pending kept
+2026-12-18 12:39:25 IST scan done: 54 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Add Logos and Website Links -- 2=0.0, Engaging AI Presentation for Students=5.8
