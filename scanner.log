@@ -1,10 +1,3 @@
-2026-12-18 11:51:24 IST webhook flush failed, pending kept
-2026-12-18 11:51:24 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hourly E-Commerce Website Development=0.0
-2026-12-18 11:53:22 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797564176
-2026-12-18 11:53:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 11:53:24 IST fit 0.0/10 'Hand-Illustrated Kids Yoga Game' matched=['ai']
-2026-12-18 11:53:26 IST fit 5.8/10 'Indonesian AI Content Review' matched=['genai', 'nlp', 'ai']
-2026-12-18 11:53:26 IST pending: added 1, queue 7
 2026-12-18 11:53:26 IST webhook: flushing 7 (queue had 7)
 2026-12-18 11:53:26 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 11:53:26 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-18 14:03:34 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:03:34 IST webhook flush failed, pending kept
 2026-12-18 14:03:34 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Female Virtual Assistant for Emotional S=0.0
+2026-12-18 14:05:32 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797572108
+2026-12-18 14:05:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:05:32 IST pending: added 0, queue 7
+2026-12-18 14:05:33 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:05:33 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:05:33 IST webhook flush failed, pending kept
+2026-12-18 14:05:33 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
