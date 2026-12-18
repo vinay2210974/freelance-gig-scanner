@@ -1,10 +1,3 @@
-2026-12-18 10:07:25 IST fit 0.0/10 'Amazon Order History Recovery' matched=[]
-2026-12-18 10:07:25 IST pending: added 0, queue 5
-2026-12-18 10:07:26 IST webhook: flushing 5 (queue had 5)
-2026-12-18 10:07:26 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 10:07:26 IST webhook flush failed, pending kept
-2026-12-18 10:07:26 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Authorized Android APK Modification Expe=3.1, Amazon Order History Recovery=0.0
-2026-12-18 10:09:21 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797557937
 2026-12-18 10:09:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 10:09:23 IST fit 0.0/10 'Business Development Associate (Freelance / Commission-Based)' matched=[]
 2026-12-18 10:09:23 IST pending: added 0, queue 5
@@ -498,3 +491,10 @@
 2026-12-18 12:19:25 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:19:25 IST webhook flush failed, pending kept
 2026-12-18 12:19:25 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: IA Name: Iligan Medical Center Hospital =0.0
+2026-12-18 12:21:22 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797565857
+2026-12-18 12:21:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 12:21:22 IST pending: added 0, queue 7
+2026-12-18 12:21:22 IST webhook: flushing 7 (queue had 7)
+2026-12-18 12:21:22 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 12:21:22 IST webhook flush failed, pending kept
+2026-12-18 12:21:22 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
