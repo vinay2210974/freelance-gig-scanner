@@ -1,11 +1,3 @@
-2026-12-18 18:54:15 IST webhook flush failed, pending kept
-2026-12-18 18:54:15 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: RK3588S Board Redesign and Prototype=1.4
-2026-12-18 18:56:12 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797589546
-2026-12-18 18:56:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 18:56:12 IST pending: added 0, queue 7
-2026-12-18 18:56:13 IST webhook: flushing 7 (queue had 7)
-2026-12-18 18:56:13 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 18:56:13 IST webhook flush failed, pending kept
 2026-12-18 18:56:13 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 18:58:12 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1797589666
 2026-12-18 18:58:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-18 21:08:13 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 21:08:13 IST webhook flush failed, pending kept
 2026-12-18 21:08:13 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 21:10:12 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797597586
+2026-12-18 21:10:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 21:10:14 IST fit 0.0/10 'Hotel Social Media Video Research' matched=[]
+2026-12-18 21:10:14 IST pending: added 0, queue 7
+2026-12-18 21:10:15 IST webhook: flushing 7 (queue had 7)
+2026-12-18 21:10:15 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 21:10:15 IST webhook flush failed, pending kept
+2026-12-18 21:10:15 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hotel Social Media Video Research=0.0
