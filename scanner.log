@@ -1,12 +1,3 @@
-2026-12-18 19:28:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 19:28:14 IST fit 1.5/10 'Validate 3,000 CRM Contact Records' matched=['scraping']
-2026-12-18 19:28:14 IST pending: added 0, queue 7
-2026-12-18 19:28:15 IST webhook: flushing 7 (queue had 7)
-2026-12-18 19:28:15 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 19:28:15 IST webhook flush failed, pending kept
-2026-12-18 19:28:15 IST scan done: 64 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Validate 3,000 CRM Contact Records=1.5
-2026-12-18 19:30:12 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1797591586
-2026-12-18 19:30:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 19:30:12 IST pending: added 0, queue 7
 2026-12-18 19:30:13 IST webhook: flushing 7 (queue had 7)
 2026-12-18 19:30:13 IST webhook HTTP 401 (7 gig(s))
@@ -498,3 +489,12 @@
 2026-12-18 21:42:13 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 21:42:13 IST webhook flush failed, pending kept
 2026-12-18 21:42:13 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 21:44:12 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797599627
+2026-12-18 21:44:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 21:44:14 IST fit 0.8/10 'Refine Engineering Master’s SOP' matched=[]
+2026-12-18 21:44:16 IST fit 1.1/10 'Upload Restaurant Menu to Facebook' matched=['api']
+2026-12-18 21:44:16 IST pending: added 0, queue 7
+2026-12-18 21:44:17 IST webhook: flushing 7 (queue had 7)
+2026-12-18 21:44:17 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 21:44:17 IST webhook flush failed, pending kept
+2026-12-18 21:44:17 IST scan done: 58 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Refine Engineering Master’s SOP=0.8, Upload Restaurant Menu to Facebook=1.1
