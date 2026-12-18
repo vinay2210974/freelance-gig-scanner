@@ -1,12 +1,3 @@
-2026-12-17 22:14:55 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Realistic Samoan Siva Dance Video=0.0
-2026-12-17 22:16:51 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797515186
-2026-12-17 22:16:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 22:16:53 IST fit 0.0/10 'Staffing Agency Website for Schools' matched=['web app', 'website']
-2026-12-17 22:16:53 IST pending: added 0, queue 6
-2026-12-17 22:16:53 IST webhook: flushing 6 (queue had 6)
-2026-12-17 22:16:53 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 22:16:53 IST webhook flush failed, pending kept
-2026-12-17 22:16:53 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Staffing Agency Website for Schools=0.0
 2026-12-17 22:18:51 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797515307
 2026-12-17 22:18:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 22:18:53 IST fit 1.6/10 'Increase Domain Authority to 60+' matched=['website']
@@ -498,3 +489,12 @@
 2026-12-18 08:37:21 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 08:37:21 IST webhook flush failed, pending kept
 2026-12-18 08:37:21 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 08:39:20 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797552536
+2026-12-18 08:39:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 08:39:22 IST fit 1.7/10 'Automate Connected Salesforce and HubSpot' matched=['api integration', 'api', 'automation']
+2026-12-18 08:39:24 IST fit 0.0/10 'Company Deck Creation for Client Presentation' matched=[]
+2026-12-18 08:39:24 IST pending: added 0, queue 5
+2026-12-18 08:39:25 IST webhook: flushing 5 (queue had 5)
+2026-12-18 08:39:25 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 08:39:25 IST webhook flush failed, pending kept
+2026-12-18 08:39:25 IST scan done: 29 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Automate Connected Salesforce and HubSpo=1.7, Company Deck Creation for Client Present=0.0
