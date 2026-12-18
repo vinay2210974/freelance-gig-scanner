@@ -1,11 +1,3 @@
-2026-12-18 19:24:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 19:24:15 IST fit 0.0/10 'US LinkedIn Lead Research Assistant' matched=[]
-2026-12-18 19:24:15 IST pending: added 0, queue 7
-2026-12-18 19:24:16 IST webhook: flushing 7 (queue had 7)
-2026-12-18 19:24:16 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 19:24:16 IST webhook flush failed, pending kept
-2026-12-18 19:24:16 IST scan done: 64 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US LinkedIn Lead Research Assistant=0.0
-2026-12-18 19:26:12 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1797591346
 2026-12-18 19:26:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 19:26:12 IST pending: added 0, queue 7
 2026-12-18 19:26:13 IST webhook: flushing 7 (queue had 7)
@@ -498,3 +490,11 @@
 2026-12-18 21:38:13 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 21:38:13 IST webhook flush failed, pending kept
 2026-12-18 21:38:13 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 21:40:12 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797599386
+2026-12-18 21:40:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 21:40:14 IST fit 3.9/10 'Configure WhatsApp in Meta Inbox' matched=['api integration', 'api', 'whatsapp']
+2026-12-18 21:40:14 IST pending: added 0, queue 7
+2026-12-18 21:40:15 IST webhook: flushing 7 (queue had 7)
+2026-12-18 21:40:15 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 21:40:15 IST webhook flush failed, pending kept
+2026-12-18 21:40:15 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Configure WhatsApp in Meta Inbox=3.9
