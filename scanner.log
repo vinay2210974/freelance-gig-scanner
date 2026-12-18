@@ -1,12 +1,3 @@
-2026-12-18 08:55:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:55:22 IST fit 1.3/10 'Freelance T\\-Shirt Graphic Designer for Malaysian Streetwear Fashion' matched=['ai']
-2026-12-18 08:55:22 IST pending: added 0, queue 5
-2026-12-18 08:55:23 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:55:23 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 08:55:23 IST webhook flush failed, pending kept
-2026-12-18 08:55:23 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Freelance T\-Shirt Graphic Designer for =1.3
-2026-12-18 08:57:24 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1797553617
-2026-12-18 08:57:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 08:57:24 IST pending: added 0, queue 5
 2026-12-18 08:57:25 IST webhook: flushing 5 (queue had 5)
 2026-12-18 08:57:25 IST webhook HTTP 401 (5 gig(s))
@@ -498,3 +489,12 @@
 2026-12-18 11:09:24 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 11:09:24 IST webhook flush failed, pending kept
 2026-12-18 11:09:24 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Vietnamese Website Testing and Feedback=0.0
+2026-12-18 11:11:21 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797561656
+2026-12-18 11:11:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 11:11:23 IST fit 0.8/10 'Android Chess King App Testing' matched=[]
+2026-12-18 11:11:25 IST fit 0.0/10 'Website and Custom CRM Development' matched=['api', 'website']
+2026-12-18 11:11:25 IST pending: added 0, queue 5
+2026-12-18 11:11:26 IST webhook: flushing 5 (queue had 5)
+2026-12-18 11:11:26 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 11:11:26 IST webhook flush failed, pending kept
+2026-12-18 11:11:26 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android Chess King App Testing=0.8, Website and Custom CRM Development=0.0
