@@ -1,13 +1,3 @@
-2026-12-18 10:21:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 10:21:22 IST pending: added 0, queue 5
-2026-12-18 10:21:22 IST webhook: flushing 5 (queue had 5)
-2026-12-18 10:21:22 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 10:21:22 IST webhook flush failed, pending kept
-2026-12-18 10:21:22 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 10:23:20 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797558776
-2026-12-18 10:23:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 10:23:20 IST pending: added 0, queue 5
-2026-12-18 10:23:21 IST webhook: flushing 5 (queue had 5)
 2026-12-18 10:23:21 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 10:23:21 IST webhook flush failed, pending kept
 2026-12-18 10:23:21 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +488,13 @@
 2026-12-18 12:33:22 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:33:22 IST webhook flush failed, pending kept
 2026-12-18 12:33:22 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 12:35:22 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797566697
+2026-12-18 12:35:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 12:35:24 IST fit 4.2/10 'AI-Powered Short Video Social App' matched=['automation', 'ai', 'ai integration']
+2026-12-18 12:35:27 IST fit 0.0/10 'Secure My Website or Online Store' matched=['website']
+2026-12-18 12:35:28 IST fit 0.0/10 'mor ka sandesh (flying truth)' matched=['ai']
+2026-12-18 12:35:28 IST pending: added 0, queue 7
+2026-12-18 12:35:29 IST webhook: flushing 7 (queue had 7)
+2026-12-18 12:35:29 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 12:35:29 IST webhook flush failed, pending kept
+2026-12-18 12:35:29 IST scan done: 52 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Powered Short Video Social App=4.2, Secure My Website or Online Store=0.0, mor ka sandesh (flying truth)=0.0
