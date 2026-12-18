@@ -1,10 +1,3 @@
-2026-12-18 08:03:55 IST fit 2.3/10 'Build Social Media Auto-Posting System' matched=['automation workflow', 'api integration', 'api', 'automation', 'ai']
-2026-12-18 08:03:57 IST fit 1.1/10 'X Retweets and Posts' matched=['python', 'api', 'automation']
-2026-12-18 08:03:59 IST fit 0.0/10 'AI Text Annotation Contractors Needed (US ONLY)' matched=['ai']
-2026-12-18 08:04:01 IST fit 0.0/10 'UK Video Recording Task' matched=[]
-2026-12-18 08:04:03 IST fit 0.0/10 'Senior ERPNext Manufacturing Implementation Manager' matched=['api']
-2026-12-18 08:04:05 IST fit 0.0/10 'Grow Elite PDF Downloads and Revenue' matched=['website']
-2026-12-18 08:04:07 IST fit 0.0/10 'Legal Expert - Derivatives ($80 - $180/hr)' matched=['ai']
 2026-12-18 08:04:09 IST fit 0.3/10 'Technical Report Writing and Documentation - 17/12/2026 12:48 EST' matched=[]
 2026-12-18 08:04:09 IST pending: added 0, queue 4
 2026-12-18 08:04:09 IST webhook: flushing 4 (queue had 4)
@@ -498,3 +491,10 @@
 2026-12-18 10:15:22 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 10:15:22 IST webhook flush failed, pending kept
 2026-12-18 10:15:22 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 10:17:25 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797558416
+2026-12-18 10:17:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 10:17:25 IST pending: added 0, queue 5
+2026-12-18 10:17:25 IST webhook: flushing 5 (queue had 5)
+2026-12-18 10:17:25 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 10:17:25 IST webhook flush failed, pending kept
+2026-12-18 10:17:25 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
