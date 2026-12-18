@@ -1,10 +1,3 @@
-2026-12-18 11:53:26 IST webhook: flushing 7 (queue had 7)
-2026-12-18 11:53:26 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 11:53:26 IST webhook flush failed, pending kept
-2026-12-18 11:53:26 IST scan done: 46 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Hand-Illustrated Kids Yoga Game=0.0, Indonesian AI Content Review=5.8
-2026-12-18 11:55:22 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797564296
-2026-12-18 11:55:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 11:55:24 IST fit 1.2/10 'Mongolian Car Import Communities | VIN Report Sales' matched=['website']
 2026-12-18 11:55:24 IST pending: added 0, queue 7
 2026-12-18 11:55:24 IST webhook: flushing 7 (queue had 7)
 2026-12-18 11:55:25 IST webhook HTTP 401 (7 gig(s))
@@ -498,3 +491,10 @@
 2026-12-18 14:05:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:05:33 IST webhook flush failed, pending kept
 2026-12-18 14:05:33 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 14:07:33 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797572228
+2026-12-18 14:07:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:07:33 IST pending: added 0, queue 7
+2026-12-18 14:07:33 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:07:33 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:07:33 IST webhook flush failed, pending kept
+2026-12-18 14:07:33 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
