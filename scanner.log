@@ -1,11 +1,3 @@
-2026-12-17 22:54:51 IST webhook flush failed, pending kept
-2026-12-17 22:54:51 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 22:56:52 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797517587
-2026-12-17 22:56:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 22:56:52 IST pending: added 0, queue 6
-2026-12-17 22:56:52 IST webhook: flushing 6 (queue had 6)
-2026-12-17 22:56:52 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 22:56:52 IST webhook flush failed, pending kept
 2026-12-17 22:56:52 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 22:58:51 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797517706
 2026-12-17 22:58:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-18 09:19:23 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:19:23 IST webhook flush failed, pending kept
 2026-12-18 09:19:23 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 09:21:20 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797555056
+2026-12-18 09:21:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:21:22 IST fit 0.9/10 'Writing for Articles and Websites' matched=['website']
+2026-12-18 09:21:22 IST pending: added 0, queue 5
+2026-12-18 09:21:22 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:21:22 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:21:22 IST webhook flush failed, pending kept
+2026-12-18 09:21:22 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Writing for Articles and Websites=0.9
