@@ -1,10 +1,3 @@
-2026-12-17 23:00:52 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 23:02:51 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797517947
-2026-12-17 23:02:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 23:02:53 IST fit 0.0/10 'White-Label Web & App Developer Available for Agencies' matched=['web app', 'website']
-2026-12-17 23:02:53 IST pending: added 0, queue 6
-2026-12-17 23:02:53 IST webhook: flushing 6 (queue had 6)
-2026-12-17 23:02:53 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 23:02:53 IST webhook flush failed, pending kept
 2026-12-17 23:02:53 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: White-Label Web & App Developer Availabl=0.0
 2026-12-17 23:04:52 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797518067
@@ -498,3 +491,10 @@
 2026-12-18 09:25:23 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:25:23 IST webhook flush failed, pending kept
 2026-12-18 09:25:23 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 09:27:23 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797555416
+2026-12-18 09:27:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:27:23 IST pending: added 0, queue 5
+2026-12-18 09:27:23 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:27:23 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:27:23 IST webhook flush failed, pending kept
+2026-12-18 09:27:23 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
