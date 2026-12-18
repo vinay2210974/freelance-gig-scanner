@@ -1,10 +1,3 @@
-2026-12-18 12:11:24 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Christmas Greeting Website=0.0
-2026-12-18 12:13:21 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797565377
-2026-12-18 12:13:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:13:21 IST pending: added 0, queue 7
-2026-12-18 12:13:22 IST webhook: flushing 7 (queue had 7)
-2026-12-18 12:13:22 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 12:13:22 IST webhook flush failed, pending kept
 2026-12-18 12:13:22 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 12:15:22 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797565497
 2026-12-18 12:15:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-18 14:23:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:23:36 IST webhook flush failed, pending kept
 2026-12-18 14:23:36 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Campus Tree GIS Dashboard=2.7
+2026-12-18 14:25:32 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797573308
+2026-12-18 14:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:25:32 IST pending: added 0, queue 7
+2026-12-18 14:25:33 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:25:33 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:25:33 IST webhook flush failed, pending kept
+2026-12-18 14:25:33 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
