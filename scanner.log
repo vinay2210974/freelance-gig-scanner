@@ -1,10 +1,3 @@
-2026-12-18 12:47:24 IST fit 0.0/10 'Specialist Clinic Website Development' matched=['website', 'whatsapp']
-2026-12-18 12:47:24 IST pending: added 0, queue 8
-2026-12-18 12:47:25 IST webhook: flushing 8 (queue had 8)
-2026-12-18 12:47:25 IST webhook HTTP 401 (8 gig(s))
-2026-12-18 12:47:25 IST webhook flush failed, pending kept
-2026-12-18 12:47:25 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Specialist Clinic Website Development=0.0
-2026-12-18 12:49:22 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797567537
 2026-12-18 12:49:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 12:49:23 IST fit 0.0/10 'Bakery Website Development -- 2' matched=['website']
 2026-12-18 12:49:23 IST pending: added 0, queue 8
@@ -498,3 +491,10 @@
 2026-12-18 14:59:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:59:35 IST webhook flush failed, pending kept
 2026-12-18 14:59:35 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Research Executive Head=0.8
+2026-12-18 15:01:32 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797575468
+2026-12-18 15:01:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 15:01:32 IST pending: added 0, queue 7
+2026-12-18 15:01:33 IST webhook: flushing 7 (queue had 7)
+2026-12-18 15:01:33 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 15:01:33 IST webhook flush failed, pending kept
+2026-12-18 15:01:33 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
