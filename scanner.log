@@ -1,11 +1,3 @@
-2026-12-18 08:45:22 IST webhook flush failed, pending kept
-2026-12-18 08:45:22 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 08:47:24 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797553016
-2026-12-18 08:47:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:47:24 IST pending: added 0, queue 5
-2026-12-18 08:47:25 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:47:25 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 08:47:25 IST webhook flush failed, pending kept
 2026-12-18 08:47:25 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 08:49:23 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797553136
 2026-12-18 08:49:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-18 11:01:22 IST webhook HTTP 401 (6 gig(s))
 2026-12-18 11:01:22 IST webhook flush failed, pending kept
 2026-12-18 11:01:22 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 11:03:21 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797561177
+2026-12-18 11:03:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 11:03:21 IST pending: added 0, queue 6
+2026-12-18 11:03:22 IST webhook: drop architecture/Interview-Platform-Architecture-Design live bids 41 status active
+2026-12-18 11:03:22 IST webhook: flushing 5 (queue had 5)
+2026-12-18 11:03:22 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 11:03:22 IST webhook flush failed, pending kept
+2026-12-18 11:03:22 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
