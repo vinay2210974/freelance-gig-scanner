@@ -1,10 +1,3 @@
-2026-12-18 08:09:24 IST scan done: 23 fetched, 2 page-checked, 2 passed hard filters, 2 shortlisted (>= fit_alert 5.0), scores: Evaluate and Rank LLM Responses=7.8, Indonesian AI Creative Response Writing=5.3
-2026-12-18 08:11:23 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1797550855
-2026-12-18 08:11:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:11:23 IST pending: added 0, queue 6
-2026-12-18 08:11:24 IST webhook: drop machine-learning/Evaluate-Rank-LLM-Responses live bids 55 status active
-2026-12-18 08:11:25 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:11:25 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 08:11:25 IST webhook flush failed, pending kept
 2026-12-18 08:11:25 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 08:13:24 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797550975
@@ -498,3 +491,10 @@
 2026-12-18 10:25:21 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 10:25:21 IST webhook flush failed, pending kept
 2026-12-18 10:25:21 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 10:27:20 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797559016
+2026-12-18 10:27:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 10:27:20 IST pending: added 0, queue 5
+2026-12-18 10:27:21 IST webhook: flushing 5 (queue had 5)
+2026-12-18 10:27:21 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 10:27:21 IST webhook flush failed, pending kept
+2026-12-18 10:27:21 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
