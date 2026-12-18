@@ -1,10 +1,3 @@
-2026-12-18 11:17:21 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797562017
-2026-12-18 11:17:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 11:17:23 IST fit 0.0/10 'Pre-Employment Vetting Project - Casablanca, Morocco -- 3' matched=[]
-2026-12-18 11:17:24 IST fit 1.6/10 'Excel Spreadsheets Automation' matched=['automation']
-2026-12-18 11:17:24 IST pending: added 0, queue 5
-2026-12-18 11:17:25 IST webhook: flushing 5 (queue had 5)
-2026-12-18 11:17:25 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 11:17:25 IST webhook flush failed, pending kept
 2026-12-18 11:17:25 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pre-Employment Vetting Project - Casabla=0.0, Excel Spreadsheets Automation=1.6
 2026-12-18 11:19:20 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797562136
@@ -498,3 +491,10 @@
 2026-12-18 13:27:33 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 13:27:33 IST webhook flush failed, pending kept
 2026-12-18 13:27:33 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 13:29:32 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797569948
+2026-12-18 13:29:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 13:29:32 IST pending: added 0, queue 8
+2026-12-18 13:29:33 IST webhook: flushing 8 (queue had 8)
+2026-12-18 13:29:33 IST webhook HTTP 401 (8 gig(s))
+2026-12-18 13:29:33 IST webhook flush failed, pending kept
+2026-12-18 13:29:33 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
