@@ -1,10 +1,3 @@
-2026-12-17 21:40:52 IST webhook flush failed, pending kept
-2026-12-17 21:40:52 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 21:42:53 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797513146
-2026-12-17 21:42:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 21:42:53 IST pending: added 0, queue 6
-2026-12-17 21:42:53 IST webhook: flushing 6 (queue had 6)
-2026-12-17 21:42:53 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 21:42:53 IST webhook flush failed, pending kept
 2026-12-17 21:42:53 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 21:44:50 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797513266
@@ -498,3 +491,10 @@
 2026-12-18 08:04:09 IST webhook HTTP 401 (4 gig(s))
 2026-12-18 08:04:09 IST webhook flush failed, pending kept
 2026-12-18 08:04:09 IST scan done: 92 fetched, 23 page-checked, 23 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WhatsApp Status Matrimony Campaign=0.0, Spanish Help for Website Ads=0.0, Commercial Interior Rendering Project=0.0, Photorealistic Industrial Facility VFX S=2.8, RN Review for NCLEX Prep Content=1.7, Academic Article Presentation Creation=0.0, Academic Article Presentation Creation -=0.0, Virtual Assistant for Email and Data=0.0, Multilingual AI Content Specialists Need=3.1, Sign Me Up As PODCAST GUEST=1.6, جرد رقمي شامل لمعجم لسان العرب=0.0, قاموس أشجار بالصور=0.1, SIS Business Analyst, Data Migration Bus=1.5, Google Ads Puppy Lead Campaign=0.0, Online Review & Reputation Management (T=0.7, Build Social Media Auto-Posting System=2.3, X Retweets and Posts=1.1, AI Text Annotation Contractors Needed (U=0.0, UK Video Recording Task=0.0, Senior ERPNext Manufacturing Implementat=0.0, Grow Elite PDF Downloads and Revenue=0.0, Legal Expert - Derivatives ($80 - $180/h=0.0, Technical Report Writing and Documentati=0.3
+2026-12-18 08:05:24 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797550496
+2026-12-18 08:05:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 08:05:24 IST pending: added 0, queue 4
+2026-12-18 08:05:24 IST webhook: flushing 4 (queue had 4)
+2026-12-18 08:05:24 IST webhook HTTP 401 (4 gig(s))
+2026-12-18 08:05:24 IST webhook flush failed, pending kept
+2026-12-18 08:05:24 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
