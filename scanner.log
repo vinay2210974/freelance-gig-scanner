@@ -1,10 +1,3 @@
-2026-12-18 12:57:23 IST webhook: flushing 8 (queue had 8)
-2026-12-18 12:57:23 IST webhook HTTP 401 (8 gig(s))
-2026-12-18 12:57:23 IST webhook flush failed, pending kept
-2026-12-18 12:57:23 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Lightning-Fast Discord Vanity Sniper=3.7
-2026-12-18 12:59:21 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797568136
-2026-12-18 12:59:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:59:23 IST fit 0.0/10 'Build a Full-Featured Online Store' matched=['website']
 2026-12-18 12:59:24 IST fit 0.0/10 'Call Recording CRM Platform' matched=['api']
 2026-12-18 12:59:24 IST pending: added 0, queue 8
 2026-12-18 12:59:25 IST webhook: flushing 8 (queue had 8)
@@ -498,3 +491,10 @@
 2026-12-18 15:09:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 15:09:36 IST webhook flush failed, pending kept
 2026-12-18 15:09:36 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Activate App Resources, Activate documen=0.0
+2026-12-18 15:11:33 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797576069
+2026-12-18 15:11:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 15:11:33 IST pending: added 0, queue 7
+2026-12-18 15:11:33 IST webhook: flushing 7 (queue had 7)
+2026-12-18 15:11:33 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 15:11:33 IST webhook flush failed, pending kept
+2026-12-18 15:11:33 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
