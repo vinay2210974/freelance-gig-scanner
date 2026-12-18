@@ -1,11 +1,3 @@
-2026-12-18 11:49:22 IST webhook flush failed, pending kept
-2026-12-18 11:49:22 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 11:51:21 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797564056
-2026-12-18 11:51:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 11:51:23 IST fit 0.0/10 'Hourly E-Commerce Website Development' matched=['website']
-2026-12-18 11:51:23 IST pending: added 0, queue 6
-2026-12-18 11:51:24 IST webhook: flushing 6 (queue had 6)
-2026-12-18 11:51:24 IST webhook HTTP 401 (6 gig(s))
 2026-12-18 11:51:24 IST webhook flush failed, pending kept
 2026-12-18 11:51:24 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hourly E-Commerce Website Development=0.0
 2026-12-18 11:53:22 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797564176
@@ -498,3 +490,11 @@
 2026-12-18 14:01:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:01:33 IST webhook flush failed, pending kept
 2026-12-18 14:01:33 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 14:03:32 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797571988
+2026-12-18 14:03:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:03:34 IST fit 0.0/10 'Female Virtual Assistant for Emotional Support' matched=[]
+2026-12-18 14:03:34 IST pending: added 0, queue 7
+2026-12-18 14:03:34 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:03:34 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:03:34 IST webhook flush failed, pending kept
+2026-12-18 14:03:34 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Female Virtual Assistant for Emotional S=0.0
