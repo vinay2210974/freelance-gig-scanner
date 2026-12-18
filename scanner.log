@@ -1,11 +1,3 @@
-2026-12-18 21:10:14 IST fit 0.0/10 'Hotel Social Media Video Research' matched=[]
-2026-12-18 21:10:14 IST pending: added 0, queue 7
-2026-12-18 21:10:15 IST webhook: flushing 7 (queue had 7)
-2026-12-18 21:10:15 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 21:10:15 IST webhook flush failed, pending kept
-2026-12-18 21:10:15 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hotel Social Media Video Research=0.0
-2026-12-18 21:12:12 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797597706
-2026-12-18 21:12:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 21:12:14 IST fit 0.0/10 'PDF to Word Typing' matched=[]
 2026-12-18 21:12:14 IST pending: added 0, queue 7
 2026-12-18 21:12:15 IST webhook: flushing 7 (queue had 7)
@@ -498,3 +490,11 @@
 2026-12-18 23:22:14 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 23:22:14 IST webhook flush failed, pending kept
 2026-12-18 23:22:14 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 23:24:12 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797605626
+2026-12-18 23:24:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 23:24:14 IST fit 7.3/10 'Anaerobic Digester Efficiency Web Predictor' matched=['python', 'machine learning', 'dashboard', 'web app', 'flask']
+2026-12-18 23:24:14 IST pending: added 1, queue 9
+2026-12-18 23:24:15 IST webhook: flushing 9 (queue had 9)
+2026-12-18 23:24:15 IST webhook HTTP 401 (9 gig(s))
+2026-12-18 23:24:15 IST webhook flush failed, pending kept
+2026-12-18 23:24:15 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Anaerobic Digester Efficiency Web Predic=7.3
