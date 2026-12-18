@@ -1,12 +1,3 @@
-2026-12-18 15:47:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 15:47:33 IST pending: added 0, queue 7
-2026-12-18 15:47:33 IST webhook: flushing 7 (queue had 7)
-2026-12-18 15:47:33 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 15:47:33 IST webhook flush failed, pending kept
-2026-12-18 15:47:33 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 15:49:32 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797578348
-2026-12-18 15:49:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 15:49:32 IST pending: added 0, queue 7
 2026-12-18 15:49:32 IST webhook: flushing 7 (queue had 7)
 2026-12-18 15:49:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 15:49:33 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2026-12-18 17:59:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 17:59:33 IST webhook flush failed, pending kept
 2026-12-18 17:59:33 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 18:01:32 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797586268
+2026-12-18 18:01:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 18:01:35 IST fit 4.8/10 'AI Bot for My Portal' matched=['chatbot', 'website', 'automation', 'ai', 'ai integration']
+2026-12-18 18:01:37 IST fit 0.0/10 'Launch Instagram Ads for Matrimony App' matched=[]
+2026-12-18 18:01:37 IST pending: added 0, queue 7
+2026-12-18 18:01:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 18:01:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 18:01:37 IST webhook flush failed, pending kept
+2026-12-18 18:01:37 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Bot for My Portal=4.8, Launch Instagram Ads for Matrimony App=0.0
