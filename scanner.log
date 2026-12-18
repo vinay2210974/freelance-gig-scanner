@@ -1,10 +1,3 @@
-2026-12-18 17:17:34 IST webhook flush failed, pending kept
-2026-12-18 17:17:34 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury AI Hotel Promo Video=1.6
-2026-12-18 17:19:33 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1797583748
-2026-12-18 17:19:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 17:19:35 IST fit 2.4/10 'Telegram Automation Expert Needed -- 2' matched=['chatbot', 'python', 'dashboard', 'api', 'automation']
-2026-12-18 17:19:37 IST fit 0.0/10 'WoW: Forever player via Parsec: level my Hunter to 60 (Herbalism + Mining), then gather for gold' matched=[]
-2026-12-18 17:19:37 IST pending: added 0, queue 7
 2026-12-18 17:19:37 IST webhook: flushing 7 (queue had 7)
 2026-12-18 17:19:37 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 17:19:37 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-18 19:30:13 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 19:30:13 IST webhook flush failed, pending kept
 2026-12-18 19:30:13 IST scan done: 64 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 19:32:12 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797591707
+2026-12-18 19:32:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 19:32:12 IST pending: added 0, queue 7
+2026-12-18 19:32:13 IST webhook: flushing 7 (queue had 7)
+2026-12-18 19:32:14 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 19:32:14 IST webhook flush failed, pending kept
+2026-12-18 19:32:14 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
