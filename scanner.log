@@ -1,12 +1,3 @@
-2026-12-18 14:57:33 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797575228
-2026-12-18 14:57:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 14:57:34 IST fit 0.0/10 'Customer Relation Head' matched=[]
-2026-12-18 14:57:34 IST pending: added 0, queue 7
-2026-12-18 14:57:35 IST webhook: flushing 7 (queue had 7)
-2026-12-18 14:57:35 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 14:57:35 IST webhook flush failed, pending kept
-2026-12-18 14:57:35 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Customer Relation Head=0.0
-2026-12-18 14:59:33 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797575349
 2026-12-18 14:59:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 14:59:34 IST fit 0.8/10 'Research Executive Head' matched=[]
 2026-12-18 14:59:34 IST pending: added 0, queue 7
@@ -498,3 +489,12 @@
 2026-12-18 17:09:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 17:09:35 IST webhook flush failed, pending kept
 2026-12-18 17:09:35 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Based House Building Documentary=2.8
+2026-12-18 17:11:33 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1797583268
+2026-12-18 17:11:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 17:11:35 IST fit 0.0/10 'Premium App Explainer Video' matched=['web app']
+2026-12-18 17:11:37 IST fit 0.0/10 'Create X Accounts for Testing' matched=['web app', 'website']
+2026-12-18 17:11:37 IST pending: added 0, queue 7
+2026-12-18 17:11:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 17:11:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 17:11:37 IST webhook flush failed, pending kept
+2026-12-18 17:11:37 IST scan done: 63 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium App Explainer Video=0.0, Create X Accounts for Testing=0.0
