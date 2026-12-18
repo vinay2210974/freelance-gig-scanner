@@ -1,12 +1,3 @@
-2026-12-18 12:23:22 IST webhook flush failed, pending kept
-2026-12-18 12:23:22 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 12:25:21 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797566097
-2026-12-18 12:25:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:25:24 IST fit 0.0/10 'Create MM2 Promotional Video Ads' matched=['website']
-2026-12-18 12:25:24 IST pending: added 0, queue 7
-2026-12-18 12:25:24 IST webhook: flushing 7 (queue had 7)
-2026-12-18 12:25:24 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 12:25:24 IST webhook flush failed, pending kept
 2026-12-18 12:25:24 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create MM2 Promotional Video Ads=0.0
 2026-12-18 12:27:21 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797566216
 2026-12-18 12:27:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +489,12 @@
 2026-12-18 14:35:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:35:35 IST webhook flush failed, pending kept
 2026-12-18 14:35:35 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter 200 Contacts in Excel=0.0
+2026-12-18 14:37:32 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797574028
+2026-12-18 14:37:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:37:35 IST fit 0.0/10 'Data Analyst Role Referral Bangalore (PLEASE READ FULLY BEFORE BIDDING)' matched=['dashboard', 'automation', 'whatsapp']
+2026-12-18 14:37:36 IST fit 0.8/10 'Fix Registration Error & Add OTP' matched=['api integration', 'api']
+2026-12-18 14:37:36 IST pending: added 0, queue 7
+2026-12-18 14:37:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:37:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:37:37 IST webhook flush failed, pending kept
+2026-12-18 14:37:37 IST scan done: 55 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Data Analyst Role Referral Bangalore (PL=0.0, Fix Registration Error & Add OTP=0.8
