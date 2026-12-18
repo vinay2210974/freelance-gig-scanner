@@ -1,10 +1,3 @@
-2026-12-18 12:07:21 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797565016
-2026-12-18 12:07:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:07:23 IST fit 1.6/10 'AI Workplace Productivity Study' matched=['website', 'ai']
-2026-12-18 12:07:24 IST fit 0.0/10 'E-Commerce Website Development Needed' matched=['website']
-2026-12-18 12:07:24 IST pending: added 0, queue 7
-2026-12-18 12:07:25 IST webhook: flushing 7 (queue had 7)
-2026-12-18 12:07:25 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:07:25 IST webhook flush failed, pending kept
 2026-12-18 12:07:25 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Workplace Productivity Study=1.6, E-Commerce Website Development Needed=0.0
 2026-12-18 12:09:20 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797565136
@@ -498,3 +491,10 @@
 2026-12-18 14:17:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:17:36 IST webhook flush failed, pending kept
 2026-12-18 14:17:36 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile OTP Registration Page Redesign=0.8
+2026-12-18 14:19:33 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797572949
+2026-12-18 14:19:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:19:33 IST pending: added 0, queue 7
+2026-12-18 14:19:34 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:19:34 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:19:34 IST webhook flush failed, pending kept
+2026-12-18 14:19:34 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
