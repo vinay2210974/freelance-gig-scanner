@@ -1,10 +1,3 @@
-2026-12-18 20:52:15 IST webhook flush failed, pending kept
-2026-12-18 20:52:15 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury Jewellery Website Design=0.0
-2026-12-18 20:54:12 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797596626
-2026-12-18 20:54:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 20:54:13 IST fit 0.0/10 'Dead Ghost -- 2' matched=['ai']
-2026-12-18 20:54:13 IST pending: added 0, queue 7
-2026-12-18 20:54:14 IST webhook: flushing 7 (queue had 7)
 2026-12-18 20:54:15 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 20:54:15 IST webhook flush failed, pending kept
 2026-12-18 20:54:15 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Dead Ghost -- 2=0.0
@@ -498,3 +491,10 @@
 2026-12-18 23:04:14 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 23:04:14 IST webhook flush failed, pending kept
 2026-12-18 23:04:14 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 23:06:12 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797604546
+2026-12-18 23:06:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 23:06:12 IST pending: added 0, queue 8
+2026-12-18 23:06:13 IST webhook: flushing 8 (queue had 8)
+2026-12-18 23:06:14 IST webhook HTTP 401 (8 gig(s))
+2026-12-18 23:06:14 IST webhook flush failed, pending kept
+2026-12-18 23:06:14 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
