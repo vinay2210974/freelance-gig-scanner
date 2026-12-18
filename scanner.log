@@ -1,11 +1,3 @@
-2026-12-17 23:20:52 IST webhook: flushing 5 (queue had 5)
-2026-12-17 23:20:52 IST webhook HTTP 401 (5 gig(s))
-2026-12-17 23:20:52 IST webhook flush failed, pending kept
-2026-12-17 23:20:52 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 23:22:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797519146
-2026-12-17 23:22:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 23:22:53 IST fit 1.7/10 'Polish Kiswahili Crossword Clues' matched=['ai']
-2026-12-17 23:22:54 IST fit 1.5/10 'SEO Blogs for AI Semiconductors' matched=['website', 'ai']
 2026-12-17 23:22:54 IST pending: added 0, queue 5
 2026-12-17 23:22:54 IST webhook: flushing 5 (queue had 5)
 2026-12-17 23:22:55 IST webhook HTTP 401 (5 gig(s))
@@ -498,3 +490,11 @@
 2026-12-18 09:45:25 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:45:25 IST webhook flush failed, pending kept
 2026-12-18 09:45:25 IST scan done: 35 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Mandaluyong, Philip=0.0, Latin America Customer Support Help=0.0
+2026-12-18 09:47:24 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797556617
+2026-12-18 09:47:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:47:25 IST fit 1.4/10 'English Learning Video Creator Needed' matched=['ai']
+2026-12-18 09:47:25 IST pending: added 0, queue 5
+2026-12-18 09:47:26 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:47:27 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:47:27 IST webhook flush failed, pending kept
+2026-12-18 09:47:27 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: English Learning Video Creator Needed=1.4
