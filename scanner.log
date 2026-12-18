@@ -1,11 +1,3 @@
-2026-12-18 20:06:13 IST webhook: flushing 7 (queue had 7)
-2026-12-18 20:06:13 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 20:06:13 IST webhook flush failed, pending kept
-2026-12-18 20:06:13 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 20:08:12 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1797593866
-2026-12-18 20:08:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 20:08:12 IST pending: added 0, queue 7
-2026-12-18 20:08:13 IST webhook: flushing 7 (queue had 7)
 2026-12-18 20:08:13 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 20:08:13 IST webhook flush failed, pending kept
 2026-12-18 20:08:13 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-18 22:18:15 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 22:18:15 IST webhook flush failed, pending kept
 2026-12-18 22:18:15 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit 30 Real eFootball Mobile Players=0.2
+2026-12-18 22:20:12 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797601786
+2026-12-18 22:20:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 22:20:14 IST fit 0.3/10 'Excel Hospital Data Dashboard' matched=['dashboard']
+2026-12-18 22:20:14 IST pending: added 0, queue 7
+2026-12-18 22:20:15 IST webhook: flushing 7 (queue had 7)
+2026-12-18 22:20:15 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 22:20:15 IST webhook flush failed, pending kept
+2026-12-18 22:20:15 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Hospital Data Dashboard=0.3
