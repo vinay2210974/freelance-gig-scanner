@@ -1,11 +1,3 @@
-2026-12-18 14:29:33 IST webhook: flushing 7 (queue had 7)
-2026-12-18 14:29:33 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 14:29:33 IST webhook flush failed, pending kept
-2026-12-18 14:29:33 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 14:31:32 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797573668
-2026-12-18 14:31:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 14:31:35 IST fit 0.0/10 'Build Pesistency Digital Store' matched=['website']
-2026-12-18 14:31:35 IST pending: added 0, queue 7
 2026-12-18 14:31:35 IST webhook: flushing 7 (queue had 7)
 2026-12-18 14:31:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:31:36 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-18 16:41:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 16:41:35 IST webhook flush failed, pending kept
 2026-12-18 16:41:35 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: High-Performance Rust HTTP/1.1 Parser=0.0
+2026-12-18 16:43:33 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797581588
+2026-12-18 16:43:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 16:43:35 IST fit 0.0/10 'Extract PDF Details to Excel - 18/12/2026 06:01 EST' matched=[]
+2026-12-18 16:43:35 IST pending: added 0, queue 7
+2026-12-18 16:43:36 IST webhook: flushing 7 (queue had 7)
+2026-12-18 16:43:36 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 16:43:36 IST webhook flush failed, pending kept
+2026-12-18 16:43:36 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Extract PDF Details to Excel - 18/12/202=0.0
