@@ -1,11 +1,3 @@
-2026-12-18 08:39:25 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:39:25 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 08:39:25 IST webhook flush failed, pending kept
-2026-12-18 08:39:25 IST scan done: 29 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Automate Connected Salesforce and HubSpo=1.7, Company Deck Creation for Client Present=0.0
-2026-12-18 08:41:20 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797552656
-2026-12-18 08:41:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:41:20 IST pending: added 0, queue 5
-2026-12-18 08:41:21 IST webhook: flushing 5 (queue had 5)
 2026-12-18 08:41:21 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 08:41:21 IST webhook flush failed, pending kept
 2026-12-18 08:41:21 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-18 10:55:21 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 10:55:21 IST webhook flush failed, pending kept
 2026-12-18 10:55:21 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 10:57:21 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797560817
+2026-12-18 10:57:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 10:57:23 IST fit 0.0/10 'Test Android Chess App Usability' matched=[]
+2026-12-18 10:57:23 IST pending: added 0, queue 5
+2026-12-18 10:57:23 IST webhook: flushing 5 (queue had 5)
+2026-12-18 10:57:24 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 10:57:24 IST webhook flush failed, pending kept
+2026-12-18 10:57:24 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test Android Chess App Usability=0.0
