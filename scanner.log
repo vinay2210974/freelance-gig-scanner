@@ -1,12 +1,3 @@
-2026-12-18 14:23:33 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797573189
-2026-12-18 14:23:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 14:23:35 IST fit 2.7/10 'Interactive Campus Tree GIS Dashboard' matched=['dashboard']
-2026-12-18 14:23:35 IST pending: added 0, queue 7
-2026-12-18 14:23:36 IST webhook: flushing 7 (queue had 7)
-2026-12-18 14:23:36 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 14:23:36 IST webhook flush failed, pending kept
-2026-12-18 14:23:36 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Campus Tree GIS Dashboard=2.7
-2026-12-18 14:25:32 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797573308
 2026-12-18 14:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 14:25:32 IST pending: added 0, queue 7
 2026-12-18 14:25:33 IST webhook: flushing 7 (queue had 7)
@@ -498,3 +489,12 @@
 2026-12-18 16:35:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 16:35:33 IST webhook flush failed, pending kept
 2026-12-18 16:35:33 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 16:37:32 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797581228
+2026-12-18 16:37:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 16:37:34 IST fit 1.1/10 'Build High-Performance Rust HTTP Core' matched=['api']
+2026-12-18 16:37:36 IST fit 0.0/10 'Extract PDF Details to Excel' matched=[]
+2026-12-18 16:37:36 IST pending: added 0, queue 7
+2026-12-18 16:37:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 16:37:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 16:37:37 IST webhook flush failed, pending kept
+2026-12-18 16:37:37 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build High-Performance Rust HTTP Core=1.1, Extract PDF Details to Excel=0.0
