@@ -1,11 +1,3 @@
-2026-12-18 15:03:33 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797575588
-2026-12-18 15:03:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 15:03:34 IST fit 0.0/10 'Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($20 Per Job Post)' matched=['dashboard']
-2026-12-18 15:03:34 IST pending: added 0, queue 7
-2026-12-18 15:03:35 IST webhook: flushing 7 (queue had 7)
-2026-12-18 15:03:35 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 15:03:35 IST webhook flush failed, pending kept
-2026-12-18 15:03:35 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0
 2026-12-18 15:05:32 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797575708
 2026-12-18 15:05:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 15:05:35 IST fit 0.0/10 'Site Verification Needed in Słoneczna Poland' matched=[]
@@ -498,3 +490,11 @@
 2026-12-18 17:15:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 17:15:33 IST webhook flush failed, pending kept
 2026-12-18 17:15:33 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 17:17:32 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797583628
+2026-12-18 17:17:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 17:17:34 IST fit 1.6/10 'Luxury AI Hotel Promo Video' matched=['ai']
+2026-12-18 17:17:34 IST pending: added 0, queue 7
+2026-12-18 17:17:34 IST webhook: flushing 7 (queue had 7)
+2026-12-18 17:17:34 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 17:17:34 IST webhook flush failed, pending kept
+2026-12-18 17:17:34 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury AI Hotel Promo Video=1.6
