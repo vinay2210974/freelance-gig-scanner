@@ -1,12 +1,3 @@
-2026-12-18 12:51:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:51:22 IST pending: added 0, queue 8
-2026-12-18 12:51:23 IST webhook: flushing 8 (queue had 8)
-2026-12-18 12:51:23 IST webhook HTTP 401 (8 gig(s))
-2026-12-18 12:51:23 IST webhook flush failed, pending kept
-2026-12-18 12:51:23 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 12:53:21 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797567776
-2026-12-18 12:53:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:53:21 IST pending: added 0, queue 8
 2026-12-18 12:53:22 IST webhook: flushing 8 (queue had 8)
 2026-12-18 12:53:22 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 12:53:22 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2026-12-18 15:03:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 15:03:35 IST webhook flush failed, pending kept
 2026-12-18 15:03:35 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0
+2026-12-18 15:05:32 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1797575708
+2026-12-18 15:05:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 15:05:35 IST fit 0.0/10 'Site Verification Needed in Słoneczna Poland' matched=[]
+2026-12-18 15:05:36 IST fit 0.7/10 'Enterprise Technology Research Analyst' matched=[]
+2026-12-18 15:05:36 IST pending: added 0, queue 7
+2026-12-18 15:05:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 15:05:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 15:05:37 IST webhook flush failed, pending kept
+2026-12-18 15:05:37 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification Needed in Słoneczna Po=0.0, Enterprise Technology Research Analyst=0.7
