@@ -1,11 +1,3 @@
-2026-12-17 22:08:53 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 22:10:51 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797514826
-2026-12-17 22:10:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 22:10:51 IST pending: added 0, queue 6
-2026-12-17 22:10:51 IST webhook: flushing 6 (queue had 6)
-2026-12-17 22:10:51 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 22:10:51 IST webhook flush failed, pending kept
-2026-12-17 22:10:51 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 22:12:51 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797514946
 2026-12-17 22:12:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 22:12:52 IST fit 2.3/10 'Desktop Thermometer App Field Trial(only from Uk) -- 3' matched=['api', 'website']
@@ -498,3 +490,11 @@
 2026-12-18 08:31:24 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 08:31:24 IST webhook flush failed, pending kept
 2026-12-18 08:31:24 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 08:33:20 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797552175
+2026-12-18 08:33:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 08:33:21 IST fit 0.2/10 'RM4,080 Bonus | Job Search Assistant' matched=['ai']
+2026-12-18 08:33:21 IST pending: added 0, queue 5
+2026-12-18 08:33:23 IST webhook: flushing 5 (queue had 5)
+2026-12-18 08:33:23 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 08:33:23 IST webhook flush failed, pending kept
+2026-12-18 08:33:23 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: RM4,080 Bonus | Job Search Assistant=0.2
