@@ -1,11 +1,3 @@
-2026-12-18 16:03:36 IST webhook: flushing 7 (queue had 7)
-2026-12-18 16:03:36 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 16:03:36 IST webhook flush failed, pending kept
-2026-12-18 16:03:36 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Real Estate Email Management Assistant=0.0
-2026-12-18 16:05:33 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797579309
-2026-12-18 16:05:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 16:05:35 IST fit 0.0/10 'English Ads for Website Traffic' matched=['website']
-2026-12-18 16:05:35 IST pending: added 0, queue 7
 2026-12-18 16:05:36 IST webhook: flushing 7 (queue had 7)
 2026-12-18 16:05:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 16:05:36 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-18 18:15:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 18:15:33 IST webhook flush failed, pending kept
 2026-12-18 18:15:33 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 18:17:32 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797587228
+2026-12-18 18:17:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 18:17:36 IST fit 0.0/10 'Test iPhone and Android App' matched=[]
+2026-12-18 18:17:36 IST pending: added 0, queue 7
+2026-12-18 18:17:37 IST webhook: flushing 7 (queue had 7)
+2026-12-18 18:17:37 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 18:17:37 IST webhook flush failed, pending kept
+2026-12-18 18:17:37 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test iPhone and Android App=0.0
