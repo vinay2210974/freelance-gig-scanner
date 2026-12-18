@@ -1,11 +1,3 @@
-2026-12-18 08:23:25 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 08:25:24 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797551695
-2026-12-18 08:25:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:25:25 IST fit 0.0/10 'Google Ads Puppy Lead Campaign -- 3' matched=['website']
-2026-12-18 08:25:25 IST pending: added 0, queue 5
-2026-12-18 08:25:27 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:25:27 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 08:25:27 IST webhook flush failed, pending kept
 2026-12-18 08:25:27 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Ads Puppy Lead Campaign -- 3=0.0
 2026-12-18 08:27:24 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797551816
 2026-12-18 08:27:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-18 10:39:23 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 10:39:23 IST webhook flush failed, pending kept
 2026-12-18 10:39:23 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 10:41:23 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797559857
+2026-12-18 10:41:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 10:41:24 IST fit 0.0/10 'Indian Voice Message Collection' matched=['whatsapp']
+2026-12-18 10:41:24 IST pending: added 0, queue 5
+2026-12-18 10:41:25 IST webhook: flushing 5 (queue had 5)
+2026-12-18 10:41:25 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 10:41:25 IST webhook flush failed, pending kept
+2026-12-18 10:41:25 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indian Voice Message Collection=0.0
