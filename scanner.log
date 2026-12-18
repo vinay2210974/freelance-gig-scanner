@@ -1,11 +1,3 @@
-2026-12-18 12:45:24 IST fit 0.0/10 'Find Clients for Business Websites -- 2' matched=['website']
-2026-12-18 12:45:24 IST pending: added 0, queue 8
-2026-12-18 12:45:24 IST webhook: flushing 8 (queue had 8)
-2026-12-18 12:45:24 IST webhook HTTP 401 (8 gig(s))
-2026-12-18 12:45:24 IST webhook flush failed, pending kept
-2026-12-18 12:45:24 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Clients for Business Websites -- 2=0.0
-2026-12-18 12:47:21 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797567416
-2026-12-18 12:47:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 12:47:24 IST fit 0.0/10 'Specialist Clinic Website Development' matched=['website', 'whatsapp']
 2026-12-18 12:47:24 IST pending: added 0, queue 8
 2026-12-18 12:47:25 IST webhook: flushing 8 (queue had 8)
@@ -498,3 +490,11 @@
 2026-12-18 14:57:35 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:57:35 IST webhook flush failed, pending kept
 2026-12-18 14:57:35 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Customer Relation Head=0.0
+2026-12-18 14:59:33 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797575349
+2026-12-18 14:59:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:59:34 IST fit 0.8/10 'Research Executive Head' matched=[]
+2026-12-18 14:59:34 IST pending: added 0, queue 7
+2026-12-18 14:59:35 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:59:35 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:59:35 IST webhook flush failed, pending kept
+2026-12-18 14:59:35 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Research Executive Head=0.8
