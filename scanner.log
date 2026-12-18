@@ -1,12 +1,3 @@
-2026-12-17 23:04:54 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 23:04:54 IST webhook flush failed, pending kept
-2026-12-17 23:04:54 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Powered Photoshop Plug-in for Automat=1.5
-2026-12-17 23:06:51 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797518186
-2026-12-17 23:06:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 23:06:52 IST fit 0.0/10 'Build Domestic Money Transfer Platform' matched=['api']
-2026-12-17 23:06:52 IST pending: added 0, queue 6
-2026-12-17 23:06:53 IST webhook: flushing 6 (queue had 6)
-2026-12-17 23:06:53 IST webhook HTTP 401 (6 gig(s))
 2026-12-17 23:06:53 IST webhook flush failed, pending kept
 2026-12-17 23:06:53 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Domestic Money Transfer Platform=0.0
 2026-12-17 23:08:51 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797518306
@@ -498,3 +489,12 @@
 2026-12-18 09:29:23 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:29:23 IST webhook flush failed, pending kept
 2026-12-18 09:29:23 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 09:31:23 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797555656
+2026-12-18 09:31:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:31:25 IST fit 0.0/10 'Improve Mobile App Design and Speed' matched=[]
+2026-12-18 09:31:26 IST fit 4.4/10 'Contractor Management Web and Mobile App' matched=['automation workflow', 'web app', 'automation']
+2026-12-18 09:31:26 IST pending: added 0, queue 5
+2026-12-18 09:31:27 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:31:27 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:31:27 IST webhook flush failed, pending kept
+2026-12-18 09:31:27 IST scan done: 31 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Improve Mobile App Design and Speed=0.0, Contractor Management Web and Mobile App=4.4
