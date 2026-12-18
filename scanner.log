@@ -1,10 +1,3 @@
-2026-12-17 23:16:51 IST webhook: drop ai-automation/Testing-Trainer-for-Online-Program live bids 41 status active
-2026-12-17 23:16:51 IST webhook: flushing 5 (queue had 5)
-2026-12-17 23:16:51 IST webhook HTTP 401 (5 gig(s))
-2026-12-17 23:16:51 IST webhook flush failed, pending kept
-2026-12-17 23:16:51 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 23:18:51 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797518906
-2026-12-17 23:18:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 23:18:52 IST fit 1.7/10 'Organic Social Engagement for Student Advocacy' matched=['ai']
 2026-12-17 23:18:52 IST pending: added 0, queue 5
 2026-12-17 23:18:53 IST webhook: flushing 5 (queue had 5)
@@ -498,3 +491,10 @@
 2026-12-18 09:41:22 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:41:22 IST webhook flush failed, pending kept
 2026-12-18 09:41:22 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 09:43:24 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1797556377
+2026-12-18 09:43:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:43:24 IST pending: added 0, queue 5
+2026-12-18 09:43:24 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:43:24 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:43:24 IST webhook flush failed, pending kept
+2026-12-18 09:43:24 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
