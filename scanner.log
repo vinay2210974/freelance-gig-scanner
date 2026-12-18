@@ -1,10 +1,3 @@
-2026-12-18 20:18:17 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 20:18:17 IST webhook flush failed, pending kept
-2026-12-18 20:18:17 IST scan done: 58 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Antwerpen Document Verification Visit=0.0, Bilingual Call Support in Equatorial Gui=0.8
-2026-12-18 20:20:13 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797594587
-2026-12-18 20:20:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 20:20:14 IST fit 0.9/10 'research paper - 18/12/2026 09:46 EST' matched=['ai']
-2026-12-18 20:20:14 IST pending: added 0, queue 7
 2026-12-18 20:20:15 IST webhook: flushing 7 (queue had 7)
 2026-12-18 20:20:17 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 20:20:17 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-18 22:30:15 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 22:30:15 IST webhook flush failed, pending kept
 2026-12-18 22:30:15 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI PDF Data Extraction Tool=3.8
+2026-12-18 22:32:12 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797602506
+2026-12-18 22:32:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 22:32:12 IST pending: added 0, queue 7
+2026-12-18 22:32:14 IST webhook: flushing 7 (queue had 7)
+2026-12-18 22:32:14 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 22:32:14 IST webhook flush failed, pending kept
+2026-12-18 22:32:14 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
