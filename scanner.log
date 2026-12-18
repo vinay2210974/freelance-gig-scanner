@@ -1,12 +1,3 @@
-2026-12-18 12:33:22 IST webhook flush failed, pending kept
-2026-12-18 12:33:22 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 12:35:22 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797566697
-2026-12-18 12:35:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 12:35:24 IST fit 4.2/10 'AI-Powered Short Video Social App' matched=['automation', 'ai', 'ai integration']
-2026-12-18 12:35:27 IST fit 0.0/10 'Secure My Website or Online Store' matched=['website']
-2026-12-18 12:35:28 IST fit 0.0/10 'mor ka sandesh (flying truth)' matched=['ai']
-2026-12-18 12:35:28 IST pending: added 0, queue 7
-2026-12-18 12:35:29 IST webhook: flushing 7 (queue had 7)
 2026-12-18 12:35:29 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:35:29 IST webhook flush failed, pending kept
 2026-12-18 12:35:29 IST scan done: 52 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI-Powered Short Video Social App=4.2, Secure My Website or Online Store=0.0, mor ka sandesh (flying truth)=0.0
@@ -498,3 +489,12 @@
 2026-12-18 14:45:33 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:45:33 IST webhook flush failed, pending kept
 2026-12-18 14:45:33 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 14:47:33 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797574628
+2026-12-18 14:47:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:47:36 IST fit 0.0/10 'Hourly E-Commerce Website Development - 18/12/2026 04:03 EST' matched=['website']
+2026-12-18 14:47:37 IST fit 3.7/10 'Remote IT Opportunity Search Partner' matched=['ai agent', 'ai']
+2026-12-18 14:47:37 IST pending: added 0, queue 7
+2026-12-18 14:47:38 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:47:38 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:47:38 IST webhook flush failed, pending kept
+2026-12-18 14:47:38 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hourly E-Commerce Website Development - =0.0, Remote IT Opportunity Search Partner=3.7
