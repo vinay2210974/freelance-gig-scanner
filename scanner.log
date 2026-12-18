@@ -1,4 +1,3 @@
-2026-12-18 21:26:14 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 21:28:12 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1797598666
 2026-12-18 21:28:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 21:28:12 IST pending: added 0, queue 7
@@ -498,3 +497,4 @@
 2026-12-19 04:22:02 IST outside scan window (now 2026-12-19 04:22 IST), skipping
 2026-12-19 04:32:02 IST outside scan window (now 2026-12-19 04:32 IST), skipping
 2026-12-19 04:42:02 IST outside scan window (now 2026-12-19 04:42 IST), skipping
+2026-12-19 04:52:03 IST outside scan window (now 2026-12-19 04:52 IST), skipping
