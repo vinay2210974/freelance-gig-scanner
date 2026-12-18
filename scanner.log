@@ -1,11 +1,3 @@
-2026-12-17 22:04:51 IST webhook flush failed, pending kept
-2026-12-17 22:04:51 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-17 22:06:51 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797514586
-2026-12-17 22:06:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-17 22:06:51 IST pending: added 0, queue 6
-2026-12-17 22:06:51 IST webhook: flushing 6 (queue had 6)
-2026-12-17 22:06:51 IST webhook HTTP 401 (6 gig(s))
-2026-12-17 22:06:51 IST webhook flush failed, pending kept
 2026-12-17 22:06:51 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-17 22:08:51 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797514707
 2026-12-17 22:08:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-18 08:27:25 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 08:27:25 IST webhook flush failed, pending kept
 2026-12-18 08:27:25 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 08:29:20 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797551935
+2026-12-18 08:29:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 08:29:22 IST fit 0.0/10 'Service Booking App Development' matched=[]
+2026-12-18 08:29:22 IST pending: added 0, queue 5
+2026-12-18 08:29:22 IST webhook: flushing 5 (queue had 5)
+2026-12-18 08:29:22 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 08:29:22 IST webhook flush failed, pending kept
+2026-12-18 08:29:22 IST scan done: 26 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Service Booking App Development=0.0
