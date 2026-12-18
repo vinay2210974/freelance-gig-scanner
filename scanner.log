@@ -1,10 +1,3 @@
-2026-12-17 23:26:53 IST fit 4.9/10 'Premium Website Redesign & Minimalistic' matched=['dashboard', 'api integration', 'api', 'website', 'ai']
-2026-12-17 23:26:53 IST pending: added 0, queue 5
-2026-12-17 23:26:53 IST webhook: drop ai-image-editing/Senior-Prompt-Engineering-Consultant-for live bids 41 status active
-2026-12-17 23:26:53 IST webhook: flushing 4 (queue had 4)
-2026-12-17 23:26:53 IST webhook HTTP 401 (4 gig(s))
-2026-12-17 23:26:53 IST webhook flush failed, pending kept
-2026-12-17 23:26:53 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Website Redesign & Minimalistic=4.9
 2026-12-17 23:28:51 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797519506
 2026-12-17 23:28:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-17 23:28:51 IST pending: added 0, queue 4
@@ -498,3 +491,10 @@
 2026-12-18 09:51:22 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 09:51:22 IST webhook flush failed, pending kept
 2026-12-18 09:51:22 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 09:53:23 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797556976
+2026-12-18 09:53:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 09:53:23 IST pending: added 0, queue 5
+2026-12-18 09:53:23 IST webhook: flushing 5 (queue had 5)
+2026-12-18 09:53:24 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 09:53:24 IST webhook flush failed, pending kept
+2026-12-18 09:53:24 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
