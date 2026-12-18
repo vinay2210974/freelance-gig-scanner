@@ -1,11 +1,3 @@
-2026-12-18 11:57:22 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 11:57:22 IST webhook flush failed, pending kept
-2026-12-18 11:57:22 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 11:59:21 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797564536
-2026-12-18 11:59:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 11:59:21 IST pending: added 0, queue 7
-2026-12-18 11:59:22 IST webhook: flushing 7 (queue had 7)
-2026-12-18 11:59:22 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 11:59:22 IST webhook flush failed, pending kept
 2026-12-18 11:59:22 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 12:01:20 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797564656
@@ -498,3 +490,11 @@
 2026-12-18 14:09:36 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 14:09:36 IST webhook flush failed, pending kept
 2026-12-18 14:09:36 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Company Sourcing in Naypyitaw, Myanmar=0.0, Part-Time Engineering Task Coordinator=0.8
+2026-12-18 14:11:33 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797572469
+2026-12-18 14:11:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 14:11:34 IST fit 0.0/10 'Verification task at National Order Of Physicians Of Cote Divoire' matched=[]
+2026-12-18 14:11:34 IST pending: added 0, queue 7
+2026-12-18 14:11:35 IST webhook: flushing 7 (queue had 7)
+2026-12-18 14:11:35 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 14:11:35 IST webhook flush failed, pending kept
+2026-12-18 14:11:35 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Verification task at National Order Of P=0.0
