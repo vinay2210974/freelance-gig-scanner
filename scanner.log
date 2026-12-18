@@ -1,11 +1,3 @@
-2026-12-18 18:27:32 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797587828
-2026-12-18 18:27:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 18:27:32 IST pending: added 0, queue 7
-2026-12-18 18:27:33 IST webhook: flushing 7 (queue had 7)
-2026-12-18 18:27:33 IST webhook HTTP 401 (7 gig(s))
-2026-12-18 18:27:33 IST webhook flush failed, pending kept
-2026-12-18 18:27:33 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 18:29:33 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1797587948
 2026-12-18 18:29:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 18:29:35 IST fit 1.6/10 'Modify Crestron Lighting Automation' matched=['automation']
 2026-12-18 18:29:37 IST fit 0.0/10 'Сучасний сайт стоматологічної клініки' matched=['whatsapp']
@@ -498,3 +490,11 @@
 2026-12-18 20:42:14 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 20:42:14 IST webhook flush failed, pending kept
 2026-12-18 20:42:14 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 20:44:13 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797596027
+2026-12-18 20:44:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 20:44:14 IST fit 1.3/10 'Industrial Temperature Resistance Analyzer Prototype' matched=['automation']
+2026-12-18 20:44:14 IST pending: added 0, queue 7
+2026-12-18 20:44:15 IST webhook: flushing 7 (queue had 7)
+2026-12-18 20:44:16 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 20:44:16 IST webhook flush failed, pending kept
+2026-12-18 20:44:16 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Industrial Temperature Resistance Analyz=1.3
