@@ -1,10 +1,3 @@
-2026-12-18 09:55:23 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797557096
-2026-12-18 09:55:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 09:55:23 IST pending: added 0, queue 5
-2026-12-18 09:55:24 IST webhook: flushing 5 (queue had 5)
-2026-12-18 09:55:24 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 09:55:24 IST webhook flush failed, pending kept
-2026-12-18 09:55:24 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 09:57:21 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1797557216
 2026-12-18 09:57:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 09:57:21 IST pending: added 0, queue 5
@@ -498,3 +491,10 @@
 2026-12-18 12:07:25 IST webhook HTTP 401 (7 gig(s))
 2026-12-18 12:07:25 IST webhook flush failed, pending kept
 2026-12-18 12:07:25 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Workplace Productivity Study=1.6, E-Commerce Website Development Needed=0.0
+2026-12-18 12:09:20 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797565136
+2026-12-18 12:09:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 12:09:20 IST pending: added 0, queue 7
+2026-12-18 12:09:21 IST webhook: flushing 7 (queue had 7)
+2026-12-18 12:09:21 IST webhook HTTP 401 (7 gig(s))
+2026-12-18 12:09:21 IST webhook flush failed, pending kept
+2026-12-18 12:09:21 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
