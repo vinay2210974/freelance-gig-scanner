@@ -1,11 +1,3 @@
-2026-12-18 08:47:25 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 08:49:23 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797553136
-2026-12-18 08:49:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 08:49:23 IST pending: added 0, queue 5
-2026-12-18 08:49:24 IST webhook: flushing 5 (queue had 5)
-2026-12-18 08:49:24 IST webhook HTTP 401 (5 gig(s))
-2026-12-18 08:49:24 IST webhook flush failed, pending kept
-2026-12-18 08:49:24 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 08:51:23 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1797553256
 2026-12-18 08:51:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-18 08:51:23 IST pending: added 0, queue 5
@@ -498,3 +490,11 @@
 2026-12-18 11:03:22 IST webhook HTTP 401 (5 gig(s))
 2026-12-18 11:03:22 IST webhook flush failed, pending kept
 2026-12-18 11:03:22 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-18 11:05:21 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797561297
+2026-12-18 11:05:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-18 11:05:23 IST fit 0.0/10 'Enter Contacts From PDF Files' matched=[]
+2026-12-18 11:05:23 IST pending: added 0, queue 5
+2026-12-18 11:05:23 IST webhook: flushing 5 (queue had 5)
+2026-12-18 11:05:23 IST webhook HTTP 401 (5 gig(s))
+2026-12-18 11:05:23 IST webhook flush failed, pending kept
+2026-12-18 11:05:23 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter Contacts From PDF Files=0.0
