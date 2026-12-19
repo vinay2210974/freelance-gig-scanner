@@ -1,10 +1,3 @@
-2026-12-19 09:36:46 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1797642380
-2026-12-19 09:36:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 09:36:47 IST fit 6.5/10 'WhatsApp Setup - WhatsApp Integration Expert Needed – Kommo CRM, Meta Business API, QR Code & Multi-Number Setup' matched=['chatbot', 'api integration', 'api', 'website', 'automation', 'ai', 'whatsapp']
-2026-12-19 09:36:49 IST fit 5.3/10 'Job Title: Senior Endpoint Management & IT Automation Engineer (Intune, JumpCloud, Entra ID)' matched=['automation workflow', 'api integration', 'api', 'automation']
-2026-12-19 09:36:49 IST pending: added 2, queue 11
-2026-12-19 09:36:51 IST webhook: flushing 10 (queue had 11)
-2026-12-19 09:36:51 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 09:36:51 IST webhook flush failed, pending kept
 2026-12-19 09:36:51 IST scan done: 23 fetched, 2 page-checked, 2 passed hard filters, 2 shortlisted (>= fit_alert 5.0), scores: WhatsApp Setup - WhatsApp Integration Ex=6.5, Job Title: Senior Endpoint Management & =5.3
 2026-12-19 09:38:45 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797642500
@@ -498,3 +491,10 @@
 2026-12-19 11:48:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 11:48:46 IST webhook flush failed, pending kept
 2026-12-19 11:48:46 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 11:50:45 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797650419
+2026-12-19 11:50:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 11:50:45 IST pending: added 0, queue 10
+2026-12-19 11:50:46 IST webhook: flushing 10 (queue had 10)
+2026-12-19 11:50:46 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 11:50:46 IST webhook flush failed, pending kept
+2026-12-19 11:50:46 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
