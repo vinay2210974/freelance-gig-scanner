@@ -1,10 +1,3 @@
-2026-12-19 12:31:10 IST webhook: flushing 10 (queue had 12)
-2026-12-19 12:31:10 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 12:31:10 IST webhook flush failed, pending kept
-2026-12-19 12:31:10 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Visitor identification tool=0.0
-2026-12-19 12:33:06 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797652960
-2026-12-19 12:33:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 12:33:06 IST pending: added 0, queue 12
 2026-12-19 12:33:07 IST webhook: drop ai-chatbot/WhatsApp-Agent-for-Rapido-Rides live bids 41 status active
 2026-12-19 12:33:07 IST webhook: flushing 10 (queue had 11)
 2026-12-19 12:33:08 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-19 14:45:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 14:45:09 IST webhook flush failed, pending kept
 2026-12-19 14:45:09 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bilingual Chat Customer Support Assistan=0.0
+2026-12-19 14:47:06 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797661000
+2026-12-19 14:47:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 14:47:06 IST pending: added 0, queue 10
+2026-12-19 14:47:07 IST webhook: flushing 10 (queue had 10)
+2026-12-19 14:47:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 14:47:08 IST webhook flush failed, pending kept
+2026-12-19 14:47:08 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
