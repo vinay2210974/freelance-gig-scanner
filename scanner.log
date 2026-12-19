@@ -1,10 +1,3 @@
-2026-12-19 13:33:09 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WRDS and ESG Data Extraction=1.9
-2026-12-19 13:35:06 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797656680
-2026-12-19 13:35:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 13:35:07 IST fit 0.3/10 'Research Data Analysis Report' matched=[]
-2026-12-19 13:35:07 IST pending: added 0, queue 11
-2026-12-19 13:35:09 IST webhook: drop natural-language-processing/Powered-Law-Firm-Report-Generator live bids 41 status active
-2026-12-19 13:35:09 IST webhook: flushing 10 (queue had 10)
 2026-12-19 13:35:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 13:35:09 IST webhook flush failed, pending kept
 2026-12-19 13:35:09 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Research Data Analysis Report=0.3
@@ -498,3 +491,10 @@
 2026-12-19 15:47:07 IST webhook HTTP 401 (9 gig(s))
 2026-12-19 15:47:07 IST webhook flush failed, pending kept
 2026-12-19 15:47:07 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 15:49:07 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797664721
+2026-12-19 15:49:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 15:49:07 IST pending: added 0, queue 9
+2026-12-19 15:49:08 IST webhook: flushing 9 (queue had 9)
+2026-12-19 15:49:08 IST webhook HTTP 401 (9 gig(s))
+2026-12-19 15:49:08 IST webhook flush failed, pending kept
+2026-12-19 15:49:08 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
