@@ -1,10 +1,3 @@
-2026-12-19 08:02:52 IST fit 0.0/10 'Part-Time Mobile QA Tester (Physical Device Smoke Testing — 6–7 Apps)' matched=['automation']
-2026-12-19 08:02:53 IST fit 0.0/10 'Virtual Assistant for Referral Outreach -- 2' matched=[]
-2026-12-19 08:02:55 IST fit 0.0/10 'Astrophotography Image Processing' matched=['ai']
-2026-12-19 08:02:57 IST fit 1.3/10 'Design Rotating-Arm Pallet Wrapper' matched=['automation']
-2026-12-19 08:02:58 IST fit 7.8/10 'Multilingual WhatsApp Customer Assistant' matched=['chatbot', 'nlp', 'automation', 'ai', 'ai integration', 'whatsapp']
-2026-12-19 08:03:00 IST fit 0.3/10 'Lifestyle Travel Magazine Writer' matched=[]
-2026-12-19 08:03:02 IST fit 0.0/10 'Virtual Assistant for Customer Enquiries' matched=[]
 2026-12-19 08:03:04 IST fit 0.3/10 'Dialpad Call Routing Diagnosis' matched=[]
 2026-12-19 08:03:05 IST fit 0.8/10 'Complete True Crime Documentary Production' matched=['ai']
 2026-12-19 08:03:07 IST fit 1.7/10 'WAGO 750-881 Program Recovery' matched=['automation']
@@ -498,3 +491,10 @@
 2026-12-19 10:08:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:08:47 IST webhook flush failed, pending kept
 2026-12-19 10:08:47 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 10:10:45 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797644419
+2026-12-19 10:10:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 10:10:45 IST pending: added 0, queue 10
+2026-12-19 10:10:47 IST webhook: flushing 10 (queue had 10)
+2026-12-19 10:10:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 10:10:47 IST webhook flush failed, pending kept
+2026-12-19 10:10:47 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
