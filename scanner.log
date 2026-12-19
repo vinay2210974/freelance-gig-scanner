@@ -1,10 +1,3 @@
-2026-12-19 17:49:29 IST webhook flush failed, pending kept
-2026-12-19 17:49:29 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 17:51:27 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797672061
-2026-12-19 17:51:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 17:51:29 IST fit 0.0/10 'Corporate Website for SN Technologies' matched=['website']
-2026-12-19 17:51:29 IST pending: added 0, queue 11
-2026-12-19 17:51:30 IST webhook: flushing 10 (queue had 11)
 2026-12-19 17:51:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 17:51:30 IST webhook flush failed, pending kept
 2026-12-19 17:51:30 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Corporate Website for SN Technologies=0.0
@@ -498,3 +491,10 @@
 2026-12-19 20:01:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 20:01:32 IST webhook flush failed, pending kept
 2026-12-19 20:01:32 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Beauty Shop with Admin Platform=0.4, Hotel Management App and Software=0.0
+2026-12-19 20:03:26 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797679980
+2026-12-19 20:03:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 20:03:26 IST pending: added 0, queue 13
+2026-12-19 20:03:28 IST webhook: flushing 10 (queue had 13)
+2026-12-19 20:03:28 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 20:03:28 IST webhook flush failed, pending kept
+2026-12-19 20:03:28 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
