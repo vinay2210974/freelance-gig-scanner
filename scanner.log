@@ -1,11 +1,3 @@
-2026-12-19 14:39:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 14:39:08 IST webhook flush failed, pending kept
-2026-12-19 14:39:08 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 14:41:07 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797660641
-2026-12-19 14:41:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 14:41:09 IST fit 0.0/10 'Business Turnover Forecasting -- 2' matched=[]
-2026-12-19 14:41:10 IST fit 0.0/10 'Business Turnover Forecasting' matched=[]
-2026-12-19 14:41:10 IST pending: added 0, queue 10
 2026-12-19 14:41:12 IST webhook: flushing 10 (queue had 10)
 2026-12-19 14:41:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 14:41:12 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-19 16:53:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 16:53:08 IST webhook flush failed, pending kept
 2026-12-19 16:53:08 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 16:55:06 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797668680
+2026-12-19 16:55:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 16:55:08 IST fit 1.0/10 'Premium Honey E-Commerce Website' matched=['dashboard', 'website', 'whatsapp']
+2026-12-19 16:55:08 IST pending: added 0, queue 11
+2026-12-19 16:55:09 IST webhook: flushing 10 (queue had 11)
+2026-12-19 16:55:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 16:55:09 IST webhook flush failed, pending kept
+2026-12-19 16:55:09 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Honey E-Commerce Website=1.0
