@@ -1,12 +1,3 @@
-2026-12-19 19:37:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 19:37:26 IST pending: added 0, queue 12
-2026-12-19 19:37:28 IST webhook: flushing 10 (queue had 12)
-2026-12-19 19:37:28 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 19:37:28 IST webhook flush failed, pending kept
-2026-12-19 19:37:28 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 19:39:27 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797678540
-2026-12-19 19:39:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 19:39:28 IST fit 2.8/10 'Personal Asset Management App MVP' matched=['dashboard', 'api', 'ai']
 2026-12-19 19:39:28 IST pending: added 0, queue 12
 2026-12-19 19:39:30 IST webhook: flushing 10 (queue had 12)
 2026-12-19 19:39:30 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +489,12 @@
 2026-12-19 21:41:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 21:41:28 IST webhook flush failed, pending kept
 2026-12-19 21:41:28 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 21:43:27 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797685981
+2026-12-19 21:43:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 21:43:29 IST fit 0.0/10 'SEO Specialist for Organic Growth' matched=['website']
+2026-12-19 21:43:30 IST fit 2.7/10 'Data Analysis Portfolio Projects' matched=['python']
+2026-12-19 21:43:30 IST pending: added 0, queue 12
+2026-12-19 21:43:32 IST webhook: flushing 10 (queue had 12)
+2026-12-19 21:43:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 21:43:32 IST webhook flush failed, pending kept
+2026-12-19 21:43:32 IST scan done: 43 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO Specialist for Organic Growth=0.0, Data Analysis Portfolio Projects=2.7
