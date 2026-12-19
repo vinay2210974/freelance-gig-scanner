@@ -1,10 +1,3 @@
-2026-12-19 12:51:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 12:51:08 IST webhook flush failed, pending kept
-2026-12-19 12:51:08 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 12:53:06 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797654160
-2026-12-19 12:53:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 12:53:08 IST fit 0.5/10 'Demo-Ready Pharma Document Management System' matched=['web app']
-2026-12-19 12:53:08 IST pending: added 0, queue 11
 2026-12-19 12:53:10 IST webhook: flushing 10 (queue had 11)
 2026-12-19 12:53:10 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 12:53:10 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-19 15:05:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 15:05:08 IST webhook flush failed, pending kept
 2026-12-19 15:05:08 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 15:07:06 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797662200
+2026-12-19 15:07:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 15:07:06 IST pending: added 0, queue 10
+2026-12-19 15:07:07 IST webhook: flushing 10 (queue had 10)
+2026-12-19 15:07:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 15:07:07 IST webhook flush failed, pending kept
+2026-12-19 15:07:07 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
