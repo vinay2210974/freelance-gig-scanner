@@ -1,11 +1,3 @@
-2026-12-19 11:16:45 IST pending: added 0, queue 9
-2026-12-19 11:16:46 IST webhook: flushing 9 (queue had 9)
-2026-12-19 11:16:46 IST webhook HTTP 401 (9 gig(s))
-2026-12-19 11:16:46 IST webhook flush failed, pending kept
-2026-12-19 11:16:46 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 11:18:45 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797648499
-2026-12-19 11:18:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 11:18:46 IST fit 0.0/10 'Interactive Christmas Greeting Website' matched=['website']
 2026-12-19 11:18:46 IST pending: added 0, queue 9
 2026-12-19 11:18:47 IST webhook: flushing 9 (queue had 9)
 2026-12-19 11:18:48 IST webhook HTTP 401 (9 gig(s))
@@ -498,3 +490,11 @@
 2026-12-19 13:31:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 13:31:07 IST webhook flush failed, pending kept
 2026-12-19 13:31:07 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 13:33:06 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797656560
+2026-12-19 13:33:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 13:33:07 IST fit 1.9/10 'WRDS and ESG Data Extraction' matched=['python']
+2026-12-19 13:33:07 IST pending: added 0, queue 11
+2026-12-19 13:33:09 IST webhook: flushing 10 (queue had 11)
+2026-12-19 13:33:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 13:33:09 IST webhook flush failed, pending kept
+2026-12-19 13:33:09 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WRDS and ESG Data Extraction=1.9
