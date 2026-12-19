@@ -1,10 +1,3 @@
-2026-12-19 09:40:49 IST webhook flush failed, pending kept
-2026-12-19 09:40:49 IST scan done: 23 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Shopify SEO & Instagram Growth=0.0
-2026-12-19 09:42:45 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797642740
-2026-12-19 09:42:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 09:42:47 IST fit 0.0/10 'Enter 200 Contacts Into Excel' matched=[]
-2026-12-19 09:42:47 IST pending: added 0, queue 10
-2026-12-19 09:42:49 IST webhook: flushing 10 (queue had 10)
 2026-12-19 09:42:49 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 09:42:49 IST webhook flush failed, pending kept
 2026-12-19 09:42:49 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enter 200 Contacts Into Excel=0.0
@@ -498,3 +491,10 @@
 2026-12-19 11:55:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 11:55:11 IST webhook flush failed, pending kept
 2026-12-19 11:55:11 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Customer Acquisition Marketing Campaign=0.0, Source Hotel Videos from Instagram=0.0
+2026-12-19 11:57:06 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797650801
+2026-12-19 11:57:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 11:57:06 IST pending: added 0, queue 10
+2026-12-19 11:57:07 IST webhook: flushing 10 (queue had 10)
+2026-12-19 11:57:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 11:57:08 IST webhook flush failed, pending kept
+2026-12-19 11:57:08 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
