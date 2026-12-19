@@ -1,12 +1,3 @@
-2026-12-19 10:12:46 IST fit 0.0/10 'Penang Remote Job Research Partner' matched=['ai']
-2026-12-19 10:12:48 IST fit 0.0/10 'Drive Website Sales and Enquiries for music downloads ' matched=['website']
-2026-12-19 10:12:48 IST pending: added 0, queue 10
-2026-12-19 10:12:49 IST webhook: flushing 10 (queue had 10)
-2026-12-19 10:12:49 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 10:12:49 IST webhook flush failed, pending kept
-2026-12-19 10:12:49 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Penang Remote Job Research Partner=0.0, Drive Website Sales and Enquiries for mu=0.0
-2026-12-19 10:14:45 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1797644659
-2026-12-19 10:14:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-19 10:14:45 IST pending: added 0, queue 10
 2026-12-19 10:14:46 IST webhook: flushing 10 (queue had 10)
 2026-12-19 10:14:46 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +489,12 @@
 2026-12-19 12:27:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 12:27:08 IST webhook flush failed, pending kept
 2026-12-19 12:27:08 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 12:29:06 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797652720
+2026-12-19 12:29:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 12:29:08 IST fit 5.5/10 'QR Airport Navigation Web App' matched=['python', 'dashboard', 'api', 'web app', 'flask']
+2026-12-19 12:29:10 IST fit 0.0/10 'MCA Document Download Software' matched=['api']
+2026-12-19 12:29:10 IST pending: added 1, queue 12
+2026-12-19 12:29:11 IST webhook: flushing 10 (queue had 12)
+2026-12-19 12:29:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 12:29:11 IST webhook flush failed, pending kept
+2026-12-19 12:29:11 IST scan done: 57 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: QR Airport Navigation Web App=5.5, MCA Document Download Software=0.0
