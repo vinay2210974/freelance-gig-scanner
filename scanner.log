@@ -1,10 +1,3 @@
-2026-12-18 22:56:14 IST webhook flush failed, pending kept
-2026-12-18 22:56:14 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-18 22:58:13 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797604067
-2026-12-18 22:58:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 22:58:14 IST fit 2.5/10 'Herbal Tea Brand Content Creator Needed' matched=['website', 'ai', 'whatsapp']
-2026-12-18 22:58:14 IST pending: added 0, queue 8
-2026-12-18 22:58:15 IST webhook: flushing 8 (queue had 8)
 2026-12-18 22:58:16 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 22:58:16 IST webhook flush failed, pending kept
 2026-12-18 22:58:16 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Herbal Tea Brand Content Creator Needed=2.5
@@ -498,3 +491,10 @@
 2026-12-19 09:18:48 IST webhook HTTP 401 (9 gig(s))
 2026-12-19 09:18:48 IST webhook flush failed, pending kept
 2026-12-19 09:18:48 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: High-End Photoshop Retoucher – Denim Tex=0.8
+2026-12-19 09:20:44 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797641419
+2026-12-19 09:20:44 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 09:20:44 IST pending: added 0, queue 9
+2026-12-19 09:20:46 IST webhook: flushing 9 (queue had 9)
+2026-12-19 09:20:46 IST webhook HTTP 401 (9 gig(s))
+2026-12-19 09:20:46 IST webhook flush failed, pending kept
+2026-12-19 09:20:46 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
