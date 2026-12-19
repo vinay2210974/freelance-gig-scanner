@@ -1,10 +1,3 @@
-2026-12-19 09:50:49 IST webhook: flushing 10 (queue had 10)
-2026-12-19 09:50:49 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 09:50:49 IST webhook flush failed, pending kept
-2026-12-19 09:50:49 IST scan done: 26 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Indeed Job Posting Specialist – Must Hav=0.0, Post Office Jobs on Indeed=0.0
-2026-12-19 09:52:45 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797643339
-2026-12-19 09:52:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 09:52:47 IST fit 0.0/10 'Recover Deleted PC System Files' matched=[]
 2026-12-19 09:52:49 IST fit 0.0/10 'Classic Luxury Jewellery E-Commerce Website' matched=['website']
 2026-12-19 09:52:50 IST fit 0.0/10 'BMS Equipment Excel Sheet' matched=[]
 2026-12-19 09:52:50 IST pending: added 0, queue 10
@@ -498,3 +491,10 @@
 2026-12-19 12:05:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 12:05:07 IST webhook flush failed, pending kept
 2026-12-19 12:05:07 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 12:07:06 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797651400
+2026-12-19 12:07:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 12:07:06 IST pending: added 0, queue 11
+2026-12-19 12:07:07 IST webhook: flushing 10 (queue had 11)
+2026-12-19 12:07:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 12:07:07 IST webhook flush failed, pending kept
+2026-12-19 12:07:07 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
