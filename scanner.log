@@ -1,11 +1,3 @@
-2026-12-19 18:13:29 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 18:15:27 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797673501
-2026-12-19 18:15:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 18:15:27 IST pending: added 0, queue 12
-2026-12-19 18:15:29 IST webhook: flushing 10 (queue had 12)
-2026-12-19 18:15:29 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 18:15:29 IST webhook flush failed, pending kept
-2026-12-19 18:15:29 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-19 18:17:25 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797673620
 2026-12-19 18:17:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-19 18:17:25 IST pending: added 0, queue 12
@@ -498,3 +490,11 @@
 2026-12-19 20:25:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 20:25:30 IST webhook flush failed, pending kept
 2026-12-19 20:25:30 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 20:27:27 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797681421
+2026-12-19 20:27:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 20:27:27 IST pending: added 0, queue 13
+2026-12-19 20:27:28 IST webhook: drop digital-marketing/Digital-Marketing-Performance-40873898 live bids 41 status active
+2026-12-19 20:27:29 IST webhook: flushing 10 (queue had 12)
+2026-12-19 20:27:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 20:27:29 IST webhook flush failed, pending kept
+2026-12-19 20:27:29 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
