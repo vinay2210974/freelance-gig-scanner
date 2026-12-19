@@ -1,12 +1,3 @@
-2026-12-19 11:18:46 IST pending: added 0, queue 9
-2026-12-19 11:18:47 IST webhook: flushing 9 (queue had 9)
-2026-12-19 11:18:48 IST webhook HTTP 401 (9 gig(s))
-2026-12-19 11:18:48 IST webhook flush failed, pending kept
-2026-12-19 11:18:48 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Christmas Greeting Website=0.0
-2026-12-19 11:20:46 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1797648620
-2026-12-19 11:20:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 11:20:47 IST fit 6.2/10 'Part-Time English and AI Interviewer -- 2' matched=['gpt', 'chatbot', 'ai']
-2026-12-19 11:20:47 IST pending: added 1, queue 10
 2026-12-19 11:20:48 IST webhook: flushing 10 (queue had 10)
 2026-12-19 11:20:49 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 11:20:49 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2026-12-19 13:33:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 13:33:09 IST webhook flush failed, pending kept
 2026-12-19 13:33:09 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: WRDS and ESG Data Extraction=1.9
+2026-12-19 13:35:06 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797656680
+2026-12-19 13:35:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 13:35:07 IST fit 0.3/10 'Research Data Analysis Report' matched=[]
+2026-12-19 13:35:07 IST pending: added 0, queue 11
+2026-12-19 13:35:09 IST webhook: drop natural-language-processing/Powered-Law-Firm-Report-Generator live bids 41 status active
+2026-12-19 13:35:09 IST webhook: flushing 10 (queue had 10)
+2026-12-19 13:35:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 13:35:09 IST webhook flush failed, pending kept
+2026-12-19 13:35:09 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Research Data Analysis Report=0.3
