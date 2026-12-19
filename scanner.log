@@ -1,11 +1,3 @@
-2026-12-19 15:25:06 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797663280
-2026-12-19 15:25:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 15:25:06 IST pending: added 0, queue 10
-2026-12-19 15:25:07 IST webhook: flushing 10 (queue had 10)
-2026-12-19 15:25:07 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 15:25:07 IST webhook flush failed, pending kept
-2026-12-19 15:25:07 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 15:27:06 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797663400
 2026-12-19 15:27:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-19 15:27:06 IST pending: added 0, queue 10
 2026-12-19 15:27:08 IST webhook: flushing 10 (queue had 10)
@@ -498,3 +490,11 @@
 2026-12-19 17:39:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 17:39:28 IST webhook flush failed, pending kept
 2026-12-19 17:39:28 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 17:41:27 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797671461
+2026-12-19 17:41:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 17:41:29 IST fit 0.0/10 'Verification task at American International University West Africa (College of Nursing / Health Science Campus)' matched=[]
+2026-12-19 17:41:29 IST pending: added 0, queue 11
+2026-12-19 17:41:30 IST webhook: flushing 10 (queue had 11)
+2026-12-19 17:41:30 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 17:41:30 IST webhook flush failed, pending kept
+2026-12-19 17:41:30 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Verification task at American Internatio=0.0
