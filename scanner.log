@@ -1,12 +1,3 @@
-2026-12-19 15:27:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 15:27:06 IST pending: added 0, queue 10
-2026-12-19 15:27:08 IST webhook: flushing 10 (queue had 10)
-2026-12-19 15:27:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 15:27:08 IST webhook flush failed, pending kept
-2026-12-19 15:27:08 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 15:29:06 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797663521
-2026-12-19 15:29:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 15:29:06 IST pending: added 0, queue 10
 2026-12-19 15:29:07 IST webhook: flushing 10 (queue had 10)
 2026-12-19 15:29:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 15:29:08 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2026-12-19 17:41:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 17:41:30 IST webhook flush failed, pending kept
 2026-12-19 17:41:30 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Verification task at American Internatio=0.0
+2026-12-19 17:43:27 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797671581
+2026-12-19 17:43:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 17:43:28 IST fit 0.0/10 'Clean Lifestyle Photo Editing -- 2' matched=['website']
+2026-12-19 17:43:30 IST fit 2.9/10 'YoHo Direct Voice Room Bot' matched=['python', 'api', 'automation']
+2026-12-19 17:43:30 IST pending: added 0, queue 11
+2026-12-19 17:43:32 IST webhook: flushing 10 (queue had 11)
+2026-12-19 17:43:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 17:43:32 IST webhook flush failed, pending kept
+2026-12-19 17:43:32 IST scan done: 41 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Clean Lifestyle Photo Editing -- 2=0.0, YoHo Direct Voice Room Bot=2.9
