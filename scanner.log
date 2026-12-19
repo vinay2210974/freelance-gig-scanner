@@ -1,10 +1,3 @@
-2026-12-19 11:53:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 11:53:06 IST pending: added 0, queue 10
-2026-12-19 11:53:07 IST webhook: flushing 10 (queue had 10)
-2026-12-19 11:53:07 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 11:53:07 IST webhook flush failed, pending kept
-2026-12-19 11:53:07 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 11:55:06 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797650680
 2026-12-19 11:55:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-19 11:55:07 IST fit 0.0/10 'Customer Acquisition Marketing Campaign' matched=[]
 2026-12-19 11:55:09 IST fit 0.0/10 'Source Hotel Videos from Instagram' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-19 14:07:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 14:07:09 IST webhook flush failed, pending kept
 2026-12-19 14:07:09 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 14:09:06 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797658720
+2026-12-19 14:09:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 14:09:06 IST pending: added 0, queue 10
+2026-12-19 14:09:08 IST webhook: flushing 10 (queue had 10)
+2026-12-19 14:09:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 14:09:08 IST webhook flush failed, pending kept
+2026-12-19 14:09:08 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
