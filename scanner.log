@@ -1,11 +1,3 @@
-2026-12-19 14:35:07 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 14:35:07 IST webhook flush failed, pending kept
-2026-12-19 14:35:07 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 14:37:06 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797660400
-2026-12-19 14:37:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 14:37:08 IST fit 0.0/10 'Generate Undergraduate Study Abroad Leads' matched=[]
-2026-12-19 14:37:08 IST pending: added 0, queue 10
-2026-12-19 14:37:09 IST webhook: flushing 10 (queue had 10)
 2026-12-19 14:37:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 14:37:09 IST webhook flush failed, pending kept
 2026-12-19 14:37:09 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Generate Undergraduate Study Abroad Lead=0.0
@@ -498,3 +490,11 @@
 2026-12-19 16:49:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 16:49:07 IST webhook flush failed, pending kept
 2026-12-19 16:49:07 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 16:51:06 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797668440
+2026-12-19 16:51:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 16:51:08 IST fit 0.0/10 'Mobile-First 3D Interactive E-Commerce Website for Brass God Idols (nammagifts.in)' matched=['dashboard', 'website', 'whatsapp']
+2026-12-19 16:51:08 IST pending: added 0, queue 11
+2026-12-19 16:51:09 IST webhook: flushing 10 (queue had 11)
+2026-12-19 16:51:10 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 16:51:10 IST webhook flush failed, pending kept
+2026-12-19 16:51:10 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile-First 3D Interactive E-Commerce W=0.0
