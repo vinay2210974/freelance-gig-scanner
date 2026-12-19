@@ -1,10 +1,3 @@
-2026-12-19 08:03:20 IST fit 1.1/10 'AI Project Collaborator – US-Based (No Coding Required)' matched=['ai']
-2026-12-19 08:03:22 IST fit 1.2/10 'Mexican Spanish Speakers Needed – Voice Recording Project (807 Short Sentences)' matched=[]
-2026-12-19 08:03:24 IST fit 0.0/10 'Arts Marketing Email Campaigns' matched=[]
-2026-12-19 08:03:26 IST fit 0.0/10 'Excel Hospital Visits Dashboard' matched=['dashboard']
-2026-12-19 08:03:28 IST fit 2.3/10 'Meta Verification & WhatsApp API Setup' matched=['api integration', 'api', 'whatsapp']
-2026-12-19 08:03:30 IST fit 0.2/10 'B2B SaaS Closer / LinkedIn & Cold Outreach Rep — 35%–40% High-Ticket Commission (Cybersecurity / BPO Compliance)' matched=['dashboard', 'website']
-2026-12-19 08:03:30 IST pending: added 1, queue 10
 2026-12-19 08:03:31 IST webhook: drop web-development/Anaerobic-Digester-Efficiency-Web live bids 44 status active
 2026-12-19 08:03:32 IST webhook: flushing 9 (queue had 9)
 2026-12-19 08:03:32 IST webhook HTTP 401 (9 gig(s))
@@ -498,3 +491,10 @@
 2026-12-19 10:12:49 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:12:49 IST webhook flush failed, pending kept
 2026-12-19 10:12:49 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Penang Remote Job Research Partner=0.0, Drive Website Sales and Enquiries for mu=0.0
+2026-12-19 10:14:45 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1797644659
+2026-12-19 10:14:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 10:14:45 IST pending: added 0, queue 10
+2026-12-19 10:14:46 IST webhook: flushing 10 (queue had 10)
+2026-12-19 10:14:46 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 10:14:46 IST webhook flush failed, pending kept
+2026-12-19 10:14:46 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
