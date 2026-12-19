@@ -1,10 +1,3 @@
-2026-12-19 08:18:46 IST scan done: 19 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 08:20:45 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1797637819
-2026-12-19 08:20:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 08:20:47 IST fit 7.8/10 'Complete Investor Portal and AI Automation' matched=['ai agent', 'ai calling', 'dashboard', 'api integration', 'api', 'website', 'automation', 'ai']
-2026-12-19 08:20:48 IST fit 0.0/10 'Make 50 Articles Unique' matched=['ai']
-2026-12-19 08:20:48 IST pending: added 1, queue 10
-2026-12-19 08:20:50 IST webhook: flushing 10 (queue had 10)
 2026-12-19 08:20:50 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 08:20:50 IST webhook flush failed, pending kept
 2026-12-19 08:20:50 IST scan done: 20 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Complete Investor Portal and AI Automati=7.8, Make 50 Articles Unique=0.0
@@ -498,3 +491,10 @@
 2026-12-19 10:32:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:32:47 IST webhook flush failed, pending kept
 2026-12-19 10:32:47 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 10:34:47 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1797645860
+2026-12-19 10:34:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 10:34:47 IST pending: added 0, queue 10
+2026-12-19 10:34:49 IST webhook: flushing 10 (queue had 10)
+2026-12-19 10:34:49 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 10:34:49 IST webhook flush failed, pending kept
+2026-12-19 10:34:49 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
