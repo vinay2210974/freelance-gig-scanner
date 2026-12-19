@@ -1,11 +1,3 @@
-2026-12-19 10:44:48 IST webhook: flushing 10 (queue had 10)
-2026-12-19 10:44:48 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 10:44:48 IST webhook flush failed, pending kept
-2026-12-19 10:44:48 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Securities CUSIP and Litigation Research=0.8
-2026-12-19 10:46:44 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797646579
-2026-12-19 10:46:44 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 10:46:44 IST pending: added 0, queue 10
-2026-12-19 10:46:46 IST webhook: flushing 10 (queue had 10)
 2026-12-19 10:46:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:46:46 IST webhook flush failed, pending kept
 2026-12-19 10:46:46 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-19 12:59:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 12:59:08 IST webhook flush failed, pending kept
 2026-12-19 12:59:08 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 13:01:06 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797654641
+2026-12-19 13:01:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 13:01:08 IST fit 0.0/10 'Cross-Platform Multi-Game Platform Development' matched=['website']
+2026-12-19 13:01:08 IST pending: added 0, queue 11
+2026-12-19 13:01:10 IST webhook: flushing 10 (queue had 11)
+2026-12-19 13:01:10 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 13:01:10 IST webhook flush failed, pending kept
+2026-12-19 13:01:10 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cross-Platform Multi-Game Platform Devel=0.0
