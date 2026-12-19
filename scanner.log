@@ -1,11 +1,3 @@
-2026-12-19 18:09:30 IST webhook flush failed, pending kept
-2026-12-19 18:09:30 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Custom eCommerce Website Development=0.0
-2026-12-19 18:11:26 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797673260
-2026-12-19 18:11:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 18:11:26 IST pending: added 0, queue 12
-2026-12-19 18:11:27 IST webhook: flushing 10 (queue had 12)
-2026-12-19 18:11:28 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 18:11:28 IST webhook flush failed, pending kept
 2026-12-19 18:11:28 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-19 18:13:26 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797673381
 2026-12-19 18:13:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-19 20:21:29 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 20:21:29 IST webhook flush failed, pending kept
 2026-12-19 20:21:29 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Complete AI Engineering Course=3.3
+2026-12-19 20:23:27 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797681181
+2026-12-19 20:23:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 20:23:27 IST pending: added 0, queue 14
+2026-12-19 20:23:28 IST webhook: drop ai-chatbot-development/WhatsApp-Matchmaking-Bot live bids 41 status active
+2026-12-19 20:23:29 IST webhook: flushing 10 (queue had 13)
+2026-12-19 20:23:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 20:23:29 IST webhook flush failed, pending kept
+2026-12-19 20:23:29 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
