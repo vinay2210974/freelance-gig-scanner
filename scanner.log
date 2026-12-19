@@ -1,10 +1,3 @@
-2026-12-19 15:15:06 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797662680
-2026-12-19 15:15:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 15:15:06 IST pending: added 0, queue 10
-2026-12-19 15:15:07 IST webhook: flushing 10 (queue had 10)
-2026-12-19 15:15:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 15:15:08 IST webhook flush failed, pending kept
-2026-12-19 15:15:08 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-19 15:17:06 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797662800
 2026-12-19 15:17:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-19 15:17:07 IST fit 0.0/10 'Urgent Website or Social Content' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-19 17:29:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 17:29:08 IST webhook flush failed, pending kept
 2026-12-19 17:29:08 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 17:31:06 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797670840
+2026-12-19 17:31:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 17:31:06 IST pending: added 0, queue 11
+2026-12-19 17:31:08 IST webhook: flushing 10 (queue had 11)
+2026-12-19 17:31:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 17:31:08 IST webhook flush failed, pending kept
+2026-12-19 17:31:08 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
