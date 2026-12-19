@@ -1,11 +1,3 @@
-2026-12-19 13:15:06 IST pending: added 0, queue 11
-2026-12-19 13:15:07 IST webhook: flushing 10 (queue had 11)
-2026-12-19 13:15:07 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 13:15:07 IST webhook flush failed, pending kept
-2026-12-19 13:15:07 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 13:17:06 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797655600
-2026-12-19 13:17:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 13:17:06 IST pending: added 0, queue 11
 2026-12-19 13:17:07 IST webhook: flushing 10 (queue had 11)
 2026-12-19 13:17:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 13:17:07 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-19 15:29:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 15:29:08 IST webhook flush failed, pending kept
 2026-12-19 15:29:08 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 15:31:06 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797663640
+2026-12-19 15:31:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 15:31:07 IST fit 1.8/10 'Automate SQL Data to Word Reports' matched=['automation']
+2026-12-19 15:31:07 IST pending: added 0, queue 10
+2026-12-19 15:31:09 IST webhook: flushing 10 (queue had 10)
+2026-12-19 15:31:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 15:31:09 IST webhook flush failed, pending kept
+2026-12-19 15:31:09 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Automate SQL Data to Word Reports=1.8
