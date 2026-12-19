@@ -1,11 +1,3 @@
-2026-12-18 22:54:15 IST webhook HTTP 401 (8 gig(s))
-2026-12-18 22:54:15 IST webhook flush failed, pending kept
-2026-12-18 22:54:15 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: English Customer Support Representative=0.0
-2026-12-18 22:56:12 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1797603946
-2026-12-18 22:56:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-18 22:56:12 IST pending: added 0, queue 8
-2026-12-18 22:56:14 IST webhook: flushing 8 (queue had 8)
-2026-12-18 22:56:14 IST webhook HTTP 401 (8 gig(s))
 2026-12-18 22:56:14 IST webhook flush failed, pending kept
 2026-12-18 22:56:14 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-18 22:58:13 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797604067
@@ -498,3 +490,11 @@
 2026-12-19 09:16:49 IST webhook HTTP 401 (9 gig(s))
 2026-12-19 09:16:49 IST webhook flush failed, pending kept
 2026-12-19 09:16:49 IST scan done: 21 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Dark Dramatic Game Character Voices=0.0
+2026-12-19 09:18:45 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797641299
+2026-12-19 09:18:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 09:18:47 IST fit 0.8/10 'High-End Photoshop Retoucher – Denim Texture Layering & Advanced Image Manipulation' matched=['ai']
+2026-12-19 09:18:47 IST pending: added 0, queue 9
+2026-12-19 09:18:48 IST webhook: flushing 9 (queue had 9)
+2026-12-19 09:18:48 IST webhook HTTP 401 (9 gig(s))
+2026-12-19 09:18:48 IST webhook flush failed, pending kept
+2026-12-19 09:18:48 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: High-End Photoshop Retoucher – Denim Tex=0.8
