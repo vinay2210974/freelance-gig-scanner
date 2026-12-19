@@ -1,11 +1,3 @@
-2026-12-19 13:01:08 IST pending: added 0, queue 11
-2026-12-19 13:01:10 IST webhook: flushing 10 (queue had 11)
-2026-12-19 13:01:10 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 13:01:10 IST webhook flush failed, pending kept
-2026-12-19 13:01:10 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cross-Platform Multi-Game Platform Devel=0.0
-2026-12-19 13:03:05 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797654760
-2026-12-19 13:03:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 13:03:07 IST fit 0.0/10 'Google Ads Setup for E-Commerce' matched=['website']
 2026-12-19 13:03:07 IST pending: added 0, queue 11
 2026-12-19 13:03:08 IST webhook: flushing 10 (queue had 11)
 2026-12-19 13:03:09 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2026-12-19 15:15:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 15:15:08 IST webhook flush failed, pending kept
 2026-12-19 15:15:08 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 15:17:06 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797662800
+2026-12-19 15:17:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 15:17:07 IST fit 0.0/10 'Urgent Website or Social Content' matched=['website']
+2026-12-19 15:17:07 IST pending: added 0, queue 10
+2026-12-19 15:17:09 IST webhook: flushing 10 (queue had 10)
+2026-12-19 15:17:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 15:17:09 IST webhook flush failed, pending kept
+2026-12-19 15:17:09 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Urgent Website or Social Content=0.0
