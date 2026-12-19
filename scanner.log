@@ -1,10 +1,3 @@
-2026-12-19 07:42:20 IST outside scan window (now 2026-12-19 07:42 IST), skipping
-2026-12-19 07:52:19 IST outside scan window (now 2026-12-19 07:52 IST), skipping
-2026-12-19 08:02:45 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1797616486
-2026-12-19 08:02:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 08:02:47 IST fit 0.0/10 'Dynamic Shopify Ecommerce Website' matched=['website']
-2026-12-19 08:02:48 IST fit 0.0/10 'Commission-Based US Small Business Outreach' matched=['website']
-2026-12-19 08:02:50 IST fit 0.0/10 'US Muslim UGC Creators for Finance' matched=[]
 2026-12-19 08:02:52 IST fit 0.0/10 'Part-Time Mobile QA Tester (Physical Device Smoke Testing — 6–7 Apps)' matched=['automation']
 2026-12-19 08:02:53 IST fit 0.0/10 'Virtual Assistant for Referral Outreach -- 2' matched=[]
 2026-12-19 08:02:55 IST fit 0.0/10 'Astrophotography Image Processing' matched=['ai']
@@ -498,3 +491,10 @@
 2026-12-19 10:06:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:06:47 IST webhook flush failed, pending kept
 2026-12-19 10:06:47 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 10:08:46 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1797644300
+2026-12-19 10:08:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 10:08:46 IST pending: added 0, queue 10
+2026-12-19 10:08:47 IST webhook: flushing 10 (queue had 10)
+2026-12-19 10:08:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 10:08:47 IST webhook flush failed, pending kept
+2026-12-19 10:08:47 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
