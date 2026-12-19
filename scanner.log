@@ -1,11 +1,3 @@
-2026-12-19 04:02:03 IST outside scan window (now 2026-12-19 04:02 IST), skipping
-2026-12-19 04:12:02 IST outside scan window (now 2026-12-19 04:12 IST), skipping
-2026-12-19 04:22:02 IST outside scan window (now 2026-12-19 04:22 IST), skipping
-2026-12-19 04:32:02 IST outside scan window (now 2026-12-19 04:32 IST), skipping
-2026-12-19 04:42:02 IST outside scan window (now 2026-12-19 04:42 IST), skipping
-2026-12-19 04:52:03 IST outside scan window (now 2026-12-19 04:52 IST), skipping
-2026-12-19 05:02:02 IST outside scan window (now 2026-12-19 05:02 IST), skipping
-2026-12-19 05:12:03 IST outside scan window (now 2026-12-19 05:12 IST), skipping
 2026-12-19 05:22:02 IST outside scan window (now 2026-12-19 05:22 IST), skipping
 2026-12-19 05:32:03 IST outside scan window (now 2026-12-19 05:32 IST), skipping
 2026-12-19 05:42:03 IST outside scan window (now 2026-12-19 05:42 IST), skipping
@@ -498,3 +490,11 @@
 2026-12-19 10:00:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 10:00:46 IST webhook flush failed, pending kept
 2026-12-19 10:00:46 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-19 10:02:47 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1797643939
+2026-12-19 10:02:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 10:02:48 IST fit 0.0/10 'Rapid Turnaround Task Assistance -- 2' matched=[]
+2026-12-19 10:02:48 IST pending: added 0, queue 10
+2026-12-19 10:02:49 IST webhook: flushing 10 (queue had 10)
+2026-12-19 10:02:50 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 10:02:50 IST webhook flush failed, pending kept
+2026-12-19 10:02:50 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Rapid Turnaround Task Assistance -- 2=0.0
