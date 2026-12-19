@@ -1,10 +1,3 @@
-2026-12-18 23:30:17 IST scan done: 60 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram Promotion for Brand Awareness=0.0, Technical Screen Tutorial Recording=0.0
-2026-12-18 23:31:46 IST outside scan window (now 2026-12-18 23:31 IST), skipping
-2026-12-18 23:41:46 IST outside scan window (now 2026-12-18 23:41 IST), skipping
-2026-12-18 23:51:46 IST outside scan window (now 2026-12-18 23:51 IST), skipping
-2026-12-19 00:01:46 IST outside scan window (now 2026-12-19 00:01 IST), skipping
-2026-12-19 00:11:46 IST outside scan window (now 2026-12-19 00:11 IST), skipping
-2026-12-19 00:21:46 IST outside scan window (now 2026-12-19 00:21 IST), skipping
 2026-12-19 00:32:03 IST outside scan window (now 2026-12-19 00:32 IST), skipping
 2026-12-19 00:42:02 IST outside scan window (now 2026-12-19 00:42 IST), skipping
 2026-12-19 00:52:02 IST outside scan window (now 2026-12-19 00:52 IST), skipping
@@ -498,3 +491,10 @@
 2026-12-19 09:52:52 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 09:52:52 IST webhook flush failed, pending kept
 2026-12-19 09:52:52 IST scan done: 29 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recover Deleted PC System Files=0.0, Classic Luxury Jewellery E-Commerce Webs=0.0, BMS Equipment Excel Sheet=0.0
+2026-12-19 09:54:46 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797643460
+2026-12-19 09:54:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-19 09:54:46 IST pending: added 0, queue 10
+2026-12-19 09:54:47 IST webhook: flushing 10 (queue had 10)
+2026-12-19 09:54:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-19 09:54:47 IST webhook flush failed, pending kept
+2026-12-19 09:54:47 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
