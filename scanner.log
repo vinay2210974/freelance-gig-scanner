@@ -1,11 +1,3 @@
-2026-12-20 20:25:36 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 20:27:32 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797767826
-2026-12-20 20:27:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 20:27:34 IST fit 0.0/10 'Urgent Registration Page Error Fix' matched=['website']
-2026-12-20 20:27:34 IST pending: added 0, queue 18
-2026-12-20 20:27:37 IST webhook: flushing 10 (queue had 18)
-2026-12-20 20:27:37 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 20:27:37 IST webhook flush failed, pending kept
 2026-12-20 20:27:37 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Urgent Registration Page Error Fix=0.0
 2026-12-20 20:29:32 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797767946
 2026-12-20 20:29:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-20 22:13:55 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:13:55 IST webhook flush failed, pending kept
 2026-12-20 22:13:55 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 22:15:54 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797774330
+2026-12-20 22:15:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:15:56 IST fit 0.0/10 'Bangalore YouTube Video Production' matched=[]
+2026-12-20 22:15:56 IST pending: added 0, queue 18
+2026-12-20 22:15:57 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:15:57 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:15:57 IST webhook flush failed, pending kept
+2026-12-20 22:15:57 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bangalore YouTube Video Production=0.0
