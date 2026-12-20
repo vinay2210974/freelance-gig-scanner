@@ -1,10 +1,3 @@
-2026-12-19 23:01:29 IST webhook HTTP 401 (10 gig(s))
-2026-12-19 23:01:29 IST webhook flush failed, pending kept
-2026-12-19 23:01:29 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-19 23:03:27 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1797690781
-2026-12-19 23:03:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-19 23:03:29 IST fit 4.7/10 'Build Automated Ecommerce and YouTube Systems' matched=['llm', 'openai', 'ai calling', 'n8n', 'api integration', 'api', 'website', 'automation', 'ai']
-2026-12-19 23:03:29 IST pending: added 0, queue 12
 2026-12-19 23:03:30 IST webhook: flushing 10 (queue had 12)
 2026-12-19 23:03:31 IST webhook HTTP 401 (10 gig(s))
 2026-12-19 23:03:31 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-20 09:14:42 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 09:14:42 IST webhook flush failed, pending kept
 2026-12-20 09:14:42 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 09:16:40 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1797727574
+2026-12-20 09:16:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 09:16:40 IST pending: added 0, queue 14
+2026-12-20 09:16:42 IST webhook: flushing 10 (queue had 14)
+2026-12-20 09:16:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 09:16:42 IST webhook flush failed, pending kept
+2026-12-20 09:16:42 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
