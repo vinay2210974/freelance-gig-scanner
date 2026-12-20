@@ -1,12 +1,3 @@
-2026-12-20 08:54:41 IST fit 0.0/10 'Realistic Nighttime Photo Edit' matched=['ai']
-2026-12-20 08:54:41 IST pending: added 0, queue 14
-2026-12-20 08:54:43 IST webhook: flushing 10 (queue had 14)
-2026-12-20 08:54:43 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 08:54:43 IST webhook flush failed, pending kept
-2026-12-20 08:54:43 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Realistic Nighttime Photo Edit=0.0
-2026-12-20 08:56:39 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797726373
-2026-12-20 08:56:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 08:56:39 IST pending: added 0, queue 14
 2026-12-20 08:56:41 IST webhook: flushing 10 (queue had 14)
 2026-12-20 08:56:41 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 08:56:41 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2026-12-20 10:47:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 10:47:03 IST webhook flush failed, pending kept
 2026-12-20 10:47:03 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 10:49:01 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797733115
+2026-12-20 10:49:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 10:49:03 IST fit 2.8/10 'Meta Verification & WhatsApp API Expert' matched=['api integration', 'api', 'whatsapp']
+2026-12-20 10:49:04 IST fit 0.0/10 'Edit Telugu Mystery Videos' matched=[]
+2026-12-20 10:49:04 IST pending: added 0, queue 14
+2026-12-20 10:49:06 IST webhook: flushing 10 (queue had 14)
+2026-12-20 10:49:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 10:49:07 IST webhook flush failed, pending kept
+2026-12-20 10:49:07 IST scan done: 29 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Meta Verification & WhatsApp API Expert=2.8, Edit Telugu Mystery Videos=0.0
