@@ -1,10 +1,3 @@
-2026-12-20 16:57:37 IST webhook flush failed, pending kept
-2026-12-20 16:57:37 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Professional Graphic Design & Social Med=1.3
-2026-12-20 16:59:33 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797755347
-2026-12-20 16:59:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 16:59:33 IST pending: added 0, queue 16
-2026-12-20 16:59:35 IST webhook: flushing 10 (queue had 16)
-2026-12-20 16:59:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 16:59:36 IST webhook flush failed, pending kept
 2026-12-20 16:59:36 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-20 17:01:32 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1797755466
@@ -498,3 +491,10 @@
 2026-12-20 18:23:38 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 18:23:38 IST webhook flush failed, pending kept
 2026-12-20 18:23:38 IST scan done: 39 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Convert PDF Tables into Excel=0.0, Automation Specialist – Paid Ads, Staff =3.7
+2026-12-20 18:25:32 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1797760506
+2026-12-20 18:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 18:25:32 IST pending: added 0, queue 18
+2026-12-20 18:25:34 IST webhook: flushing 10 (queue had 18)
+2026-12-20 18:25:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 18:25:34 IST webhook flush failed, pending kept
+2026-12-20 18:25:34 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
