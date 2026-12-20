@@ -1,10 +1,3 @@
-2026-12-20 20:21:32 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797767466
-2026-12-20 20:21:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 20:21:32 IST pending: added 0, queue 18
-2026-12-20 20:21:34 IST webhook: flushing 10 (queue had 18)
-2026-12-20 20:21:34 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 20:21:34 IST webhook flush failed, pending kept
-2026-12-20 20:21:34 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-20 20:23:32 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797767586
 2026-12-20 20:23:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-20 20:23:33 IST fit 1.6/10 'Luxury Villa Digital Launch Management' matched=['website', 'automation']
@@ -498,3 +491,10 @@
 2026-12-20 22:07:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:07:57 IST webhook flush failed, pending kept
 2026-12-20 22:07:57 IST scan done: 35 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Lucky Jet Safety Mobile App=0.3
+2026-12-20 22:09:54 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1797773970
+2026-12-20 22:09:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:09:54 IST pending: added 0, queue 18
+2026-12-20 22:09:55 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:09:55 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:09:55 IST webhook flush failed, pending kept
+2026-12-20 22:09:55 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
