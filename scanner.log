@@ -1,11 +1,3 @@
-2026-12-20 10:18:42 IST webhook flush failed, pending kept
-2026-12-20 10:18:42 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 10:20:40 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1797731413
-2026-12-20 10:20:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 10:20:40 IST pending: added 0, queue 14
-2026-12-20 10:20:42 IST webhook: flushing 10 (queue had 14)
-2026-12-20 10:20:42 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 10:20:42 IST webhook flush failed, pending kept
 2026-12-20 10:20:42 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-20 10:22:39 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797731533
 2026-12-20 10:22:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-20 12:21:06 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 12:21:06 IST webhook flush failed, pending kept
 2026-12-20 12:21:06 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Retail Sales Dashboard Development=0.0
+2026-12-20 12:23:02 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797738756
+2026-12-20 12:23:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 12:23:03 IST fit 3.2/10 'AlgoTest Nifty Option Selling Strategy (Proof of Concept/Sample Project)' matched=['python', 'machine learning', 'data science', 'ai']
+2026-12-20 12:23:03 IST pending: added 0, queue 16
+2026-12-20 12:23:06 IST webhook: flushing 10 (queue had 16)
+2026-12-20 12:23:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 12:23:07 IST webhook flush failed, pending kept
+2026-12-20 12:23:07 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AlgoTest Nifty Option Selling Strategy (=3.2
