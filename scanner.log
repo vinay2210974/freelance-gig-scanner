@@ -1,12 +1,3 @@
-2026-12-20 14:41:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 14:41:04 IST webhook flush failed, pending kept
-2026-12-20 14:41:04 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 14:43:02 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797747156
-2026-12-20 14:43:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 14:43:04 IST fit 0.0/10 'Aviation Documentary Video Sample' matched=[]
-2026-12-20 14:43:06 IST fit 2.6/10 'Ecommerce SEO, AEO and GEO, and Google Merchant Shopping' matched=['gpt', 'ai']
-2026-12-20 14:43:06 IST pending: added 0, queue 16
-2026-12-20 14:43:08 IST webhook: flushing 10 (queue had 16)
 2026-12-20 14:43:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 14:43:08 IST webhook flush failed, pending kept
 2026-12-20 14:43:08 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Aviation Documentary Video Sample=0.0, Ecommerce SEO, AEO and GEO, and Google M=2.6
@@ -498,3 +489,12 @@
 2026-12-20 16:37:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 16:37:34 IST webhook flush failed, pending kept
 2026-12-20 16:37:34 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 16:39:32 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797754146
+2026-12-20 16:39:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 16:39:33 IST fit 0.0/10 'Fast Online Micro Task Support' matched=['website']
+2026-12-20 16:39:35 IST fit 0.9/10 '3D Educational Videos for Kids' matched=['ai']
+2026-12-20 16:39:35 IST pending: added 0, queue 16
+2026-12-20 16:39:37 IST webhook: flushing 10 (queue had 16)
+2026-12-20 16:39:37 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 16:39:37 IST webhook flush failed, pending kept
+2026-12-20 16:39:37 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Fast Online Micro Task Support=0.0, 3D Educational Videos for Kids=0.9
