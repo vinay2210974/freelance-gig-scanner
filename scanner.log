@@ -1,11 +1,3 @@
-2026-12-20 20:51:33 IST pending: added 0, queue 18
-2026-12-20 20:51:35 IST webhook: flushing 10 (queue had 18)
-2026-12-20 20:51:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 20:51:35 IST webhook flush failed, pending kept
-2026-12-20 20:51:35 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 20:53:32 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797769386
-2026-12-20 20:53:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 20:53:32 IST pending: added 0, queue 18
 2026-12-20 20:53:35 IST webhook: flushing 10 (queue had 18)
 2026-12-20 20:53:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 20:53:35 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-20 22:37:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:37:56 IST webhook flush failed, pending kept
 2026-12-20 22:37:56 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 22:39:54 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797775770
+2026-12-20 22:39:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:39:56 IST fit 0.0/10 'Excel Invoice and Report Formulas' matched=[]
+2026-12-20 22:39:56 IST pending: added 0, queue 18
+2026-12-20 22:39:57 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:39:57 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:39:57 IST webhook flush failed, pending kept
+2026-12-20 22:39:57 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Invoice and Report Formulas=0.0
