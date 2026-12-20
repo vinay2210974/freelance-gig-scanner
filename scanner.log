@@ -1,12 +1,3 @@
-2026-12-20 09:48:41 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 09:50:39 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1797729613
-2026-12-20 09:50:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 09:50:39 IST pending: added 0, queue 14
-2026-12-20 09:50:41 IST webhook: flushing 10 (queue had 14)
-2026-12-20 09:50:41 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 09:50:41 IST webhook flush failed, pending kept
-2026-12-20 09:50:41 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 09:52:39 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1797729733
 2026-12-20 09:52:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-20 09:52:39 IST pending: added 0, queue 14
 2026-12-20 09:52:41 IST webhook: flushing 10 (queue had 14)
@@ -498,3 +489,12 @@
 2026-12-20 11:41:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 11:41:03 IST webhook flush failed, pending kept
 2026-12-20 11:41:03 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 11:43:01 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797736356
+2026-12-20 11:43:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 11:43:03 IST fit 1.4/10 'Service Booking Website & App Development -- 2' matched=['api integration', 'api', 'website']
+2026-12-20 11:43:05 IST fit 1.4/10 'Service Booking Website & App Development' matched=['api integration', 'api', 'website']
+2026-12-20 11:43:05 IST pending: added 0, queue 14
+2026-12-20 11:43:07 IST webhook: flushing 10 (queue had 14)
+2026-12-20 11:43:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 11:43:07 IST webhook flush failed, pending kept
+2026-12-20 11:43:07 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Service Booking Website & App Developmen=1.4, Service Booking Website & App Developmen=1.4
