@@ -1,12 +1,3 @@
-2026-12-20 20:47:33 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797769027
-2026-12-20 20:47:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 20:47:33 IST pending: added 0, queue 18
-2026-12-20 20:47:35 IST webhook: flushing 10 (queue had 18)
-2026-12-20 20:47:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 20:47:35 IST webhook flush failed, pending kept
-2026-12-20 20:47:35 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 20:49:32 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797769146
-2026-12-20 20:49:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-20 20:49:32 IST pending: added 0, queue 18
 2026-12-20 20:49:35 IST webhook: flushing 10 (queue had 18)
 2026-12-20 20:49:35 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +489,12 @@
 2026-12-20 22:33:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:33:57 IST webhook flush failed, pending kept
 2026-12-20 22:33:57 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 22:35:54 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1797775530
+2026-12-20 22:35:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:35:56 IST fit 0.0/10 'Service-Focused Website Content.' matched=['website']
+2026-12-20 22:35:58 IST fit 0.0/10 'Website Content for Service Benefits' matched=['website']
+2026-12-20 22:35:58 IST pending: added 0, queue 18
+2026-12-20 22:35:59 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:35:59 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:35:59 IST webhook flush failed, pending kept
+2026-12-20 22:35:59 IST scan done: 40 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Service-Focused Website Content.=0.0, Website Content for Service Benefits=0.0
