@@ -1,11 +1,3 @@
-2026-12-20 20:21:22 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:24 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:25 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:26 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:27 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:28 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:29 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
-2026-12-20 20:21:31 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797767466
 2026-12-20 20:21:32 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797767466
 2026-12-20 20:21:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-20 20:21:32 IST pending: added 0, queue 18
@@ -498,3 +490,11 @@
 2026-12-20 22:05:55 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:05:55 IST webhook flush failed, pending kept
 2026-12-20 22:05:55 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 22:07:54 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1797773850
+2026-12-20 22:07:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:07:56 IST fit 0.3/10 'Lucky Jet Safety Mobile App' matched=[]
+2026-12-20 22:07:56 IST pending: added 0, queue 18
+2026-12-20 22:07:57 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:07:57 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:07:57 IST webhook flush failed, pending kept
+2026-12-20 22:07:57 IST scan done: 35 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Lucky Jet Safety Mobile App=0.3
