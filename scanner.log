@@ -1,10 +1,3 @@
-2026-12-20 21:01:38 IST webhook: flushing 10 (queue had 18)
-2026-12-20 21:01:38 IST webhook HTTP 401 (10 gig(s))
-2026-12-20 21:01:38 IST webhook flush failed, pending kept
-2026-12-20 21:01:38 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NEXORA E-Commerce Platform=3.2
-2026-12-20 21:03:32 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797769987
-2026-12-20 21:03:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 21:03:32 IST pending: added 0, queue 18
 2026-12-20 21:03:35 IST webhook: flushing 10 (queue had 18)
 2026-12-20 21:03:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 21:03:35 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-20 22:47:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 22:47:57 IST webhook flush failed, pending kept
 2026-12-20 22:47:57 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Develop AI-Powered Website Audit & Busin=4.7
+2026-12-20 22:49:55 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1797776370
+2026-12-20 22:49:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 22:49:55 IST pending: added 0, queue 18
+2026-12-20 22:49:56 IST webhook: flushing 10 (queue had 18)
+2026-12-20 22:49:56 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 22:49:56 IST webhook flush failed, pending kept
+2026-12-20 22:49:56 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
