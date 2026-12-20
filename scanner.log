@@ -1,10 +1,3 @@
-2026-12-20 12:41:03 IST webhook flush failed, pending kept
-2026-12-20 12:41:03 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-20 12:43:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797739956
-2026-12-20 12:43:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-20 12:43:03 IST fit 2.0/10 'Build Online Healthcare Consultation Platform' matched=['whatsapp bot', 'dashboard', 'website', 'automation', 'whatsapp']
-2026-12-20 12:43:03 IST pending: added 0, queue 16
-2026-12-20 12:43:06 IST webhook: flushing 10 (queue had 16)
 2026-12-20 12:43:06 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 12:43:06 IST webhook flush failed, pending kept
 2026-12-20 12:43:06 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Online Healthcare Consultation Pla=2.0
@@ -498,3 +491,10 @@
 2026-12-20 14:31:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-20 14:31:04 IST webhook flush failed, pending kept
 2026-12-20 14:31:04 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-20 14:33:01 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797746556
+2026-12-20 14:33:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-20 14:33:02 IST pending: added 0, queue 16
+2026-12-20 14:33:04 IST webhook: flushing 10 (queue had 16)
+2026-12-20 14:33:04 IST webhook HTTP 401 (10 gig(s))
+2026-12-20 14:33:04 IST webhook flush failed, pending kept
+2026-12-20 14:33:04 IST scan done: 54 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
