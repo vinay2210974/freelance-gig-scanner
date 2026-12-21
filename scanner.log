@@ -1,11 +1,3 @@
-2026-12-21 14:42:39 IST pending: added 0, queue 20
-2026-12-21 14:42:41 IST webhook: flushing 10 (queue had 20)
-2026-12-21 14:42:41 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 14:42:41 IST webhook flush failed, pending kept
-2026-12-21 14:42:41 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-21 14:44:40 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797833653
-2026-12-21 14:44:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 14:44:40 IST pending: added 0, queue 20
 2026-12-21 14:44:43 IST webhook: flushing 10 (queue had 20)
 2026-12-21 14:44:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 14:44:43 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-21 16:23:18 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 16:23:18 IST webhook flush failed, pending kept
 2026-12-21 16:23:18 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 16:25:15 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797839690
+2026-12-21 16:25:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 16:25:17 IST fit 0.8/10 'Build TravelMate Itinerary Management' matched=['api', 'website', 'ai']
+2026-12-21 16:25:17 IST pending: added 0, queue 20
+2026-12-21 16:25:20 IST webhook: flushing 10 (queue had 20)
+2026-12-21 16:25:20 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 16:25:20 IST webhook flush failed, pending kept
+2026-12-21 16:25:20 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build TravelMate Itinerary Management=0.8
