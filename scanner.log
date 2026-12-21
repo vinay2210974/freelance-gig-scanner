@@ -1,11 +1,3 @@
-2026-12-21 21:54:11 IST scan done: 54 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hinglish Reels Creatorfor MBA EdTech=0.0, Birthday Memory Website Development=0.0, Professional Editing Needed=0.0, Real Estate Branding & Marketing Materia=1.2, Fix Meta Ads Shopify Link Flow=0.0
-2026-12-21 21:56:00 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797859534
-2026-12-21 21:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 21:56:00 IST pending: added 0, queue 22
-2026-12-21 21:56:03 IST webhook: flushing 10 (queue had 22)
-2026-12-21 21:56:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 21:56:03 IST webhook flush failed, pending kept
-2026-12-21 21:56:03 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-21 21:57:59 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797859653
 2026-12-21 21:57:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-21 21:58:01 IST fit 0.0/10 'Detailed 3ds Max HVAC Models' matched=['ai']
@@ -498,3 +490,11 @@
 2026-12-21 23:28:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 23:28:07 IST webhook flush failed, pending kept
 2026-12-21 23:28:07 IST scan done: 52 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Remote Merchant Referral Partner – Earn =5.1, B2B Lead Generation Opportunity – UK Mar=0.0
+2026-12-21 23:30:00 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1797865174
+2026-12-21 23:30:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 23:30:01 IST fit 0.0/10 'Drive White Label Sales Growth' matched=[]
+2026-12-21 23:30:01 IST pending: added 0, queue 23
+2026-12-21 23:30:05 IST webhook: flushing 10 (queue had 23)
+2026-12-21 23:30:05 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 23:30:05 IST webhook flush failed, pending kept
+2026-12-21 23:30:05 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive White Label Sales Growth=0.0
