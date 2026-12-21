@@ -1,16 +1,3 @@
-2026-12-21 20:17:20 IST webhook flush failed, pending kept
-2026-12-21 20:17:20 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Pakistan Payment Partner for Subscriptio=0.8
-2026-12-21 20:19:16 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1797853729
-2026-12-21 20:19:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 20:19:17 IST fit 0.0/10 'Daily Xero Bookkeeping and Reports' matched=[]
-2026-12-21 20:19:17 IST pending: added 0, queue 21
-2026-12-21 20:19:20 IST webhook: flushing 10 (queue had 21)
-2026-12-21 20:19:20 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 20:19:20 IST webhook flush failed, pending kept
-2026-12-21 20:19:20 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Daily Xero Bookkeeping and Reports=0.0
-2026-12-21 20:21:15 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797853849
-2026-12-21 20:21:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 20:21:15 IST pending: added 0, queue 21
 2026-12-21 20:21:18 IST webhook: flushing 10 (queue had 21)
 2026-12-21 20:21:18 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 20:21:18 IST webhook flush failed, pending kept
@@ -498,3 +485,16 @@
 2026-12-21 21:52:02 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 21:52:02 IST webhook flush failed, pending kept
 2026-12-21 21:52:02 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 21:53:59 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797859413
+2026-12-21 21:53:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 21:54:01 IST fit 0.0/10 'Hinglish Reels Creatorfor MBA EdTech' matched=['website', 'ai']
+2026-12-21 21:54:03 IST fit 0.0/10 'Birthday Memory Website Development' matched=['website']
+2026-12-21 21:54:05 IST fit 0.0/10 'Professional Editing Needed' matched=[]
+2026-12-21 21:54:06 IST fit 1.2/10 'Real Estate Branding & Marketing Material Design -- 2' matched=['ai']
+2026-12-21 21:54:08 IST fit 0.0/10 'Fix Meta Ads Shopify Link Flow' matched=[]
+2026-12-21 21:54:08 IST pending: added 0, queue 23
+2026-12-21 21:54:11 IST webhook: drop flask/Indian-Stock-Screener-Developer live bids 47 status active
+2026-12-21 21:54:11 IST webhook: flushing 10 (queue had 22)
+2026-12-21 21:54:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 21:54:11 IST webhook flush failed, pending kept
+2026-12-21 21:54:11 IST scan done: 54 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hinglish Reels Creatorfor MBA EdTech=0.0, Birthday Memory Website Development=0.0, Professional Editing Needed=0.0, Real Estate Branding & Marketing Materia=1.2, Fix Meta Ads Shopify Link Flow=0.0
