@@ -1,10 +1,3 @@
-2026-12-21 21:04:02 IST webhook flush failed, pending kept
-2026-12-21 21:04:02 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-21 21:05:59 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797856533
-2026-12-21 21:05:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 21:06:01 IST fit 0.2/10 'Google Play App Testing Team' matched=['automation']
-2026-12-21 21:06:01 IST pending: added 0, queue 21
-2026-12-21 21:06:04 IST webhook: flushing 10 (queue had 21)
 2026-12-21 21:06:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 21:06:04 IST webhook flush failed, pending kept
 2026-12-21 21:06:04 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play App Testing Team=0.2
@@ -498,3 +491,10 @@
 2026-12-21 22:36:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 22:36:04 IST webhook flush failed, pending kept
 2026-12-21 22:36:04 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 22:37:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797862053
+2026-12-21 22:37:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 22:37:59 IST pending: added 0, queue 21
+2026-12-21 22:38:03 IST webhook: flushing 10 (queue had 21)
+2026-12-21 22:38:03 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 22:38:03 IST webhook flush failed, pending kept
+2026-12-21 22:38:03 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
