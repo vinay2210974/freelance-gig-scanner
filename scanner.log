@@ -1,10 +1,3 @@
-2026-12-21 08:02:30 IST fit 0.0/10 'B2B Lead Generation Campaign' matched=[]
-2026-12-21 08:02:31 IST fit 1.1/10 'Picture Ai Make up Maybelline' matched=['ai']
-2026-12-21 08:02:33 IST fit 0.0/10 'Promote California Wastewater Reporting Software' matched=['website']
-2026-12-21 08:02:35 IST fit 0.0/10 'FMCG Marketplace and E-commerce Specialist for Mint Mouth Fresheners in India -- 2' matched=['website', 'whatsapp']
-2026-12-21 08:02:37 IST fit 0.0/10 'Drive Online Course Sales' matched=['website']
-2026-12-21 08:02:38 IST fit 1.9/10 'Job Title: Sustainability Reporting Specialist (UK) – ESG, Carbon & Regulatory Reports' matched=['dashboard']
-2026-12-21 08:02:40 IST fit 0.3/10 'Line Edit Indian Historical Novel' matched=[]
 2026-12-21 08:02:42 IST fit 0.0/10 'Mobile App Store Manager — Early-Stage Growth (iOS & Android)' matched=[]
 2026-12-21 08:02:42 IST pending: added 0, queue 17
 2026-12-21 08:02:44 IST webhook: flushing 10 (queue had 17)
@@ -498,3 +491,10 @@
 2026-12-21 09:54:39 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 09:54:39 IST webhook flush failed, pending kept
 2026-12-21 09:54:39 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 09:56:37 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797816371
+2026-12-21 09:56:37 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 09:56:37 IST pending: added 0, queue 17
+2026-12-21 09:56:39 IST webhook: flushing 10 (queue had 17)
+2026-12-21 09:56:39 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 09:56:39 IST webhook flush failed, pending kept
+2026-12-21 09:56:39 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
