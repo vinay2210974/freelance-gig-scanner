@@ -1,12 +1,3 @@
-2026-12-21 14:04:38 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797831252
-2026-12-21 14:04:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-21 14:04:38 IST pending: added 0, queue 19
-2026-12-21 14:04:41 IST webhook: flushing 10 (queue had 19)
-2026-12-21 14:04:41 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 14:04:41 IST webhook flush failed, pending kept
-2026-12-21 14:04:41 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-21 14:06:38 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797831372
-2026-12-21 14:06:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-21 14:06:38 IST pending: added 0, queue 19
 2026-12-21 14:06:40 IST webhook: flushing 10 (queue had 19)
 2026-12-21 14:06:41 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +489,12 @@
 2026-12-21 15:49:18 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 15:49:18 IST webhook flush failed, pending kept
 2026-12-21 15:49:18 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 15:51:15 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1797837649
+2026-12-21 15:51:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 15:51:17 IST fit 0.0/10 'NGO Annual Report Design' matched=[]
+2026-12-21 15:51:18 IST fit 0.0/10 'Photo Editing Website and Marketing' matched=['website']
+2026-12-21 15:51:18 IST pending: added 0, queue 19
+2026-12-21 15:51:21 IST webhook: flushing 10 (queue had 19)
+2026-12-21 15:51:21 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 15:51:21 IST webhook flush failed, pending kept
+2026-12-21 15:51:21 IST scan done: 43 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NGO Annual Report Design=0.0, Photo Editing Website and Marketing=0.0
