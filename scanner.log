@@ -1,10 +1,3 @@
-2026-12-21 08:02:42 IST fit 0.0/10 'Mobile App Store Manager — Early-Stage Growth (iOS & Android)' matched=[]
-2026-12-21 08:02:42 IST pending: added 0, queue 17
-2026-12-21 08:02:44 IST webhook: flushing 10 (queue had 17)
-2026-12-21 08:02:44 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 08:02:44 IST webhook flush failed, pending kept
-2026-12-21 08:02:44 IST scan done: 58 fetched, 14 page-checked, 14 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create 50,000 Fictional IT Resumes=0.0, Confidential Personal Data Removal Consu=0.3, On-Site Verification at UiTM=0.0, Writing, Research, or Data Support=0.0, UK solicitor (SRA regulated): fixed-fee =2.4, Repair Video Audio Echo=0.0, B2B Lead Generation Campaign=0.0, Picture Ai Make up Maybelline=1.1, Promote California Wastewater Reporting =0.0, FMCG Marketplace and E-commerce Speciali=0.0, Drive Online Course Sales=0.0, Job Title: Sustainability Reporting Spec=1.9, Line Edit Indian Historical Novel=0.3, Mobile App Store Manager — Early-Stage G=0.0
-2026-12-21 08:04:18 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1797809633
 2026-12-21 08:04:18 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-21 08:04:19 IST fit 0.0/10 'Shopify Website & Digital Marketing – Australian Smart Toilet Brand' matched=['website']
 2026-12-21 08:04:19 IST pending: added 0, queue 17
@@ -498,3 +491,10 @@
 2026-12-21 09:56:39 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 09:56:39 IST webhook flush failed, pending kept
 2026-12-21 09:56:39 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 09:58:39 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797816491
+2026-12-21 09:58:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 09:58:39 IST pending: added 0, queue 17
+2026-12-21 09:58:42 IST webhook: flushing 10 (queue had 17)
+2026-12-21 09:58:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 09:58:42 IST webhook flush failed, pending kept
+2026-12-21 09:58:42 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
