@@ -1,11 +1,3 @@
-2026-12-21 19:55:21 IST fit 0.0/10 'Kannada Documentary Video Sample Edit' matched=[]
-2026-12-21 19:55:21 IST pending: added 0, queue 21
-2026-12-21 19:55:24 IST webhook: flushing 10 (queue had 21)
-2026-12-21 19:55:24 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 19:55:24 IST webhook flush failed, pending kept
-2026-12-21 19:55:24 IST scan done: 53 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Grow AIRBNB Bookings Globally=2.1, Add API Automation to LSPosed APK=2.1, Kannada Documentary Video Sample Edit=0.0
-2026-12-21 19:57:15 IST freelancer.in API: 22/22 queries ok, 54 unique projects since 1797852409
-2026-12-21 19:57:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-21 19:57:17 IST fit 3.5/10 'Distill a 3D body/hand/foot pose model to run at 30 fps on phones' matched=['machine learning', 'ai']
 2026-12-21 19:57:17 IST pending: added 0, queue 21
 2026-12-21 19:57:20 IST webhook: flushing 10 (queue had 21)
@@ -498,3 +490,11 @@
 2026-12-21 21:32:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-21 21:32:04 IST webhook flush failed, pending kept
 2026-12-21 21:32:04 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-21 21:34:02 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797858213
+2026-12-21 21:34:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-21 21:34:03 IST fit 7.8/10 'AI Indian Stock Screener Developer' matched=['rag', 'llm', 'python', 'machine learning', 'api', 'scraping', 'flask', 'react+ai', 'ai']
+2026-12-21 21:34:03 IST pending: added 1, queue 23
+2026-12-21 21:34:07 IST webhook: flushing 10 (queue had 23)
+2026-12-21 21:34:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-21 21:34:07 IST webhook flush failed, pending kept
+2026-12-21 21:34:07 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Indian Stock Screener Developer=7.8
