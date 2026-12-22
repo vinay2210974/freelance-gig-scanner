@@ -1,11 +1,3 @@
-2026-12-22 11:24:43 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-22 11:26:39 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1797908174
-2026-12-22 11:26:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 11:26:41 IST fit 1.7/10 'Test App on Foldable Devices - Only Apply if you have Real iphone Duo OR any Android Fold Phone' matched=['ai']
-2026-12-22 11:26:41 IST pending: added 0, queue 25
-2026-12-22 11:26:45 IST webhook: flushing 10 (queue had 25)
-2026-12-22 11:26:45 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 11:26:45 IST webhook flush failed, pending kept
 2026-12-22 11:26:45 IST scan done: 30 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test App on Foldable Devices - Only Appl=1.7
 2026-12-22 11:28:40 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797908294
 2026-12-22 11:28:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-22 12:50:42 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 12:50:42 IST webhook flush failed, pending kept
 2026-12-22 12:50:42 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 12:52:40 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1797913334
+2026-12-22 12:52:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 12:52:41 IST fit 0.0/10 'UX Review and Mobile App Redesign' matched=['website', 'ai']
+2026-12-22 12:52:41 IST pending: added 0, queue 24
+2026-12-22 12:52:45 IST webhook: flushing 10 (queue had 24)
+2026-12-22 12:52:45 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 12:52:45 IST webhook flush failed, pending kept
+2026-12-22 12:52:45 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UX Review and Mobile App Redesign=0.0
