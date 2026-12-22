@@ -1,10 +1,3 @@
-2026-12-22 19:33:04 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797937358
-2026-12-22 19:33:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 19:33:05 IST fit 0.0/10 'Elegant Professional Business Card Design -- 2' matched=[]
-2026-12-22 19:33:05 IST pending: added 0, queue 25
-2026-12-22 19:33:09 IST webhook: flushing 10 (queue had 25)
-2026-12-22 19:33:09 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 19:33:09 IST webhook flush failed, pending kept
 2026-12-22 19:33:09 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Elegant Professional Business Card Desig=0.0
 2026-12-22 19:35:04 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797937478
 2026-12-22 19:35:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-22 20:57:26 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 20:57:26 IST webhook flush failed, pending kept
 2026-12-22 20:57:26 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 20:59:25 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797942540
+2026-12-22 20:59:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 20:59:25 IST pending: added 0, queue 23
+2026-12-22 20:59:26 IST webhook: flushing 10 (queue had 23)
+2026-12-22 20:59:26 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 20:59:26 IST webhook flush failed, pending kept
+2026-12-22 20:59:26 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
