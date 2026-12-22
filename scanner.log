@@ -1,10 +1,3 @@
-2026-12-22 08:02:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 08:02:23 IST fit 0.0/10 'Virtual Assistant for Referral Outreach cold calling' matched=[]
-2026-12-22 08:02:25 IST fit 0.0/10 'Commission Sales for Contractor Websites -- 2' matched=['website']
-2026-12-22 08:02:26 IST fit 0.3/10 'Verified US Wealth Manager CFO Leads' matched=[]
-2026-12-22 08:02:28 IST fit 0.0/10 'Sales-Driven E-Commerce Partnership -- 2' matched=[]
-2026-12-22 08:02:30 IST fit 2.9/10 'Datadog Dashboard Setup' matched=['dashboard', 'api']
-2026-12-22 08:02:32 IST fit 0.0/10 'Verification Task in UK' matched=[]
 2026-12-22 08:02:34 IST fit 0.0/10 'Human-Written PhD CV' matched=['ai']
 2026-12-22 08:02:35 IST fit 0.0/10 'Female Lifestyle Model for Social Media' matched=['website']
 2026-12-22 08:02:37 IST fit 0.0/10 'Buffalo LinkStation NAS Setup -- 3' matched=['ai']
@@ -498,3 +491,10 @@
 2026-12-22 09:28:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 09:28:43 IST webhook flush failed, pending kept
 2026-12-22 09:28:43 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Training Partner based in North Ameri=1.6
+2026-12-22 09:30:39 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1797901213
+2026-12-22 09:30:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 09:30:39 IST pending: added 0, queue 24
+2026-12-22 09:30:42 IST webhook: flushing 10 (queue had 24)
+2026-12-22 09:30:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 09:30:42 IST webhook flush failed, pending kept
+2026-12-22 09:30:42 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
