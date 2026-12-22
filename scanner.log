@@ -1,10 +1,3 @@
-2026-12-22 08:02:46 IST fit 0.8/10 'Tamil Telugu Voice Recording Task' matched=[]
-2026-12-22 08:02:48 IST fit 0.0/10 'US & Canada Accounting Lead Database' matched=[]
-2026-12-22 08:02:50 IST fit 0.0/10 'Virtual Assistant for Referral Outreach Cold calls' matched=[]
-2026-12-22 08:02:52 IST fit 0.0/10 'Nigerian Mobile Banking App Review' matched=[]
-2026-12-22 08:02:54 IST fit 0.0/10 'Virtual Assistant for Referral Outreach -- 4' matched=[]
-2026-12-22 08:02:56 IST fit 0.0/10 'Mumbai FEMALE Sales and Customer Support Staff' matched=['whatsapp']
-2026-12-22 08:02:58 IST fit 0.0/10 'Test Travel App With Your Trip' matched=['ai']
 2026-12-22 08:02:59 IST fit 0.0/10 'Educational Certificate verification needed in Lima, Peru' matched=['website']
 2026-12-22 08:03:01 IST fit 2.1/10 'Hindi PWA Contractor Management Upgrade' matched=['web app', 'whatsapp']
 2026-12-22 08:03:03 IST fit 0.0/10 'Graduate Outreach and Business Development' matched=[]
@@ -498,3 +491,10 @@
 2026-12-22 09:32:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 09:32:43 IST webhook flush failed, pending kept
 2026-12-22 09:32:43 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 09:34:39 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797901453
+2026-12-22 09:34:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 09:34:39 IST pending: added 0, queue 24
+2026-12-22 09:34:43 IST webhook: flushing 10 (queue had 24)
+2026-12-22 09:34:43 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 09:34:43 IST webhook flush failed, pending kept
+2026-12-22 09:34:43 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
