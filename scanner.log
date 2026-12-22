@@ -1,12 +1,3 @@
-2026-12-22 19:23:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 19:23:05 IST fit 0.0/10 'Remote Job Application Assistant Needed' matched=[]
-2026-12-22 19:23:05 IST pending: added 0, queue 25
-2026-12-22 19:23:09 IST webhook: flushing 10 (queue had 25)
-2026-12-22 19:23:09 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 19:23:09 IST webhook flush failed, pending kept
-2026-12-22 19:23:09 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote Job Application Assistant Needed=0.0
-2026-12-22 19:25:04 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797936878
-2026-12-22 19:25:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-22 19:25:04 IST pending: added 0, queue 25
 2026-12-22 19:25:07 IST webhook: flushing 10 (queue had 25)
 2026-12-22 19:25:08 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +489,12 @@
 2026-12-22 20:47:26 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 20:47:26 IST webhook flush failed, pending kept
 2026-12-22 20:47:26 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 20:49:25 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1797941940
+2026-12-22 20:49:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 20:49:27 IST fit 1.2/10 'Licensed Auto Insurance Content Reviewer - US License Required' matched=['website']
+2026-12-22 20:49:29 IST fit 0.0/10 'Drive Test Engineers Needed: United Kingdom and Greece' matched=[]
+2026-12-22 20:49:29 IST pending: added 0, queue 23
+2026-12-22 20:49:30 IST webhook: flushing 10 (queue had 23)
+2026-12-22 20:49:30 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 20:49:30 IST webhook flush failed, pending kept
+2026-12-22 20:49:30 IST scan done: 58 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Licensed Auto Insurance Content Reviewer=1.2, Drive Test Engineers Needed: United King=0.0
