@@ -1,10 +1,3 @@
-2026-12-21 22:26:01 IST pending: added 0, queue 21
-2026-12-21 22:26:04 IST webhook: flushing 10 (queue had 21)
-2026-12-21 22:26:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-21 22:26:04 IST webhook flush failed, pending kept
-2026-12-21 22:26:04 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Smart Electrical/Civil Constructio=0.0
-2026-12-21 22:27:59 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797861453
-2026-12-21 22:27:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-21 22:28:01 IST fit 0.8/10 'Community Growth Intern' matched=['ai']
 2026-12-21 22:28:01 IST pending: added 0, queue 21
 2026-12-21 22:28:04 IST webhook: flushing 10 (queue had 21)
@@ -498,3 +491,10 @@
 2026-12-22 08:08:25 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 08:08:25 IST webhook flush failed, pending kept
 2026-12-22 08:08:25 IST scan done: 20 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 08:10:21 IST freelancer.in API: 22/22 queries ok, 19 unique projects since 1797896396
+2026-12-22 08:10:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 08:10:21 IST pending: added 0, queue 22
+2026-12-22 08:10:25 IST webhook: flushing 10 (queue had 22)
+2026-12-22 08:10:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 08:10:25 IST webhook flush failed, pending kept
+2026-12-22 08:10:25 IST scan done: 19 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
