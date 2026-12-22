@@ -1,10 +1,3 @@
-2026-12-22 15:03:06 IST pending: added 0, queue 24
-2026-12-22 15:03:09 IST webhook: flushing 10 (queue had 24)
-2026-12-22 15:03:09 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 15:03:09 IST webhook flush failed, pending kept
-2026-12-22 15:03:09 IST scan done: 50 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Revamp Resume for Product Management=1.1, UK solicitor to review a software licenc=0.2
-2026-12-22 15:05:03 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797921278
-2026-12-22 15:05:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-22 15:05:05 IST fit 1.7/10 'Interactive E-Card Store Integration' matched=['api integration', 'api', 'website']
 2026-12-22 15:05:05 IST pending: added 0, queue 24
 2026-12-22 15:05:09 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +491,10 @@
 2026-12-22 16:29:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 16:29:07 IST webhook flush failed, pending kept
 2026-12-22 16:29:07 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 16:31:03 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797926437
+2026-12-22 16:31:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 16:31:03 IST pending: added 0, queue 25
+2026-12-22 16:31:07 IST webhook: flushing 10 (queue had 25)
+2026-12-22 16:31:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 16:31:07 IST webhook flush failed, pending kept
+2026-12-22 16:31:07 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
