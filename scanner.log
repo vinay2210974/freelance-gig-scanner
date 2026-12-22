@@ -1,10 +1,3 @@
-2026-12-22 12:58:46 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Customer Retention Automation=7.8, Grow MixBite App Installs and Subscripti=1.2
-2026-12-22 13:00:40 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797913814
-2026-12-22 13:00:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 13:00:42 IST fit 0.8/10 'Superhero Animation Test Scene' matched=['ai']
-2026-12-22 13:00:42 IST pending: added 0, queue 25
-2026-12-22 13:00:46 IST webhook: flushing 10 (queue had 25)
-2026-12-22 13:00:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 13:00:46 IST webhook flush failed, pending kept
 2026-12-22 13:00:46 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Superhero Animation Test Scene=0.8
 2026-12-22 13:02:40 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1797913933
@@ -498,3 +491,10 @@
 2026-12-22 14:25:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 14:25:07 IST webhook flush failed, pending kept
 2026-12-22 14:25:07 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 14:27:03 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797918997
+2026-12-22 14:27:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 14:27:03 IST pending: added 0, queue 24
+2026-12-22 14:27:06 IST webhook: flushing 10 (queue had 24)
+2026-12-22 14:27:06 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 14:27:06 IST webhook flush failed, pending kept
+2026-12-22 14:27:06 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
