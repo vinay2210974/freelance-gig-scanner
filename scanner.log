@@ -1,11 +1,3 @@
-2026-12-22 20:43:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 20:43:27 IST fit 0.0/10 'Recruit North American Franchise Partners' matched=['website']
-2026-12-22 20:43:27 IST pending: added 0, queue 24
-2026-12-22 20:43:29 IST webhook: drop ai-chatbot/Create-Tools-Narrated-Video live bids 42 status active
-2026-12-22 20:43:29 IST webhook: flushing 10 (queue had 23)
-2026-12-22 20:43:29 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 20:43:29 IST webhook flush failed, pending kept
-2026-12-22 20:43:29 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit North American Franchise Partner=0.0
 2026-12-22 20:45:24 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797941700
 2026-12-22 20:45:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-22 20:45:24 IST pending: added 0, queue 23
@@ -498,3 +490,11 @@
 2026-12-22 22:09:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 22:09:27 IST webhook flush failed, pending kept
 2026-12-22 22:09:27 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-22 22:11:25 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1797946861
+2026-12-22 22:11:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 22:11:27 IST fit 0.7/10 'Article Writing Needed' matched=['website']
+2026-12-22 22:11:27 IST pending: added 0, queue 24
+2026-12-22 22:11:28 IST webhook: flushing 10 (queue had 24)
+2026-12-22 22:11:28 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 22:11:28 IST webhook flush failed, pending kept
+2026-12-22 22:11:28 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Article Writing Needed=0.7
