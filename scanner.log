@@ -1,11 +1,3 @@
-2026-12-22 08:14:24 IST webhook flush failed, pending kept
-2026-12-22 08:14:24 IST scan done: 16 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-22 08:16:21 IST freelancer.in API: 22/22 queries ok, 16 unique projects since 1797896755
-2026-12-22 08:16:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 08:16:21 IST pending: added 0, queue 22
-2026-12-22 08:16:24 IST webhook: flushing 10 (queue had 22)
-2026-12-22 08:16:25 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 08:16:25 IST webhook flush failed, pending kept
 2026-12-22 08:16:25 IST scan done: 16 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-22 08:18:22 IST freelancer.in API: 22/22 queries ok, 16 unique projects since 1797896876
 2026-12-22 08:18:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-22 09:48:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-22 09:48:46 IST webhook flush failed, pending kept
 2026-12-22 09:48:46 IST scan done: 21 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Legal Review for Writing Platform=0.8
+2026-12-22 09:50:39 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1797902412
+2026-12-22 09:50:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-22 09:50:40 IST fit 0.8/10 'Social Community App Development' matched=[]
+2026-12-22 09:50:40 IST pending: added 0, queue 24
+2026-12-22 09:50:44 IST webhook: flushing 10 (queue had 24)
+2026-12-22 09:50:45 IST webhook HTTP 401 (10 gig(s))
+2026-12-22 09:50:45 IST webhook flush failed, pending kept
+2026-12-22 09:50:45 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Community App Development=0.8
