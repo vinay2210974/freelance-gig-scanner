@@ -1,34 +1,3 @@
-2026-12-22 22:27:16 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:18 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:19 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:20 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:21 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:22 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:23 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947820
-2026-12-22 22:27:24 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797947820
-2026-12-22 22:27:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 22:27:24 IST pending: added 0, queue 25
-2026-12-22 22:27:26 IST webhook: flushing 10 (queue had 25)
-2026-12-22 22:27:26 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 22:27:26 IST webhook flush failed, pending kept
-2026-12-22 22:27:26 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-22 22:29:01 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:02 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:03 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:04 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:05 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:06 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:07 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:08 IST query 'data' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=data&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:09 IST query 'intelligence' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=intelligence&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:10 IST query 'workflow' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=workflow&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:11 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:12 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:13 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:15 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:16 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:17 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
-2026-12-22 22:29:18 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
 2026-12-22 22:29:19 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
 2026-12-22 22:29:20 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
 2026-12-22 22:29:21 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797947940
@@ -498,3 +467,34 @@
 2026-12-23 07:31:43 IST outside scan window (now 2026-12-23 07:31 IST), skipping
 2026-12-23 07:41:43 IST outside scan window (now 2026-12-23 07:41 IST), skipping
 2026-12-23 07:51:44 IST outside scan window (now 2026-12-23 07:51 IST), skipping
+2026-12-23 08:02:10 IST freelancer.in API: 22/22 queries ok, 67 unique projects since 1797962040
+2026-12-23 08:02:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 08:02:12 IST fit 4.8/10 'Senior .NET Python GKE Backend Engineer' matched=['python', 'api', 'django']
+2026-12-23 08:02:13 IST fit 0.0/10 'Road Bicycle Research & Durable Equipment Recommendations' matched=['ai']
+2026-12-23 08:02:15 IST fit 1.7/10 'Hand out flyers at CES 2027, Las Vegas Convention Center, 6–9 Jan (10 people)' matched=['ai']
+2026-12-23 08:02:17 IST fit 1.1/10 'Virtual Assistant – US AI Market Research' matched=['ai']
+2026-12-23 08:02:19 IST fit 0.0/10 'Drive Digital Product Sales Socially' matched=['website']
+2026-12-23 08:02:21 IST fit 4.7/10 'Emotion Analysis from Videos' matched=['python', 'machine learning', 'data science']
+2026-12-23 08:02:22 IST fit 0.0/10 'UK UGC Creator for Giveaways' matched=['website']
+2026-12-23 08:02:24 IST fit 0.3/10 'Construction-Ready Retail Revit BIM Model' matched=[]
+2026-12-23 08:02:26 IST fit 0.0/10 'Industrial MTO Market Research & Feasibility Survey – Pune, Maharashtra, India' matched=[]
+2026-12-23 08:02:28 IST fit 0.3/10 'Energetic Voice Actor Needed' matched=[]
+2026-12-23 08:02:29 IST fit 0.0/10 'UK iOS & Android App Testers' matched=[]
+2026-12-23 08:02:31 IST fit 0.0/10 'Two-Brand Social Media Setup Expert' matched=['website', 'whatsapp']
+2026-12-23 08:02:33 IST fit 0.8/10 'Remote Business Operations Partner' matched=['ai']
+2026-12-23 08:02:35 IST fit 0.9/10 'Collect Everyday Home Activity Videos' matched=['ai']
+2026-12-23 08:02:37 IST fit 0.0/10 'Anniversary Caricature Visual Story' matched=[]
+2026-12-23 08:02:38 IST fit 0.0/10 'Drive Organic B2B Leads India for School ERP software' matched=['website']
+2026-12-23 08:02:40 IST fit 0.0/10 'Commission Sales for Contractor Websites 2' matched=['website']
+2026-12-23 08:02:42 IST fit 0.0/10 'USA Recruiter-Candidate Agreement' matched=[]
+2026-12-23 08:02:44 IST fit 1.0/10 'Excel Automation and Reporting Specialist' matched=['dashboard', 'automation']
+2026-12-23 08:02:45 IST fit 2.4/10 'Native-level Tagalog listener — pronunciation check for short Bible films (second listener)' matched=['nlp', 'ai']
+2026-12-23 08:02:47 IST fit 0.2/10 'Native-level Thai listener — pronunciation check for short Bible films (second listener)' matched=['ai']
+2026-12-23 08:02:49 IST fit 0.0/10 'Real Estate Call Handling Assistant' matched=[]
+2026-12-23 08:02:49 IST pending: added 0, queue 24
+2026-12-23 08:02:51 IST webhook: drop app-designer/AuraSync-macOS-Music-Experience live bids 41 status active
+2026-12-23 08:02:53 IST webhook: drop social-media-management/Automate-Instagram-WhatsApp-Engagement live bids 44 status active
+2026-12-23 08:02:53 IST webhook: flushing 10 (queue had 22)
+2026-12-23 08:02:53 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 08:02:53 IST webhook flush failed, pending kept
+2026-12-23 08:02:53 IST scan done: 67 fetched, 22 page-checked, 22 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Senior .NET Python GKE Backend Engineer=4.8, Road Bicycle Research & Durable Equipmen=0.0, Hand out flyers at CES 2027, Las Vegas C=1.7, Virtual Assistant – US AI Market Researc=1.1, Drive Digital Product Sales Socially=0.0, Emotion Analysis from Videos=4.7, UK UGC Creator for Giveaways=0.0, Construction-Ready Retail Revit BIM Mode=0.3, Industrial MTO Market Research & Feasibi=0.0, Energetic Voice Actor Needed=0.3, UK iOS & Android App Testers=0.0, Two-Brand Social Media Setup Expert=0.0, Remote Business Operations Partner=0.8, Collect Everyday Home Activity Videos=0.9, Anniversary Caricature Visual Story=0.0, Drive Organic B2B Leads India for School=0.0, Commission Sales for Contractor Websites=0.0, USA Recruiter-Candidate Agreement=0.0, Excel Automation and Reporting Specialis=1.0, Native-level Tagalog listener — pronunci=2.4, Native-level Thai listener — pronunciati=0.2, Real Estate Call Handling Assistant=0.0
