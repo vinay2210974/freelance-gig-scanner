@@ -1,10 +1,3 @@
-2026-12-23 13:50:30 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 13:50:30 IST webhook flush failed, pending kept
-2026-12-23 13:50:30 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 13:52:27 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798003321
-2026-12-23 13:52:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 13:52:28 IST fit 1.7/10 'Remote HR and Talent Acquisition Specialist - Full-Time,' matched=['ai']
-2026-12-23 13:52:30 IST fit 0.0/10 'Check Android WhatsApp View-Once Recovery' matched=['whatsapp']
 2026-12-23 13:52:30 IST pending: added 0, queue 23
 2026-12-23 13:52:33 IST webhook: flushing 10 (queue had 23)
 2026-12-23 13:52:33 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-23 15:18:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 15:18:30 IST webhook flush failed, pending kept
 2026-12-23 15:18:30 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 15:20:27 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798008601
+2026-12-23 15:20:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 15:20:27 IST pending: added 0, queue 22
+2026-12-23 15:20:29 IST webhook: flushing 10 (queue had 22)
+2026-12-23 15:20:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 15:20:29 IST webhook flush failed, pending kept
+2026-12-23 15:20:29 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
