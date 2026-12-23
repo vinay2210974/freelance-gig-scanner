@@ -1,10 +1,3 @@
-2026-12-23 17:00:27 IST pending: added 0, queue 22
-2026-12-23 17:00:30 IST webhook: flushing 10 (queue had 22)
-2026-12-23 17:00:30 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 17:00:30 IST webhook flush failed, pending kept
-2026-12-23 17:00:30 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 17:02:26 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798014721
-2026-12-23 17:02:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 17:02:26 IST pending: added 0, queue 22
 2026-12-23 17:02:29 IST webhook: flushing 10 (queue had 22)
 2026-12-23 17:02:29 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-23 18:33:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 18:33:04 IST webhook flush failed, pending kept
 2026-12-23 18:33:04 IST scan done: 53 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote support partner | Stable second i=0.0, Bilingual Life Admin Virtual Assistant=0.0
+2026-12-23 18:35:00 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798020274
+2026-12-23 18:35:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 18:35:00 IST pending: added 0, queue 22
+2026-12-23 18:35:01 IST webhook: flushing 10 (queue had 22)
+2026-12-23 18:35:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 18:35:01 IST webhook flush failed, pending kept
+2026-12-23 18:35:01 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
