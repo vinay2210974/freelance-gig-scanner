@@ -1,11 +1,3 @@
-2026-12-23 20:35:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 20:35:03 IST webhook flush failed, pending kept
-2026-12-23 20:35:03 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Team leader with 10 real Android users t=1.7
-2026-12-23 20:36:58 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1798027594
-2026-12-23 20:36:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 20:36:58 IST pending: added 0, queue 25
-2026-12-23 20:37:00 IST webhook: flushing 10 (queue had 25)
-2026-12-23 20:37:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 20:37:00 IST webhook flush failed, pending kept
 2026-12-23 20:37:00 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 20:38:59 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1798027714
@@ -498,3 +490,11 @@
 2026-12-23 22:03:02 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 22:03:02 IST webhook flush failed, pending kept
 2026-12-23 22:03:02 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Looking for Training Partner for Long-Te=0.9
+2026-12-23 22:04:58 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798032874
+2026-12-23 22:04:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 22:05:00 IST fit 0.0/10 'Copy Contact Details to Sheets' matched=[]
+2026-12-23 22:05:00 IST pending: added 0, queue 24
+2026-12-23 22:05:03 IST webhook: flushing 10 (queue had 24)
+2026-12-23 22:05:03 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 22:05:03 IST webhook flush failed, pending kept
+2026-12-23 22:05:03 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Copy Contact Details to Sheets=0.0
