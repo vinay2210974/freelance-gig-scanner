@@ -1,11 +1,3 @@
-2026-12-23 16:50:29 IST webhook flush failed, pending kept
-2026-12-23 16:50:29 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 16:52:27 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798014121
-2026-12-23 16:52:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 16:52:27 IST pending: added 0, queue 22
-2026-12-23 16:52:29 IST webhook: flushing 10 (queue had 22)
-2026-12-23 16:52:30 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 16:52:30 IST webhook flush failed, pending kept
 2026-12-23 16:52:30 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 16:54:27 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798014242
 2026-12-23 16:54:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-23 18:24:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 18:24:32 IST webhook flush failed, pending kept
 2026-12-23 18:24:32 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 18:26:28 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798019763
+2026-12-23 18:26:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 18:26:30 IST fit 0.0/10 'Marketing & Lead Sourcing Assistant for an IT Agency (America-Based | Remote)' matched=[]
+2026-12-23 18:26:30 IST pending: added 0, queue 22
+2026-12-23 18:26:33 IST webhook: flushing 10 (queue had 22)
+2026-12-23 18:26:33 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 18:26:33 IST webhook flush failed, pending kept
+2026-12-23 18:26:33 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Marketing & Lead Sourcing Assistant for =0.0
