@@ -1,12 +1,3 @@
-2026-12-23 12:30:13 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 12:30:13 IST webhook flush failed, pending kept
-2026-12-23 12:30:13 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 12:32:09 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797998504
-2026-12-23 12:32:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 12:32:11 IST fit 5.3/10 'Build Jarvis AI Analytics Assistant' matched=['llm', 'python', 'dashboard', 'api', 'ai']
-2026-12-23 12:32:11 IST pending: added 1, queue 23
-2026-12-23 12:32:14 IST webhook: flushing 10 (queue had 23)
-2026-12-23 12:32:14 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 12:32:14 IST webhook flush failed, pending kept
 2026-12-23 12:32:14 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build Jarvis AI Analytics Assistant=5.3
 2026-12-23 12:34:09 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797998624
@@ -498,3 +489,12 @@
 2026-12-23 13:50:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 13:50:30 IST webhook flush failed, pending kept
 2026-12-23 13:50:30 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 13:52:27 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798003321
+2026-12-23 13:52:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 13:52:28 IST fit 1.7/10 'Remote HR and Talent Acquisition Specialist - Full-Time,' matched=['ai']
+2026-12-23 13:52:30 IST fit 0.0/10 'Check Android WhatsApp View-Once Recovery' matched=['whatsapp']
+2026-12-23 13:52:30 IST pending: added 0, queue 23
+2026-12-23 13:52:33 IST webhook: flushing 10 (queue had 23)
+2026-12-23 13:52:33 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 13:52:33 IST webhook flush failed, pending kept
+2026-12-23 13:52:33 IST scan done: 46 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote HR and Talent Acquisition Special=1.7, Check Android WhatsApp View-Once Recover=0.0
