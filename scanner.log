@@ -1,11 +1,3 @@
-2026-12-23 13:58:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 13:58:35 IST webhook flush failed, pending kept
-2026-12-23 13:58:35 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 14:00:27 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798003801
-2026-12-23 14:00:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 14:00:29 IST fit 7.7/10 'AI Body Measurement System Development' matched=['python', 'machine learning', 'api integration', 'api', 'ai']
-2026-12-23 14:00:29 IST pending: added 1, queue 24
-2026-12-23 14:00:31 IST webhook: flushing 10 (queue had 24)
 2026-12-23 14:00:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 14:00:32 IST webhook flush failed, pending kept
 2026-12-23 14:00:32 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Body Measurement System Development=7.7
@@ -498,3 +490,11 @@
 2026-12-23 15:26:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 15:26:32 IST webhook flush failed, pending kept
 2026-12-23 15:26:32 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Agency Resellers for Startup Software=0.0
+2026-12-23 15:28:27 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798009081
+2026-12-23 15:28:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 15:28:29 IST fit 1.2/10 'Simplify Illustrations and fully vectorise for Embroidery production (no automatic image trace)' matched=['ai']
+2026-12-23 15:28:29 IST pending: added 0, queue 22
+2026-12-23 15:28:31 IST webhook: flushing 10 (queue had 22)
+2026-12-23 15:28:31 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 15:28:31 IST webhook flush failed, pending kept
+2026-12-23 15:28:31 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Simplify Illustrations and fully vectori=1.2
