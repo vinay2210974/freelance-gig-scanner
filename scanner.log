@@ -1,12 +1,3 @@
-2026-12-23 08:52:04 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985303
-2026-12-23 08:52:05 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985303
-2026-12-23 08:52:07 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985303
-2026-12-23 08:52:08 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985303
-2026-12-23 08:52:09 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797985303
-2026-12-23 08:52:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 08:52:09 IST pending: added 0, queue 22
-2026-12-23 08:52:12 IST webhook: flushing 10 (queue had 22)
-2026-12-23 08:52:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 08:52:12 IST webhook flush failed, pending kept
 2026-12-23 08:52:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 08:53:43 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
@@ -498,3 +489,12 @@
 2026-12-23 10:00:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 10:00:12 IST webhook flush failed, pending kept
 2026-12-23 10:00:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 10:02:09 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1797989503
+2026-12-23 10:02:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 10:02:11 IST fit 4.4/10 'Strategic Partnerships on a Profit-Sharing Basis' matched=['python', 'dashboard', 'automation']
+2026-12-23 10:02:12 IST fit 0.9/10 'Tailor CVs for Remote IT Roles' matched=['ai']
+2026-12-23 10:02:12 IST pending: added 0, queue 22
+2026-12-23 10:02:16 IST webhook: flushing 10 (queue had 22)
+2026-12-23 10:02:16 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 10:02:16 IST webhook flush failed, pending kept
+2026-12-23 10:02:16 IST scan done: 31 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Strategic Partnerships on a Profit-Shari=4.4, Tailor CVs for Remote IT Roles=0.9
