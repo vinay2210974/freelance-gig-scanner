@@ -1,10 +1,3 @@
-2026-12-23 19:45:03 IST webhook: flushing 10 (queue had 26)
-2026-12-23 19:45:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 19:45:03 IST webhook flush failed, pending kept
-2026-12-23 19:45:03 IST scan done: 54 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Python Developer Needed for Web Workflow=8.2
-2026-12-23 19:46:58 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1798024594
-2026-12-23 19:46:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 19:47:00 IST fit 2.4/10 'Channex API Integration for Hotel Kiosk' matched=['api integration', 'api']
 2026-12-23 19:47:02 IST fit 0.8/10 'Excel Dataset Analysis and Insights' matched=[]
 2026-12-23 19:47:03 IST fit 0.3/10 'Handwritten Notes Display Feature' matched=[]
 2026-12-23 19:47:05 IST fit 1.2/10 'Off-Page SEO, Singapore Backlinks, Local Citations & Digital PR' matched=['website', 'ai']
@@ -498,3 +491,10 @@
 2026-12-23 21:07:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 21:07:01 IST webhook flush failed, pending kept
 2026-12-23 21:07:01 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 21:08:59 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798029515
+2026-12-23 21:08:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 21:08:59 IST pending: added 0, queue 24
+2026-12-23 21:09:01 IST webhook: flushing 10 (queue had 24)
+2026-12-23 21:09:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 21:09:01 IST webhook flush failed, pending kept
+2026-12-23 21:09:01 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
