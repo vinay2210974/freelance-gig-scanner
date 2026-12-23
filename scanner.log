@@ -1,10 +1,3 @@
-2026-12-23 19:47:02 IST fit 0.8/10 'Excel Dataset Analysis and Insights' matched=[]
-2026-12-23 19:47:03 IST fit 0.3/10 'Handwritten Notes Display Feature' matched=[]
-2026-12-23 19:47:05 IST fit 1.2/10 'Off-Page SEO, Singapore Backlinks, Local Citations & Digital PR' matched=['website', 'ai']
-2026-12-23 19:47:06 IST fit 0.6/10 'US Android tester for a quick Facebook in-app browser check' matched=['website', 'prompt engineering']
-2026-12-23 19:47:06 IST pending: added 0, queue 26
-2026-12-23 19:47:08 IST webhook: drop api-developmet/Python-Developer-Needed-for-Web live bids 46 status active
-2026-12-23 19:47:08 IST webhook: flushing 10 (queue had 25)
 2026-12-23 19:47:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 19:47:08 IST webhook flush failed, pending kept
 2026-12-23 19:47:08 IST scan done: 60 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Channex API Integration for Hotel Kiosk=2.4, Excel Dataset Analysis and Insights=0.8, Handwritten Notes Display Feature=0.3, Off-Page SEO, Singapore Backlinks, Local=1.2, US Android tester for a quick Facebook i=0.6
@@ -498,3 +491,10 @@
 2026-12-23 21:09:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 21:09:01 IST webhook flush failed, pending kept
 2026-12-23 21:09:01 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 21:10:59 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1798029635
+2026-12-23 21:10:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 21:10:59 IST pending: added 0, queue 24
+2026-12-23 21:11:01 IST webhook: flushing 10 (queue had 24)
+2026-12-23 21:11:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 21:11:01 IST webhook flush failed, pending kept
+2026-12-23 21:11:01 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
