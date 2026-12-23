@@ -1,11 +1,3 @@
-2026-12-23 08:56:07 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985543
-2026-12-23 08:56:08 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797985543
-2026-12-23 08:56:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 08:56:08 IST pending: added 0, queue 22
-2026-12-23 08:56:12 IST webhook: flushing 10 (queue had 22)
-2026-12-23 08:56:12 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 08:56:12 IST webhook flush failed, pending kept
-2026-12-23 08:56:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 08:57:44 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985664
 2026-12-23 08:57:45 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985664
 2026-12-23 08:57:46 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985664
@@ -498,3 +490,11 @@
 2026-12-23 10:16:14 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 10:16:14 IST webhook flush failed, pending kept
 2026-12-23 10:16:14 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hand-Drawn Bagru Dabu Textile Designs=1.3
+2026-12-23 10:18:09 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1797990463
+2026-12-23 10:18:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 10:18:10 IST fit 3.2/10 'Online Store Content and Design Ideas' matched=['gpt', 'website', 'ai']
+2026-12-23 10:18:10 IST pending: added 0, queue 22
+2026-12-23 10:18:13 IST webhook: flushing 10 (queue had 22)
+2026-12-23 10:18:14 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 10:18:14 IST webhook flush failed, pending kept
+2026-12-23 10:18:14 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Online Store Content and Design Ideas=3.2
