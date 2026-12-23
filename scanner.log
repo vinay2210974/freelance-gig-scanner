@@ -1,11 +1,3 @@
-2026-12-23 15:54:34 IST webhook flush failed, pending kept
-2026-12-23 15:54:34 IST scan done: 42 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Interactive Kintsugi 404 Error Page=0.0, $315 VIDEO CHALLENGE - BETTER LOVER=0.8
-2026-12-23 15:56:28 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798010762
-2026-12-23 15:56:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 15:56:29 IST fit 0.0/10 'Recover Hacked Instagram Account' matched=[]
-2026-12-23 15:56:29 IST pending: added 0, queue 22
-2026-12-23 15:56:33 IST webhook: flushing 10 (queue had 22)
-2026-12-23 15:56:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 15:56:33 IST webhook flush failed, pending kept
 2026-12-23 15:56:33 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recover Hacked Instagram Account=0.0
 2026-12-23 15:58:27 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798010881
@@ -498,3 +490,11 @@
 2026-12-23 17:28:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 17:28:33 IST webhook flush failed, pending kept
 2026-12-23 17:28:33 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UK-qualified lawyer to review a software=0.2
+2026-12-23 17:30:28 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798016402
+2026-12-23 17:30:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 17:30:29 IST fit 2.1/10 'Missing Bids After Payment' matched=['api', 'website']
+2026-12-23 17:30:29 IST pending: added 0, queue 22
+2026-12-23 17:30:32 IST webhook: flushing 10 (queue had 22)
+2026-12-23 17:30:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 17:30:32 IST webhook flush failed, pending kept
+2026-12-23 17:30:32 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Missing Bids After Payment=2.1
