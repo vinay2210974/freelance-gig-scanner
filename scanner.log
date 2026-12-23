@@ -1,10 +1,3 @@
-2026-12-23 12:40:13 IST webhook flush failed, pending kept
-2026-12-23 12:40:13 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 12:42:09 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1797999104
-2026-12-23 12:42:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 12:42:09 IST pending: added 0, queue 23
-2026-12-23 12:42:12 IST webhook: flushing 10 (queue had 23)
-2026-12-23 12:42:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 12:42:12 IST webhook flush failed, pending kept
 2026-12-23 12:42:12 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 12:44:09 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797999224
@@ -498,3 +491,10 @@
 2026-12-23 14:00:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 14:00:32 IST webhook flush failed, pending kept
 2026-12-23 14:00:32 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Body Measurement System Development=7.7
+2026-12-23 14:02:27 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798003922
+2026-12-23 14:02:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 14:02:27 IST pending: added 0, queue 24
+2026-12-23 14:02:30 IST webhook: flushing 10 (queue had 24)
+2026-12-23 14:02:31 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 14:02:31 IST webhook flush failed, pending kept
+2026-12-23 14:02:31 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
