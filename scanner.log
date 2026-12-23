@@ -1,11 +1,3 @@
-2026-12-23 19:26:50 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:51 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:52 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:53 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:54 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:55 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:56 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
-2026-12-23 19:26:57 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798023395
 2026-12-23 19:26:58 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798023395
 2026-12-23 19:26:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 19:26:58 IST pending: added 0, queue 25
@@ -498,3 +490,11 @@
 2026-12-23 20:33:05 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 20:33:05 IST webhook flush failed, pending kept
 2026-12-23 20:33:05 IST scan done: 61 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: T-Shirt Print Text and Excel Entry gungu=0.0, Clickable Customer App Wireframes=0.1, Australian narrator wanted for a YouTube=0.0
+2026-12-23 20:34:59 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798027474
+2026-12-23 20:34:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 20:35:01 IST fit 1.7/10 'Team leader with 10 real Android users to test 40 apps for 14 days' matched=['website', 'automation']
+2026-12-23 20:35:01 IST pending: added 0, queue 25
+2026-12-23 20:35:03 IST webhook: flushing 10 (queue had 25)
+2026-12-23 20:35:03 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 20:35:03 IST webhook flush failed, pending kept
+2026-12-23 20:35:03 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Team leader with 10 real Android users t=1.7
