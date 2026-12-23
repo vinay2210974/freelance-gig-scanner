@@ -1,32 +1,3 @@
-2026-12-22 22:57:28 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 22:57:28 IST webhook flush failed, pending kept
-2026-12-22 22:57:28 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Virtual Assistant for Daily Support=0.0
-2026-12-22 22:59:25 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1797949741
-2026-12-22 22:59:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 22:59:25 IST pending: added 0, queue 25
-2026-12-22 22:59:27 IST webhook: flushing 10 (queue had 25)
-2026-12-22 22:59:27 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 22:59:27 IST webhook flush failed, pending kept
-2026-12-22 22:59:27 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-22 23:01:24 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797949860
-2026-12-22 23:01:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 23:01:26 IST fit 2.0/10 'Existing Game Projects, 3D Assets and Levels Wanted for AI Training Licence' matched=['ai']
-2026-12-22 23:01:28 IST fit 2.0/10 'Existing Finance Datasets Wanted for AI Training Licence' matched=['ai']
-2026-12-22 23:01:30 IST fit 0.3/10 'Custom Excel Sales Invoice Template' matched=[]
-2026-12-22 23:01:32 IST fit 0.8/10 'Fix Microsoft 365 2FA Issues' matched=[]
-2026-12-22 23:01:32 IST pending: added 0, queue 25
-2026-12-22 23:01:34 IST webhook: flushing 10 (queue had 25)
-2026-12-22 23:01:34 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 23:01:34 IST webhook flush failed, pending kept
-2026-12-22 23:01:34 IST scan done: 53 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Existing Game Projects, 3D Assets and Le=2.0, Existing Finance Datasets Wanted for AI =2.0, Custom Excel Sales Invoice Template=0.3, Fix Microsoft 365 2FA Issues=0.8
-2026-12-22 23:03:24 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1797949980
-2026-12-22 23:03:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-22 23:03:26 IST fit 0.0/10 'Premium Matcha Content Package' matched=[]
-2026-12-22 23:03:26 IST pending: added 0, queue 25
-2026-12-22 23:03:28 IST webhook: flushing 10 (queue had 25)
-2026-12-22 23:03:28 IST webhook HTTP 401 (10 gig(s))
-2026-12-22 23:03:28 IST webhook flush failed, pending kept
-2026-12-22 23:03:28 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Matcha Content Package=0.0
 2026-12-22 23:05:26 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1797950101
 2026-12-22 23:05:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-22 23:05:26 IST pending: added 0, queue 25
@@ -498,3 +469,32 @@
 2026-12-23 08:52:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 08:52:12 IST webhook flush failed, pending kept
 2026-12-23 08:52:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 08:53:43 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:44 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:46 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:47 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:48 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:49 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:50 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:51 IST query 'data' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=data&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:53 IST query 'intelligence' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=intelligence&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:54 IST query 'workflow' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=workflow&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:55 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:56 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:57 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:58 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:53:59 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:01 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:02 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:03 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:04 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:05 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:06 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:08 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1797985423
+2026-12-23 08:54:09 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1797985423
+2026-12-23 08:54:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 08:54:09 IST pending: added 0, queue 22
+2026-12-23 08:54:12 IST webhook: flushing 10 (queue had 22)
+2026-12-23 08:54:12 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 08:54:12 IST webhook flush failed, pending kept
+2026-12-23 08:54:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
