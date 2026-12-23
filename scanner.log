@@ -1,10 +1,3 @@
-2026-12-23 14:50:29 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 14:52:27 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798006921
-2026-12-23 14:52:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 14:52:29 IST fit 0.8/10 'Offline Image-to-Editable Visio Converter' matched=['python']
-2026-12-23 14:52:29 IST pending: added 0, queue 24
-2026-12-23 14:52:32 IST webhook: drop computer-vision/Body-Measurement-System-Development live bids 42 status active
-2026-12-23 14:52:32 IST webhook: flushing 10 (queue had 23)
 2026-12-23 14:52:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 14:52:32 IST webhook flush failed, pending kept
 2026-12-23 14:52:32 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Offline Image-to-Editable Visio Converte=0.8
@@ -498,3 +491,10 @@
 2026-12-23 16:24:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 16:24:33 IST webhook flush failed, pending kept
 2026-12-23 16:24:33 IST scan done: 41 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Travel/Tour/Trek Social Media Designer N=1.3, Convert PDF Tables to Excel=0.0
+2026-12-23 16:26:27 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798012561
+2026-12-23 16:26:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 16:26:27 IST pending: added 0, queue 22
+2026-12-23 16:26:30 IST webhook: flushing 10 (queue had 22)
+2026-12-23 16:26:30 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 16:26:30 IST webhook flush failed, pending kept
+2026-12-23 16:26:30 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
