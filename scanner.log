@@ -1,11 +1,3 @@
-2026-12-23 11:34:10 IST fit 0.0/10 'Hindi Wellness Demo Lead Outreach' matched=['whatsapp']
-2026-12-23 11:34:10 IST pending: added 0, queue 22
-2026-12-23 11:34:13 IST webhook: flushing 10 (queue had 22)
-2026-12-23 11:34:14 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 11:34:14 IST webhook flush failed, pending kept
-2026-12-23 11:34:14 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hindi Wellness Demo Lead Outreach=0.0
-2026-12-23 11:36:10 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1797995144
-2026-12-23 11:36:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 11:36:10 IST pending: added 0, queue 22
 2026-12-23 11:36:13 IST webhook: flushing 10 (queue had 22)
 2026-12-23 11:36:13 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2026-12-23 12:56:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 12:56:30 IST webhook flush failed, pending kept
 2026-12-23 12:56:30 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 12:58:28 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798000082
+2026-12-23 12:58:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 12:58:29 IST fit 3.8/10 'Find Remote Data and AI Roles' matched=['data science', 'ai']
+2026-12-23 12:58:29 IST pending: added 0, queue 22
+2026-12-23 12:58:32 IST webhook: flushing 10 (queue had 22)
+2026-12-23 12:58:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 12:58:32 IST webhook flush failed, pending kept
+2026-12-23 12:58:32 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Find Remote Data and AI Roles=3.8
