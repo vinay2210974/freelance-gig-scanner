@@ -1,12 +1,3 @@
-2026-12-23 13:00:30 IST webhook: flushing 10 (queue had 22)
-2026-12-23 13:00:30 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 13:00:30 IST webhook flush failed, pending kept
-2026-12-23 13:00:30 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 13:02:27 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798000322
-2026-12-23 13:02:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 13:02:27 IST pending: added 0, queue 22
-2026-12-23 13:02:30 IST webhook: flushing 10 (queue had 22)
-2026-12-23 13:02:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 13:02:30 IST webhook flush failed, pending kept
 2026-12-23 13:02:30 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 13:04:27 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798000441
@@ -498,3 +489,12 @@
 2026-12-23 14:32:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 14:32:30 IST webhook flush failed, pending kept
 2026-12-23 14:32:30 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 14:34:27 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798005841
+2026-12-23 14:34:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 14:34:28 IST fit 0.0/10 'Job Search Outreach Assistant Needed' matched=[]
+2026-12-23 14:34:30 IST fit 0.3/10 'Healthy Meal Planning App Development' matched=[]
+2026-12-23 14:34:30 IST pending: added 0, queue 24
+2026-12-23 14:34:33 IST webhook: flushing 10 (queue had 24)
+2026-12-23 14:34:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 14:34:34 IST webhook flush failed, pending kept
+2026-12-23 14:34:34 IST scan done: 44 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Job Search Outreach Assistant Needed=0.0, Healthy Meal Planning App Development=0.3
