@@ -1,11 +1,3 @@
-2026-12-23 13:52:30 IST pending: added 0, queue 23
-2026-12-23 13:52:33 IST webhook: flushing 10 (queue had 23)
-2026-12-23 13:52:33 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 13:52:33 IST webhook flush failed, pending kept
-2026-12-23 13:52:33 IST scan done: 46 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Remote HR and Talent Acquisition Special=1.7, Check Android WhatsApp View-Once Recover=0.0
-2026-12-23 13:54:27 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798003441
-2026-12-23 13:54:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 13:54:27 IST pending: added 0, queue 23
 2026-12-23 13:54:30 IST webhook: flushing 10 (queue had 23)
 2026-12-23 13:54:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 13:54:30 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-23 15:20:29 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 15:20:29 IST webhook flush failed, pending kept
 2026-12-23 15:20:29 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 15:22:27 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798008721
+2026-12-23 15:22:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 15:22:28 IST fit 1.3/10 'Premium Product Package Design Set' matched=['ai']
+2026-12-23 15:22:28 IST pending: added 0, queue 22
+2026-12-23 15:22:31 IST webhook: flushing 10 (queue had 22)
+2026-12-23 15:22:31 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 15:22:31 IST webhook flush failed, pending kept
+2026-12-23 15:22:31 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Product Package Design Set=1.3
