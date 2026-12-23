@@ -1,10 +1,3 @@
-2026-12-23 08:02:42 IST fit 0.0/10 'USA Recruiter-Candidate Agreement' matched=[]
-2026-12-23 08:02:44 IST fit 1.0/10 'Excel Automation and Reporting Specialist' matched=['dashboard', 'automation']
-2026-12-23 08:02:45 IST fit 2.4/10 'Native-level Tagalog listener — pronunciation check for short Bible films (second listener)' matched=['nlp', 'ai']
-2026-12-23 08:02:47 IST fit 0.2/10 'Native-level Thai listener — pronunciation check for short Bible films (second listener)' matched=['ai']
-2026-12-23 08:02:49 IST fit 0.0/10 'Real Estate Call Handling Assistant' matched=[]
-2026-12-23 08:02:49 IST pending: added 0, queue 24
-2026-12-23 08:02:51 IST webhook: drop app-designer/AuraSync-macOS-Music-Experience live bids 41 status active
 2026-12-23 08:02:53 IST webhook: drop social-media-management/Automate-Instagram-WhatsApp-Engagement live bids 44 status active
 2026-12-23 08:02:53 IST webhook: flushing 10 (queue had 22)
 2026-12-23 08:02:53 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-23 09:34:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 09:34:13 IST webhook flush failed, pending kept
 2026-12-23 09:34:13 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 09:36:09 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797987943
+2026-12-23 09:36:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 09:36:09 IST pending: added 0, queue 22
+2026-12-23 09:36:12 IST webhook: flushing 10 (queue had 22)
+2026-12-23 09:36:12 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 09:36:12 IST webhook flush failed, pending kept
+2026-12-23 09:36:12 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
