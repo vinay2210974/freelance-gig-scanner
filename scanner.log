@@ -1,12 +1,3 @@
-2026-12-23 21:24:53 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798030475
-2026-12-23 21:24:54 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798030475
-2026-12-23 21:24:55 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798030475
-2026-12-23 21:24:56 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798030475
-2026-12-23 21:24:57 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798030475
-2026-12-23 21:24:58 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798030475
-2026-12-23 21:24:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 21:24:58 IST pending: added 0, queue 24
-2026-12-23 21:25:00 IST webhook: flushing 10 (queue had 24)
 2026-12-23 21:25:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 21:25:00 IST webhook flush failed, pending kept
 2026-12-23 21:25:00 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +489,12 @@
 2026-12-23 22:33:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 22:33:03 IST webhook flush failed, pending kept
 2026-12-23 22:33:03 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Development Lead Referral Partne=0.0
+2026-12-23 22:34:59 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798034674
+2026-12-23 22:34:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 22:35:00 IST fit 0.0/10 'Freelance Client Acquisition Partnership' matched=['website']
+2026-12-23 22:35:02 IST fit 0.0/10 'Entry Level Article Writing and Blog Writing task' matched=['website']
+2026-12-23 22:35:02 IST pending: added 0, queue 23
+2026-12-23 22:35:04 IST webhook: flushing 10 (queue had 23)
+2026-12-23 22:35:04 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 22:35:04 IST webhook flush failed, pending kept
+2026-12-23 22:35:04 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Freelance Client Acquisition Partnership=0.0, Entry Level Article Writing and Blog Wri=0.0
