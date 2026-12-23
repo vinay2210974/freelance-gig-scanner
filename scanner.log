@@ -1,11 +1,3 @@
-2026-12-23 17:02:26 IST pending: added 0, queue 22
-2026-12-23 17:02:29 IST webhook: flushing 10 (queue had 22)
-2026-12-23 17:02:29 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 17:02:29 IST webhook flush failed, pending kept
-2026-12-23 17:02:29 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 17:04:27 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798014842
-2026-12-23 17:04:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 17:04:29 IST fit 1.4/10 'Service Selling Web App Development' matched=['web app', 'website']
 2026-12-23 17:04:29 IST pending: added 0, queue 22
 2026-12-23 17:04:31 IST webhook: flushing 10 (queue had 22)
 2026-12-23 17:04:31 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2026-12-23 18:35:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 18:35:01 IST webhook flush failed, pending kept
 2026-12-23 18:35:01 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 18:36:59 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798020394
+2026-12-23 18:36:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 18:37:00 IST fit 0.0/10 'Persuasive Product Description Writing' matched=['website']
+2026-12-23 18:37:00 IST pending: added 0, queue 22
+2026-12-23 18:37:02 IST webhook: flushing 10 (queue had 22)
+2026-12-23 18:37:02 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 18:37:02 IST webhook flush failed, pending kept
+2026-12-23 18:37:02 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Persuasive Product Description Writing=0.0
