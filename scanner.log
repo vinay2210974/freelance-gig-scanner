@@ -1,11 +1,3 @@
-2026-12-23 03:51:21 IST outside scan window (now 2026-12-23 03:51 IST), skipping
-2026-12-23 04:01:21 IST outside scan window (now 2026-12-23 04:01 IST), skipping
-2026-12-23 04:11:22 IST outside scan window (now 2026-12-23 04:11 IST), skipping
-2026-12-23 04:21:21 IST outside scan window (now 2026-12-23 04:21 IST), skipping
-2026-12-23 04:31:22 IST outside scan window (now 2026-12-23 04:31 IST), skipping
-2026-12-23 04:41:22 IST outside scan window (now 2026-12-23 04:41 IST), skipping
-2026-12-23 04:51:21 IST outside scan window (now 2026-12-23 04:51 IST), skipping
-2026-12-23 05:01:21 IST outside scan window (now 2026-12-23 05:01 IST), skipping
 2026-12-23 05:11:21 IST outside scan window (now 2026-12-23 05:11 IST), skipping
 2026-12-23 05:21:21 IST outside scan window (now 2026-12-23 05:21 IST), skipping
 2026-12-23 05:31:22 IST outside scan window (now 2026-12-23 05:31 IST), skipping
@@ -498,3 +490,11 @@
 2026-12-23 09:22:14 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 09:22:14 IST webhook flush failed, pending kept
 2026-12-23 09:22:14 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: URGENT: Male Indian English voice (20s),=0.0
+2026-12-23 09:24:09 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1797987223
+2026-12-23 09:24:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 09:24:11 IST fit 0.0/10 'Affordable Rugged 5G Smartphone Research & Performance Comparison' matched=['ai']
+2026-12-23 09:24:11 IST pending: added 0, queue 22
+2026-12-23 09:24:14 IST webhook: flushing 10 (queue had 22)
+2026-12-23 09:24:14 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 09:24:14 IST webhook flush failed, pending kept
+2026-12-23 09:24:14 IST scan done: 27 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affordable Rugged 5G Smartphone Research=0.0
