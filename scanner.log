@@ -1,12 +1,3 @@
-2026-12-23 11:28:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 11:28:11 IST fit 0.0/10 'FREELANCER FROM AUSTRALIA ONLY - Australian .au Web Site Build' matched=['website']
-2026-12-23 11:28:11 IST pending: added 0, queue 22
-2026-12-23 11:28:14 IST webhook: flushing 10 (queue had 22)
-2026-12-23 11:28:15 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 11:28:15 IST webhook flush failed, pending kept
-2026-12-23 11:28:15 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: FREELANCER FROM AUSTRALIA ONLY - Austral=0.0
-2026-12-23 11:30:09 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797994784
-2026-12-23 11:30:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 11:30:11 IST fit 2.0/10 'Prepare and License Your Existing Finance Dataset for AI Training' matched=['ai']
 2026-12-23 11:30:11 IST pending: added 0, queue 22
 2026-12-23 11:30:14 IST webhook: flushing 10 (queue had 22)
@@ -498,3 +489,12 @@
 2026-12-23 12:50:12 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 12:50:12 IST webhook flush failed, pending kept
 2026-12-23 12:50:12 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 12:52:27 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1797999722
+2026-12-23 12:52:27 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 12:52:29 IST fit 7.8/10 'Build AI-Powered SaaS Sales Engine' matched=['rag', 'llm', 'langgraph', 'ai agent', 'n8n', 'python', 'automation workflow', 'ai lead gen', 'api integration', 'api', 'website', 'automation', 'ai', 'whatsapp', 'prompt engineering']
+2026-12-23 12:52:31 IST fit 0.0/10 'Affordable Rugged 5G Smartphone Research & Performance Comparison -- 2' matched=['ai']
+2026-12-23 12:52:31 IST pending: added 1, queue 23
+2026-12-23 12:52:35 IST webhook: flushing 10 (queue had 23)
+2026-12-23 12:52:35 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 12:52:35 IST webhook flush failed, pending kept
+2026-12-23 12:52:35 IST scan done: 48 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build AI-Powered SaaS Sales Engine=7.8, Affordable Rugged 5G Smartphone Research=0.0
