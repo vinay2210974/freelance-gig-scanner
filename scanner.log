@@ -1,10 +1,3 @@
-2026-12-23 21:33:01 IST webhook flush failed, pending kept
-2026-12-23 21:33:01 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 21:34:59 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798031074
-2026-12-23 21:34:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 21:35:00 IST fit 0.0/10 'Copy Data Into Excel Sheet' matched=[]
-2026-12-23 21:35:00 IST pending: added 0, queue 24
-2026-12-23 21:35:03 IST webhook: flushing 10 (queue had 24)
 2026-12-23 21:35:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 21:35:03 IST webhook flush failed, pending kept
 2026-12-23 21:35:03 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Copy Data Into Excel Sheet=0.0
@@ -498,3 +491,10 @@
 2026-12-23 23:01:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 23:01:01 IST webhook flush failed, pending kept
 2026-12-23 23:01:01 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-23 23:02:59 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798036355
+2026-12-23 23:02:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 23:02:59 IST pending: added 0, queue 23
+2026-12-23 23:03:01 IST webhook: flushing 10 (queue had 23)
+2026-12-23 23:03:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 23:03:01 IST webhook flush failed, pending kept
+2026-12-23 23:03:01 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
