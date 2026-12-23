@@ -1,10 +1,3 @@
-2026-12-23 19:37:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 19:37:03 IST webhook flush failed, pending kept
-2026-12-23 19:37:03 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Legal AI Authority Strategy=0.1
-2026-12-23 19:38:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798024115
-2026-12-23 19:38:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 19:38:59 IST pending: added 0, queue 25
-2026-12-23 19:39:01 IST webhook: flushing 10 (queue had 25)
 2026-12-23 19:39:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 19:39:01 IST webhook flush failed, pending kept
 2026-12-23 19:39:01 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-12-23 20:59:02 IST webhook HTTP 401 (10 gig(s))
 2026-12-23 20:59:02 IST webhook flush failed, pending kept
 2026-12-23 20:59:02 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: MS Word Personalized Email Mail Merge=0.2
+2026-12-23 21:00:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798029034
+2026-12-23 21:00:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-23 21:00:59 IST pending: added 0, queue 24
+2026-12-23 21:01:01 IST webhook: flushing 10 (queue had 24)
+2026-12-23 21:01:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-23 21:01:01 IST webhook flush failed, pending kept
+2026-12-23 21:01:01 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
