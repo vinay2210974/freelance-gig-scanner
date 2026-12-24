@@ -1,11 +1,3 @@
-2026-12-24 08:13:42 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798069396
-2026-12-24 08:13:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 08:13:42 IST pending: added 0, queue 24
-2026-12-24 08:13:46 IST webhook: flushing 10 (queue had 24)
-2026-12-24 08:13:46 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 08:13:46 IST webhook flush failed, pending kept
-2026-12-24 08:13:46 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 08:15:42 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798069516
 2026-12-24 08:15:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 08:15:42 IST pending: added 0, queue 24
 2026-12-24 08:15:45 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +490,11 @@
 2026-12-24 09:39:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 09:39:47 IST webhook flush failed, pending kept
 2026-12-24 09:39:47 IST scan done: 35 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Copy Website Text to Excel=0.2
+2026-12-24 09:41:42 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798074676
+2026-12-24 09:41:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 09:41:43 IST fit 0.0/10 'Generate Custom Web App Leads' matched=['web app']
+2026-12-24 09:41:43 IST pending: added 0, queue 23
+2026-12-24 09:41:47 IST webhook: flushing 10 (queue had 23)
+2026-12-24 09:41:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 09:41:47 IST webhook flush failed, pending kept
+2026-12-24 09:41:47 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Generate Custom Web App Leads=0.0
