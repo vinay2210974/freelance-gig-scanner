@@ -1,10 +1,3 @@
-2026-12-24 17:34:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 17:34:22 IST pending: added 0, queue 24
-2026-12-24 17:34:25 IST webhook: flushing 10 (queue had 24)
-2026-12-24 17:34:25 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 17:34:25 IST webhook flush failed, pending kept
-2026-12-24 17:34:25 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 17:36:22 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798103156
 2026-12-24 17:36:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 17:36:24 IST fit 1.6/10 'Google Sheets Social Post Drafting' matched=['api']
 2026-12-24 17:36:24 IST pending: added 0, queue 24
@@ -498,3 +491,10 @@
 2026-12-24 19:02:25 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 19:02:25 IST webhook flush failed, pending kept
 2026-12-24 19:02:25 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 19:04:22 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798108436
+2026-12-24 19:04:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 19:04:22 IST pending: added 0, queue 24
+2026-12-24 19:04:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 19:04:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 19:04:25 IST webhook flush failed, pending kept
+2026-12-24 19:04:25 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
