@@ -1,10 +1,3 @@
-2026-12-24 18:14:16 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798105437
-2026-12-24 18:14:17 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798105437
-2026-12-24 18:14:18 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798105437
-2026-12-24 18:14:20 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798105437
-2026-12-24 18:14:21 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798105437
-2026-12-24 18:14:22 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798105437
-2026-12-24 18:14:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 18:14:22 IST pending: added 0, queue 24
 2026-12-24 18:14:25 IST webhook: flushing 10 (queue had 24)
 2026-12-24 18:14:25 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-24 19:22:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 19:22:27 IST webhook flush failed, pending kept
 2026-12-24 19:22:27 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Email Creation and Inbox Management=0.0
+2026-12-24 19:24:22 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798109636
+2026-12-24 19:24:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 19:24:22 IST pending: added 0, queue 24
+2026-12-24 19:24:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 19:24:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 19:24:25 IST webhook flush failed, pending kept
+2026-12-24 19:24:25 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
