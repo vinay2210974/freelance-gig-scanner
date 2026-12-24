@@ -1,10 +1,3 @@
-2026-12-24 16:00:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 16:00:04 IST webhook flush failed, pending kept
-2026-12-24 16:00:04 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 16:02:00 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798097494
-2026-12-24 16:02:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 16:02:02 IST fit 0.0/10 'Lead Generation Specialist Needed – UK Web Design Enquiries' matched=['website']
-2026-12-24 16:02:02 IST pending: added 0, queue 24
 2026-12-24 16:02:05 IST webhook: flushing 10 (queue had 24)
 2026-12-24 16:02:05 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 16:02:05 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-24 17:28:25 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 17:28:25 IST webhook flush failed, pending kept
 2026-12-24 17:28:25 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 17:30:22 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798102796
+2026-12-24 17:30:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 17:30:22 IST pending: added 0, queue 24
+2026-12-24 17:30:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 17:30:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 17:30:25 IST webhook flush failed, pending kept
+2026-12-24 17:30:25 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
