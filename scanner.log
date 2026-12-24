@@ -1,10 +1,3 @@
-2026-12-24 10:15:46 IST webhook flush failed, pending kept
-2026-12-24 10:15:46 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 10:17:42 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1798076836
-2026-12-24 10:17:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 10:17:43 IST fit 0.0/10 'Scalable Multi-Vendor Marketplace Backend' matched=['api', 'website']
-2026-12-24 10:17:43 IST pending: added 0, queue 23
-2026-12-24 10:17:47 IST webhook: flushing 10 (queue had 23)
 2026-12-24 10:17:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 10:17:47 IST webhook flush failed, pending kept
 2026-12-24 10:17:47 IST scan done: 31 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Scalable Multi-Vendor Marketplace Backen=0.0
@@ -498,3 +491,10 @@
 2026-12-24 11:46:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 11:46:03 IST webhook flush failed, pending kept
 2026-12-24 11:46:03 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 11:48:00 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798082254
+2026-12-24 11:48:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 11:48:00 IST pending: added 0, queue 23
+2026-12-24 11:48:03 IST webhook: flushing 10 (queue had 23)
+2026-12-24 11:48:03 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 11:48:03 IST webhook flush failed, pending kept
+2026-12-24 11:48:03 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
