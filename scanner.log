@@ -1,11 +1,3 @@
-2026-12-24 21:56:25 IST webhook flush failed, pending kept
-2026-12-24 21:56:25 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 21:58:22 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798118876
-2026-12-24 21:58:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 21:58:22 IST pending: added 0, queue 24
-2026-12-24 21:58:26 IST webhook: flushing 10 (queue had 24)
-2026-12-24 21:58:26 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 21:58:26 IST webhook flush failed, pending kept
 2026-12-24 21:58:26 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 22:00:23 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798118997
 2026-12-24 22:00:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-24 23:20:50 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 23:20:50 IST webhook flush failed, pending kept
 2026-12-24 23:20:50 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 23:22:46 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798123941
+2026-12-24 23:22:47 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 23:22:48 IST fit 0.8/10 'Isometric Fantasy Character Art' matched=['ai']
+2026-12-24 23:22:48 IST pending: added 0, queue 23
+2026-12-24 23:22:51 IST webhook: flushing 10 (queue had 23)
+2026-12-24 23:22:51 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 23:22:51 IST webhook flush failed, pending kept
+2026-12-24 23:22:51 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Isometric Fantasy Character Art=0.8
