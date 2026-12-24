@@ -1,11 +1,3 @@
-2026-12-23 22:43:01 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 22:44:59 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798035275
-2026-12-23 22:44:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 22:44:59 IST pending: added 0, queue 23
-2026-12-23 22:45:01 IST webhook: flushing 10 (queue had 23)
-2026-12-23 22:45:01 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 22:45:01 IST webhook flush failed, pending kept
-2026-12-23 22:45:01 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 22:46:59 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798035394
 2026-12-23 22:46:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 22:46:59 IST pending: added 0, queue 23
@@ -498,3 +490,11 @@
 2026-12-24 08:23:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 08:23:46 IST webhook flush failed, pending kept
 2026-12-24 08:23:46 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 08:25:42 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1798070116
+2026-12-24 08:25:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 08:25:44 IST fit 0.0/10 'Roblox Mobile Engagement Campaign' matched=['website']
+2026-12-24 08:25:44 IST pending: added 0, queue 24
+2026-12-24 08:25:47 IST webhook: flushing 10 (queue had 24)
+2026-12-24 08:25:48 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 08:25:48 IST webhook flush failed, pending kept
+2026-12-24 08:25:48 IST scan done: 27 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Roblox Mobile Engagement Campaign=0.0
