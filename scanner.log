@@ -1,11 +1,3 @@
-2026-12-24 08:09:45 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 08:11:41 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798069275
-2026-12-24 08:11:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 08:11:41 IST pending: added 0, queue 24
-2026-12-24 08:11:44 IST webhook: flushing 10 (queue had 24)
-2026-12-24 08:11:45 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 08:11:45 IST webhook flush failed, pending kept
-2026-12-24 08:11:45 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 08:13:42 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798069396
 2026-12-24 08:13:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 08:13:42 IST pending: added 0, queue 24
@@ -498,3 +490,11 @@
 2026-12-24 09:37:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 09:37:46 IST webhook flush failed, pending kept
 2026-12-24 09:37:46 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 09:39:42 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1798074556
+2026-12-24 09:39:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 09:39:44 IST fit 0.2/10 'Copy Website Text to Excel' matched=['website', 'scraping']
+2026-12-24 09:39:44 IST pending: added 0, queue 23
+2026-12-24 09:39:47 IST webhook: flushing 10 (queue had 23)
+2026-12-24 09:39:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 09:39:47 IST webhook flush failed, pending kept
+2026-12-24 09:39:47 IST scan done: 35 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Copy Website Text to Excel=0.2
