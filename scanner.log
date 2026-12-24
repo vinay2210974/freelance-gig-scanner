@@ -1,10 +1,3 @@
-2026-12-24 08:02:15 IST fit 0.3/10 'Zoho CRM Developer Collaboration' matched=[]
-2026-12-24 08:02:17 IST fit 1.2/10 'First-Person Insta360 Video Collection' matched=['ai']
-2026-12-24 08:02:19 IST fit 0.0/10 'Edit Founder Journey Reels' matched=[]
-2026-12-24 08:02:21 IST fit 0.0/10 'Create Authentic StoryPage UGC Video' matched=[]
-2026-12-24 08:02:23 IST fit 0.8/10 'Experienced Reddit Content Creator & Community Specialist (Fluent English)' matched=['ai']
-2026-12-24 08:02:24 IST fit 1.0/10 'Power BI Dashboard Development' matched=['dashboard']
-2026-12-24 08:02:26 IST fit 1.0/10 'Power BI Dashboard Development -- 2' matched=['dashboard']
 2026-12-24 08:02:28 IST fit 0.0/10 'Short-Form Video Editors Needed' matched=['whatsapp']
 2026-12-24 08:02:30 IST fit 3.9/10 'Resolve Meta WhatsApp Verification Lookup' matched=['api integration', 'api', 'whatsapp']
 2026-12-24 08:02:32 IST fit 0.0/10 'ADU Site Elevation Survey - This is a Reposting since Freelancer was removed from this project' matched=[]
@@ -498,3 +491,10 @@
 2026-12-24 09:25:44 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 09:25:44 IST webhook flush failed, pending kept
 2026-12-24 09:25:44 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 09:27:41 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1798073835
+2026-12-24 09:27:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 09:27:41 IST pending: added 0, queue 23
+2026-12-24 09:27:45 IST webhook: flushing 10 (queue had 23)
+2026-12-24 09:27:45 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 09:27:45 IST webhook flush failed, pending kept
+2026-12-24 09:27:45 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
