@@ -1,10 +1,3 @@
-2026-12-24 20:30:22 IST pending: added 0, queue 25
-2026-12-24 20:30:26 IST webhook: flushing 10 (queue had 25)
-2026-12-24 20:30:26 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 20:30:26 IST webhook flush failed, pending kept
-2026-12-24 20:30:26 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 20:32:22 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798113716
-2026-12-24 20:32:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 20:32:22 IST pending: added 0, queue 25
 2026-12-24 20:32:25 IST webhook: flushing 10 (queue had 25)
 2026-12-24 20:32:25 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-24 21:54:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 21:54:28 IST webhook flush failed, pending kept
 2026-12-24 21:54:28 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: US Real Estate Cold Calling Specialist=3.7
+2026-12-24 21:56:22 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798118756
+2026-12-24 21:56:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 21:56:22 IST pending: added 0, queue 24
+2026-12-24 21:56:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 21:56:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 21:56:25 IST webhook flush failed, pending kept
+2026-12-24 21:56:25 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
