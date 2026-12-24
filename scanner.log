@@ -1,11 +1,3 @@
-2026-12-24 19:22:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 19:22:24 IST fit 0.0/10 'Email Creation and Inbox Management' matched=[]
-2026-12-24 19:22:24 IST pending: added 0, queue 24
-2026-12-24 19:22:27 IST webhook: flushing 10 (queue had 24)
-2026-12-24 19:22:27 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 19:22:27 IST webhook flush failed, pending kept
-2026-12-24 19:22:27 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Email Creation and Inbox Management=0.0
-2026-12-24 19:24:22 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798109636
 2026-12-24 19:24:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 19:24:22 IST pending: added 0, queue 24
 2026-12-24 19:24:25 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +490,11 @@
 2026-12-24 20:48:26 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 20:48:26 IST webhook flush failed, pending kept
 2026-12-24 20:48:26 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 20:50:22 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798114796
+2026-12-24 20:50:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 20:50:24 IST fit 8.3/10 'AI Technical Communication Specialist – Code Evaluation & Interview Coaching' matched=['llm', 'genai', 'gpt', 'chatbot', 'python', 'automation workflow', 'automation', 'ai']
+2026-12-24 20:50:24 IST pending: added 1, queue 26
+2026-12-24 20:50:27 IST webhook: flushing 10 (queue had 26)
+2026-12-24 20:50:27 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 20:50:27 IST webhook flush failed, pending kept
+2026-12-24 20:50:27 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Technical Communication Specialist – =8.3
