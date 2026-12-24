@@ -1,38 +1,3 @@
-2026-12-23 22:26:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 22:26:59 IST pending: added 0, queue 24
-2026-12-23 22:27:00 IST webhook: flushing 10 (queue had 24)
-2026-12-23 22:27:00 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 22:27:00 IST webhook flush failed, pending kept
-2026-12-23 22:27:00 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-23 22:28:34 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:35 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:36 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:37 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:39 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:40 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:41 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:42 IST query 'data' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=data&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:43 IST query 'intelligence' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=intelligence&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:44 IST query 'workflow' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=workflow&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:45 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:46 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:47 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:48 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:49 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:50 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:51 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:52 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:54 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:55 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:56 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:57 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034314
-2026-12-23 22:28:58 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798034314
-2026-12-23 22:28:58 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-23 22:28:58 IST pending: added 0, queue 24
-2026-12-23 22:28:59 IST webhook: flushing 10 (queue had 24)
-2026-12-23 22:29:00 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 22:29:00 IST webhook flush failed, pending kept
-2026-12-23 22:29:00 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-23 22:30:35 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034434
 2026-12-23 22:30:36 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034434
 2026-12-23 22:30:37 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798034434
@@ -498,3 +463,38 @@
 2026-12-24 07:31:15 IST outside scan window (now 2026-12-24 07:31 IST), skipping
 2026-12-24 07:41:16 IST outside scan window (now 2026-12-24 07:41 IST), skipping
 2026-12-24 07:51:16 IST outside scan window (now 2026-12-24 07:51 IST), skipping
+2026-12-24 08:01:42 IST freelancer.in API: 22/22 queries ok, 87 unique projects since 1798048535
+2026-12-24 08:01:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 08:01:43 IST fit 1.2/10 'Produce a Natural Child Vocal Song' matched=[]
+2026-12-24 08:01:45 IST fit 7.8/10 'AI Interview Copilot Platform' matched=['rag', 'llm', 'openai', 'fastapi', 'python', 'nlp', 'dashboard', 'api', 'web app', 'react+ai', 'automation', 'ai', 'prompt engineering']
+2026-12-24 08:01:47 IST fit 1.2/10 'Remote Phone Receptionist Support' matched=[]
+2026-12-24 08:01:48 IST fit 0.0/10 'Urgent Indigenous Rights OpEd Rewrite' matched=['ai']
+2026-12-24 08:01:50 IST fit 0.8/10 'I need usa only agents to generate their own inbound leads by using our proven blueprint, and fill out the provided forms and submit customer orders for cable. Internet and home phone services, including their homes or apartments. They will be paid after ' matched=[]
+2026-12-24 08:01:52 IST fit 0.0/10 'Post Intern Jobs on LinkedIn (India, Remote, Simple Copy-Paste Task)' matched=['website']
+2026-12-24 08:01:54 IST fit 0.0/10 'Organize Customer Data Accurately' matched=[]
+2026-12-24 08:01:56 IST fit 0.0/10 'FLOW-3D Hydrocyclone CFD Modelling Specialist' matched=[]
+2026-12-24 08:01:58 IST fit 0.0/10 'Claims Payments Support Specialist' matched=[]
+2026-12-24 08:01:59 IST fit 0.2/10 'UK-qualified lawyer to review a software licence agreement -- 3' matched=['web app']
+2026-12-24 08:02:01 IST fit 0.8/10 'Social Media Coordinator for Public Adjuster' matched=['ai']
+2026-12-24 08:02:03 IST fit 0.8/10 'Jalandhar / Alawalpur Land & Family Archive Search (Shajra Nasb & Inteqal)' matched=[]
+2026-12-24 08:02:05 IST fit 3.2/10 'Creative Content & Digital Marketing Manager' matched=['gpt', 'ai']
+2026-12-24 08:02:07 IST fit 1.6/10 'AI Product Explainer Prompt Designer' matched=['ai', 'prompt engineering']
+2026-12-24 08:02:08 IST fit 0.3/10 'Digitize Terrain and Elevation Layers' matched=[]
+2026-12-24 08:02:10 IST fit 0.0/10 'Commission-Based Software Sales Agent' matched=['web app']
+2026-12-24 08:02:12 IST fit 0.7/10 'Sales Agent for Software & Digital Services' matched=['web app']
+2026-12-24 08:02:14 IST fit 3.6/10 'Enhance RUM Root Cause Analysis' matched=['ai agent', 'dashboard', 'ai']
+2026-12-24 08:02:15 IST fit 0.3/10 'Zoho CRM Developer Collaboration' matched=[]
+2026-12-24 08:02:17 IST fit 1.2/10 'First-Person Insta360 Video Collection' matched=['ai']
+2026-12-24 08:02:19 IST fit 0.0/10 'Edit Founder Journey Reels' matched=[]
+2026-12-24 08:02:21 IST fit 0.0/10 'Create Authentic StoryPage UGC Video' matched=[]
+2026-12-24 08:02:23 IST fit 0.8/10 'Experienced Reddit Content Creator & Community Specialist (Fluent English)' matched=['ai']
+2026-12-24 08:02:24 IST fit 1.0/10 'Power BI Dashboard Development' matched=['dashboard']
+2026-12-24 08:02:26 IST fit 1.0/10 'Power BI Dashboard Development -- 2' matched=['dashboard']
+2026-12-24 08:02:28 IST fit 0.0/10 'Short-Form Video Editors Needed' matched=['whatsapp']
+2026-12-24 08:02:30 IST fit 3.9/10 'Resolve Meta WhatsApp Verification Lookup' matched=['api integration', 'api', 'whatsapp']
+2026-12-24 08:02:32 IST fit 0.0/10 'ADU Site Elevation Survey - This is a Reposting since Freelancer was removed from this project' matched=[]
+2026-12-24 08:02:32 IST pending: added 1, queue 24
+2026-12-24 08:02:36 IST webhook: flushing 10 (queue had 24)
+2026-12-24 08:02:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 08:02:36 IST webhook flush failed, pending kept
+2026-12-24 08:02:36 IST scan done: 87 fetched, 28 page-checked, 28 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Produce a Natural Child Vocal Song=1.2, AI Interview Copilot Platform=7.8, Remote Phone Receptionist Support=1.2, Urgent Indigenous Rights OpEd Rewrite=0.0, I need usa only agents to generate their=0.8, Post Intern Jobs on LinkedIn (India, Rem=0.0, Organize Customer Data Accurately=0.0, FLOW-3D Hydrocyclone CFD Modelling Speci=0.0, Claims Payments Support Specialist=0.0, UK-qualified lawyer to review a software=0.2, Social Media Coordinator for Public Adju=0.8, Jalandhar / Alawalpur Land & Family Arch=0.8, Creative Content & Digital Marketing Man=3.2, AI Product Explainer Prompt Designer=1.6, Digitize Terrain and Elevation Layers=0.3, Commission-Based Software Sales Agent=0.0, Sales Agent for Software & Digital Servi=0.7, Enhance RUM Root Cause Analysis=3.6, Zoho CRM Developer Collaboration=0.3, First-Person Insta360 Video Collection=1.2, Edit Founder Journey Reels=0.0, Create Authentic StoryPage UGC Video=0.0, Experienced Reddit Content Creator & Com=0.8, Power BI Dashboard Development=1.0, Power BI Dashboard Development -- 2=1.0, Short-Form Video Editors Needed=0.0, Resolve Meta WhatsApp Verification Looku=3.9, ADU Site Elevation Survey - This is a Re=0.0
