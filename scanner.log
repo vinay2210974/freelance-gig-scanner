@@ -1,10 +1,3 @@
-2026-12-23 22:35:02 IST pending: added 0, queue 23
-2026-12-23 22:35:04 IST webhook: flushing 10 (queue had 23)
-2026-12-23 22:35:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-23 22:35:04 IST webhook flush failed, pending kept
-2026-12-23 22:35:04 IST scan done: 56 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Freelance Client Acquisition Partnership=0.0, Entry Level Article Writing and Blog Wri=0.0
-2026-12-23 22:36:59 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798034794
-2026-12-23 22:36:59 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-23 22:37:01 IST fit 1.3/10 'Automate Excel Workflows With VBA' matched=['automation']
 2026-12-23 22:37:01 IST pending: added 0, queue 23
 2026-12-23 22:37:02 IST webhook: flushing 10 (queue had 23)
@@ -498,3 +491,10 @@
 2026-12-24 08:13:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 08:13:46 IST webhook flush failed, pending kept
 2026-12-24 08:13:46 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 08:15:42 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798069516
+2026-12-24 08:15:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 08:15:42 IST pending: added 0, queue 24
+2026-12-24 08:15:45 IST webhook: flushing 10 (queue had 24)
+2026-12-24 08:15:46 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 08:15:46 IST webhook flush failed, pending kept
+2026-12-24 08:15:46 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
