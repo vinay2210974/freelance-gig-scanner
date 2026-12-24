@@ -1,10 +1,3 @@
-2026-12-24 16:52:03 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 16:54:09 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798100614
-2026-12-24 16:54:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 16:54:09 IST pending: added 0, queue 24
-2026-12-24 16:54:12 IST webhook: flushing 10 (queue had 24)
-2026-12-24 16:54:12 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 16:54:12 IST webhook flush failed, pending kept
 2026-12-24 16:54:12 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 16:56:00 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798100734
 2026-12-24 16:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-24 18:22:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 18:22:28 IST webhook flush failed, pending kept
 2026-12-24 18:22:28 IST scan done: 36 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Copy Website Content to Excel=0.0, Meta Ads Audit for Real Estate Leads=0.3
+2026-12-24 18:24:22 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1798106036
+2026-12-24 18:24:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 18:24:22 IST pending: added 0, queue 24
+2026-12-24 18:24:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 18:24:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 18:24:25 IST webhook flush failed, pending kept
+2026-12-24 18:24:25 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
