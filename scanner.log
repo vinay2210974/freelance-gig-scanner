@@ -1,13 +1,3 @@
-2026-12-24 11:09:41 IST pending: added 0, queue 23
-2026-12-24 11:09:44 IST webhook: flushing 10 (queue had 23)
-2026-12-24 11:09:44 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 11:09:44 IST webhook flush failed, pending kept
-2026-12-24 11:09:44 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 11:11:41 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798080076
-2026-12-24 11:11:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 11:11:43 IST fit 0.0/10 'Counselling Platform Website and App' matched=['website']
-2026-12-24 11:11:43 IST pending: added 0, queue 23
-2026-12-24 11:11:46 IST webhook: flushing 10 (queue had 23)
 2026-12-24 11:11:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 11:11:46 IST webhook flush failed, pending kept
 2026-12-24 11:11:47 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Counselling Platform Website and App=0.0
@@ -498,3 +488,13 @@
 2026-12-24 12:40:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 12:40:03 IST webhook flush failed, pending kept
 2026-12-24 12:40:03 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 12:42:00 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798085495
+2026-12-24 12:42:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 12:42:02 IST fit 0.0/10 'Commission-Based Website Sales Hunters' matched=['website', 'whatsapp']
+2026-12-24 12:42:04 IST fit 0.0/10 'Copy Website Content Into Excel' matched=['website']
+2026-12-24 12:42:06 IST fit 0.0/10 'Copy Website Text Into Excel' matched=['website']
+2026-12-24 12:42:06 IST pending: added 0, queue 23
+2026-12-24 12:42:09 IST webhook: flushing 10 (queue had 23)
+2026-12-24 12:42:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 12:42:09 IST webhook flush failed, pending kept
+2026-12-24 12:42:09 IST scan done: 43 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based Website Sales Hunters=0.0, Copy Website Content Into Excel=0.0, Copy Website Text Into Excel=0.0
