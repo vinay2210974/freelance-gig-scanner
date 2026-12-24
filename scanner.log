@@ -1,11 +1,3 @@
-2026-12-24 08:57:44 IST webhook: flushing 10 (queue had 24)
-2026-12-24 08:57:44 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 08:57:44 IST webhook flush failed, pending kept
-2026-12-24 08:57:44 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 08:59:16 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
-2026-12-24 08:59:17 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
-2026-12-24 08:59:18 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
-2026-12-24 08:59:19 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
 2026-12-24 08:59:20 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
 2026-12-24 08:59:21 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
 2026-12-24 08:59:22 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798072155
@@ -498,3 +490,11 @@
 2026-12-24 10:19:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 10:19:47 IST webhook flush failed, pending kept
 2026-12-24 10:19:47 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Online Store Website Development=0.0
+2026-12-24 10:21:42 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798077076
+2026-12-24 10:21:42 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 10:21:44 IST fit 0.0/10 'Customer App UX/UI Design' matched=[]
+2026-12-24 10:21:44 IST pending: added 0, queue 23
+2026-12-24 10:21:47 IST webhook: flushing 10 (queue had 23)
+2026-12-24 10:21:47 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 10:21:47 IST webhook flush failed, pending kept
+2026-12-24 10:21:47 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Customer App UX/UI Design=0.0
