@@ -1,11 +1,3 @@
-2026-12-24 11:42:04 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 11:44:01 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798082015
-2026-12-24 11:44:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 11:44:02 IST fit 0.0/10 'Recreate Design in CMYK Vector' matched=['ai']
-2026-12-24 11:44:04 IST fit 4.9/10 'Beginner AI Agents Training Course' matched=['gpt', 'ai agent', 'automation workflow', 'website', 'automation', 'ai']
-2026-12-24 11:44:04 IST pending: added 0, queue 23
-2026-12-24 11:44:07 IST webhook: flushing 10 (queue had 23)
-2026-12-24 11:44:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 11:44:07 IST webhook flush failed, pending kept
 2026-12-24 11:44:07 IST scan done: 42 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recreate Design in CMYK Vector=0.0, Beginner AI Agents Training Course=4.9
 2026-12-24 11:46:00 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798082134
@@ -498,3 +490,11 @@
 2026-12-24 13:12:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 13:12:03 IST webhook flush failed, pending kept
 2026-12-24 13:12:03 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 13:14:00 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798087414
+2026-12-24 13:14:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 13:14:02 IST fit 0.0/10 'B2B Bearing Tele-Prospecting' matched=[]
+2026-12-24 13:14:02 IST pending: added 0, queue 22
+2026-12-24 13:14:05 IST webhook: flushing 10 (queue had 22)
+2026-12-24 13:14:05 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 13:14:05 IST webhook flush failed, pending kept
+2026-12-24 13:14:05 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Bearing Tele-Prospecting=0.0
