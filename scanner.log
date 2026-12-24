@@ -1,10 +1,3 @@
-2026-12-24 21:36:23 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798117557
-2026-12-24 21:36:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 21:36:23 IST pending: added 0, queue 25
-2026-12-24 21:36:26 IST webhook: flushing 10 (queue had 25)
-2026-12-24 21:36:26 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 21:36:26 IST webhook flush failed, pending kept
-2026-12-24 21:36:26 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 21:38:23 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798117677
 2026-12-24 21:38:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 21:38:23 IST pending: added 0, queue 25
@@ -498,3 +491,10 @@
 2026-12-24 22:58:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 22:58:28 IST webhook flush failed, pending kept
 2026-12-24 22:58:28 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build OMNILIFE AI Mission Platform=6.0
+2026-12-24 23:00:22 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798122596
+2026-12-24 23:00:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 23:00:22 IST pending: added 0, queue 23
+2026-12-24 23:00:25 IST webhook: flushing 10 (queue had 23)
+2026-12-24 23:00:26 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 23:00:26 IST webhook flush failed, pending kept
+2026-12-24 23:00:26 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
