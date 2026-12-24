@@ -1,11 +1,3 @@
-2026-12-24 21:20:25 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 21:22:22 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798116716
-2026-12-24 21:22:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 21:22:24 IST fit 0.0/10 'Mobile Ordering App Development' matched=[]
-2026-12-24 21:22:25 IST fit 0.0/10 'Meta Pixel Integration for Shopify' matched=['website']
-2026-12-24 21:22:25 IST pending: added 0, queue 25
-2026-12-24 21:22:29 IST webhook: flushing 10 (queue had 25)
-2026-12-24 21:22:29 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 21:22:29 IST webhook flush failed, pending kept
 2026-12-24 21:22:29 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile Ordering App Development=0.0, Meta Pixel Integration for Shopify=0.0
 2026-12-24 21:24:22 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798116837
@@ -498,3 +490,11 @@
 2026-12-24 22:44:26 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 22:44:26 IST webhook flush failed, pending kept
 2026-12-24 22:44:26 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 22:46:23 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798121757
+2026-12-24 22:46:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 22:46:23 IST pending: added 0, queue 23
+2026-12-24 22:46:26 IST webhook: drop ai-chatbot/Prompt-Engineering-Research-Internship live bids 41 status active
+2026-12-24 22:46:26 IST webhook: flushing 10 (queue had 22)
+2026-12-24 22:46:26 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 22:46:26 IST webhook flush failed, pending kept
+2026-12-24 22:46:26 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
