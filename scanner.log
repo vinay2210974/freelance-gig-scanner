@@ -1,4 +1,3 @@
-2026-12-24 22:06:25 IST webhook: flushing 10 (queue had 24)
 2026-12-24 22:06:25 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 22:06:25 IST webhook flush failed, pending kept
 2026-12-24 22:06:25 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +497,4 @@
 2026-12-25 02:52:21 IST outside scan window (now 2026-12-25 02:52 IST), skipping
 2026-12-25 03:02:21 IST outside scan window (now 2026-12-25 03:02 IST), skipping
 2026-12-25 03:12:21 IST outside scan window (now 2026-12-25 03:12 IST), skipping
+2026-12-25 03:22:21 IST outside scan window (now 2026-12-25 03:22 IST), skipping
