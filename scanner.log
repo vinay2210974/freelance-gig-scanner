@@ -1,10 +1,3 @@
-2026-12-24 17:18:00 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798102054
-2026-12-24 17:18:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 17:18:00 IST pending: added 0, queue 24
-2026-12-24 17:18:03 IST webhook: flushing 10 (queue had 24)
-2026-12-24 17:18:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 17:18:03 IST webhook flush failed, pending kept
-2026-12-24 17:18:03 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 17:20:00 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798102174
 2026-12-24 17:20:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 17:20:00 IST pending: added 0, queue 24
@@ -498,3 +491,10 @@
 2026-12-24 18:46:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 18:46:27 IST webhook flush failed, pending kept
 2026-12-24 18:46:27 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Need FEMALE STAFF In Mumbai=0.0
+2026-12-24 18:48:22 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798107476
+2026-12-24 18:48:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 18:48:22 IST pending: added 0, queue 24
+2026-12-24 18:48:25 IST webhook: flushing 10 (queue had 24)
+2026-12-24 18:48:25 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 18:48:25 IST webhook flush failed, pending kept
+2026-12-24 18:48:25 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
