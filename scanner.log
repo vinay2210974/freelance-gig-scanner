@@ -1,12 +1,3 @@
-2026-12-24 11:46:03 IST webhook flush failed, pending kept
-2026-12-24 11:46:03 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-24 11:48:00 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798082254
-2026-12-24 11:48:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 11:48:00 IST pending: added 0, queue 23
-2026-12-24 11:48:03 IST webhook: flushing 10 (queue had 23)
-2026-12-24 11:48:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 11:48:03 IST webhook flush failed, pending kept
-2026-12-24 11:48:03 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 11:50:00 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798082374
 2026-12-24 11:50:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-24 11:50:02 IST fit 0.0/10 'Business Website Contact Page -- 2' matched=['website']
@@ -498,3 +489,12 @@
 2026-12-24 13:16:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 13:16:04 IST webhook flush failed, pending kept
 2026-12-24 13:16:04 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 13:18:00 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1798087655
+2026-12-24 13:18:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 13:18:02 IST fit 1.6/10 'AI Shorts for YouTube Instagram' matched=['ai']
+2026-12-24 13:18:04 IST fit 1.7/10 'Law Firm SaaS Marketing Strategy' matched=['website', 'ai']
+2026-12-24 13:18:04 IST pending: added 0, queue 22
+2026-12-24 13:18:07 IST webhook: flushing 10 (queue had 22)
+2026-12-24 13:18:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 13:18:07 IST webhook flush failed, pending kept
+2026-12-24 13:18:07 IST scan done: 53 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Shorts for YouTube Instagram=1.6, Law Firm SaaS Marketing Strategy=1.7
