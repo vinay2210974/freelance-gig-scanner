@@ -1,10 +1,3 @@
-2026-12-24 21:32:23 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798117317
-2026-12-24 21:32:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 21:32:24 IST fit 2.2/10 'Real Estate CRM with Portal APIs' matched=['api integration', 'api', 'website']
-2026-12-24 21:32:24 IST pending: added 0, queue 25
-2026-12-24 21:32:28 IST webhook: flushing 10 (queue had 25)
-2026-12-24 21:32:28 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 21:32:28 IST webhook flush failed, pending kept
 2026-12-24 21:32:28 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Real Estate CRM with Portal APIs=2.2
 2026-12-24 21:34:23 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798117436
 2026-12-24 21:34:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-24 22:54:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 22:54:27 IST webhook flush failed, pending kept
 2026-12-24 22:54:27 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build ONEASK AI Solutions Platform=1.3
+2026-12-24 22:56:22 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798122357
+2026-12-24 22:56:22 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 22:56:22 IST pending: added 0, queue 22
+2026-12-24 22:56:25 IST webhook: flushing 10 (queue had 22)
+2026-12-24 22:56:26 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 22:56:26 IST webhook flush failed, pending kept
+2026-12-24 22:56:26 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
