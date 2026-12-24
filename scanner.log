@@ -1,12 +1,3 @@
-2026-12-24 10:11:46 IST webhook: flushing 10 (queue had 23)
-2026-12-24 10:11:47 IST webhook HTTP 401 (10 gig(s))
-2026-12-24 10:11:47 IST webhook flush failed, pending kept
-2026-12-24 10:11:47 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Boutique Brand Showcase Website=0.0
-2026-12-24 10:13:41 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798076595
-2026-12-24 10:13:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-24 10:13:41 IST pending: added 0, queue 23
-2026-12-24 10:13:44 IST webhook: flushing 10 (queue had 23)
-2026-12-24 10:13:44 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 10:13:44 IST webhook flush failed, pending kept
 2026-12-24 10:13:44 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-24 10:15:42 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798076716
@@ -498,3 +489,12 @@
 2026-12-24 11:42:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-24 11:42:04 IST webhook flush failed, pending kept
 2026-12-24 11:42:04 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-24 11:44:01 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798082015
+2026-12-24 11:44:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-24 11:44:02 IST fit 0.0/10 'Recreate Design in CMYK Vector' matched=['ai']
+2026-12-24 11:44:04 IST fit 4.9/10 'Beginner AI Agents Training Course' matched=['gpt', 'ai agent', 'automation workflow', 'website', 'automation', 'ai']
+2026-12-24 11:44:04 IST pending: added 0, queue 23
+2026-12-24 11:44:07 IST webhook: flushing 10 (queue had 23)
+2026-12-24 11:44:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-24 11:44:07 IST webhook flush failed, pending kept
+2026-12-24 11:44:07 IST scan done: 42 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recreate Design in CMYK Vector=0.0, Beginner AI Agents Training Course=4.9
