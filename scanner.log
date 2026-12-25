@@ -1,10 +1,3 @@
-2026-12-25 21:40:06 IST pending: added 0, queue 26
-2026-12-25 21:40:08 IST webhook: flushing 10 (queue had 26)
-2026-12-25 21:40:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 21:40:08 IST webhook flush failed, pending kept
-2026-12-25 21:40:08 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile Bank Transfer Payments - 25/12/20=0.8, Remote Technical Operations Assistant=3.3
-2026-12-25 21:42:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798204297
-2026-12-25 21:42:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-25 21:42:03 IST fit 0.0/10 'Conference Website and Admin Panel' matched=['dashboard', 'website']
 2026-12-25 21:42:03 IST pending: added 0, queue 26
 2026-12-25 21:42:06 IST webhook: flushing 10 (queue had 26)
@@ -498,3 +491,10 @@
 2026-12-25 23:02:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 23:02:28 IST webhook flush failed, pending kept
 2026-12-25 23:02:28 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 23:04:24 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798209238
+2026-12-25 23:04:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 23:04:24 IST pending: added 0, queue 27
+2026-12-25 23:04:28 IST webhook: flushing 10 (queue had 27)
+2026-12-25 23:04:28 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 23:04:28 IST webhook flush failed, pending kept
+2026-12-25 23:04:28 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
