@@ -1,10 +1,3 @@
-2026-12-25 19:58:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 19:58:03 IST webhook flush failed, pending kept
-2026-12-25 19:58:03 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 19:59:37 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
-2026-12-25 19:59:38 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
-2026-12-25 19:59:39 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
-2026-12-25 19:59:41 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
 2026-12-25 19:59:42 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
 2026-12-25 19:59:43 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
 2026-12-25 19:59:44 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798198177
@@ -498,3 +491,10 @@
 2026-12-25 21:10:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 21:10:04 IST webhook flush failed, pending kept
 2026-12-25 21:10:04 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 21:12:02 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798202497
+2026-12-25 21:12:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 21:12:02 IST pending: added 0, queue 25
+2026-12-25 21:12:04 IST webhook: flushing 10 (queue had 25)
+2026-12-25 21:12:04 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 21:12:04 IST webhook flush failed, pending kept
+2026-12-25 21:12:04 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
