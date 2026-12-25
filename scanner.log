@@ -1,10 +1,3 @@
-2026-12-25 18:12:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 18:12:04 IST fit 4.9/10 'Personal Follow-Up Tracking System' matched=['automation workflow', 'automation', 'ai', 'ai integration', 'whatsapp']
-2026-12-25 18:12:04 IST pending: added 0, queue 24
-2026-12-25 18:12:06 IST webhook: flushing 10 (queue had 24)
-2026-12-25 18:12:06 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 18:12:06 IST webhook flush failed, pending kept
-2026-12-25 18:12:06 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Personal Follow-Up Tracking System=4.9
 2026-12-25 18:14:02 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798191817
 2026-12-25 18:14:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-25 18:14:02 IST pending: added 0, queue 24
@@ -498,3 +491,10 @@
 2026-12-25 19:36:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 19:36:04 IST webhook flush failed, pending kept
 2026-12-25 19:36:04 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 19:38:02 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798196857
+2026-12-25 19:38:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 19:38:02 IST pending: added 0, queue 25
+2026-12-25 19:38:04 IST webhook: flushing 10 (queue had 25)
+2026-12-25 19:38:04 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 19:38:04 IST webhook flush failed, pending kept
+2026-12-25 19:38:04 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
