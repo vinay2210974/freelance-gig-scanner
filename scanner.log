@@ -1,10 +1,3 @@
-2026-12-25 08:03:08 IST fit 0.0/10 'Recover Instagram Account Locked by 2FA' matched=[]
-2026-12-25 08:03:10 IST fit 0.0/10 'Organize Financial Records' matched=[]
-2026-12-25 08:03:11 IST fit 0.0/10 'Sales CRM App Development' matched=[]
-2026-12-25 08:03:13 IST fit 0.0/10 'Build Local Android Camera Controller in webpage' matched=['web app']
-2026-12-25 08:03:14 IST fit 0.0/10 'On-Demand Virtual Assistant Needed' matched=[]
-2026-12-25 08:03:16 IST fit 8.2/10 'AI Dialer & SMS Specialist — New Online Vitamin Store (Budget-Friendly)' matched=['chatbot', 'ai calling', 'automation', 'ai', 'ai integration']
-2026-12-25 08:03:17 IST fit 0.0/10 'Write and Create Wiki Page and Media Articles' matched=['website']
 2026-12-25 08:03:19 IST fit 5.7/10 'English AI Response Evaluator(US ONLY)' matched=['chatbot', 'nlp', 'ai']
 2026-12-25 08:03:20 IST fit 1.1/10 'US AI Content Evaluators Needed' matched=['ai']
 2026-12-25 08:03:22 IST fit 5.9/10 'IPK Satellite Trigger Automation' matched=['automation workflow', 'automation', 'ai', 'ai integration']
@@ -498,3 +491,10 @@
 2026-12-25 09:23:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 09:23:11 IST webhook flush failed, pending kept
 2026-12-25 09:23:11 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 09:25:07 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798160081
+2026-12-25 09:25:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 09:25:07 IST pending: added 0, queue 24
+2026-12-25 09:25:11 IST webhook: flushing 10 (queue had 24)
+2026-12-25 09:25:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 09:25:11 IST webhook flush failed, pending kept
+2026-12-25 09:25:11 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
