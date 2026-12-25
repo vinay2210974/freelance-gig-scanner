@@ -1,10 +1,3 @@
-2026-12-25 10:19:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 10:19:09 IST fit 0.0/10 'Google Play Store ASO Expert Needed – Improve Puzzle Game Ranking & Organic Downloads' matched=[]
-2026-12-25 10:19:11 IST fit 1.9/10 'Automate Excel Sales and Expense Tracking -- 2' matched=['dashboard']
-2026-12-25 10:19:11 IST pending: added 0, queue 24
-2026-12-25 10:19:14 IST webhook: flushing 10 (queue had 24)
-2026-12-25 10:19:14 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 10:19:14 IST webhook flush failed, pending kept
 2026-12-25 10:19:14 IST scan done: 42 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play Store ASO Expert Needed – Im=0.0, Automate Excel Sales and Expense Trackin=1.9
 2026-12-25 10:21:08 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798163441
 2026-12-25 10:21:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-25 11:45:44 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 11:45:44 IST webhook flush failed, pending kept
 2026-12-25 11:45:44 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test My Website Across Devices=0.9
+2026-12-25 11:47:39 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798168636
+2026-12-25 11:47:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 11:47:39 IST pending: added 0, queue 25
+2026-12-25 11:47:41 IST webhook: flushing 10 (queue had 25)
+2026-12-25 11:47:41 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 11:47:41 IST webhook flush failed, pending kept
+2026-12-25 11:47:41 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
