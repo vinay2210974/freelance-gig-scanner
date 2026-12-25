@@ -1,10 +1,3 @@
-2026-12-25 08:59:03 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798158520
-2026-12-25 08:59:04 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798158520
-2026-12-25 08:59:05 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798158520
-2026-12-25 08:59:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 08:59:05 IST pending: added 0, queue 25
-2026-12-25 08:59:09 IST webhook: flushing 10 (queue had 25)
-2026-12-25 08:59:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 08:59:09 IST webhook flush failed, pending kept
 2026-12-25 08:59:09 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-25 09:00:41 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798158640
@@ -498,3 +491,10 @@
 2026-12-25 10:19:14 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 10:19:14 IST webhook flush failed, pending kept
 2026-12-25 10:19:14 IST scan done: 42 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Play Store ASO Expert Needed – Im=0.0, Automate Excel Sales and Expense Trackin=1.9
+2026-12-25 10:21:08 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798163441
+2026-12-25 10:21:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 10:21:08 IST pending: added 0, queue 24
+2026-12-25 10:21:11 IST webhook: flushing 10 (queue had 24)
+2026-12-25 10:21:12 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 10:21:12 IST webhook flush failed, pending kept
+2026-12-25 10:21:12 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
