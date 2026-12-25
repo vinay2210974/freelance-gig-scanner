@@ -1,12 +1,3 @@
-2026-12-25 20:14:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 20:14:04 IST webhook flush failed, pending kept
-2026-12-25 20:14:04 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 20:16:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798199138
-2026-12-25 20:16:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 20:16:04 IST fit 0.0/10 'Teamspace One Product Demo Videos' matched=['website', 'automation', 'ai']
-2026-12-25 20:16:04 IST pending: added 0, queue 25
-2026-12-25 20:16:06 IST webhook: flushing 10 (queue had 25)
-2026-12-25 20:16:06 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 20:16:06 IST webhook flush failed, pending kept
 2026-12-25 20:16:06 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Teamspace One Product Demo Videos=0.0
 2026-12-25 20:18:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798199257
@@ -498,3 +489,12 @@
 2026-12-25 21:38:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 21:38:07 IST webhook flush failed, pending kept
 2026-12-25 21:38:07 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Completed Cabling Work Records=0.0
+2026-12-25 21:40:02 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798204178
+2026-12-25 21:40:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 21:40:04 IST fit 0.8/10 'Mobile Bank Transfer Payments - 25/12/2026 10:55 EST' matched=['api integration', 'api']
+2026-12-25 21:40:06 IST fit 3.3/10 'Remote Technical Operations Assistant' matched=['web app', 'automation', 'ai']
+2026-12-25 21:40:06 IST pending: added 0, queue 26
+2026-12-25 21:40:08 IST webhook: flushing 10 (queue had 26)
+2026-12-25 21:40:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 21:40:08 IST webhook flush failed, pending kept
+2026-12-25 21:40:08 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile Bank Transfer Payments - 25/12/20=0.8, Remote Technical Operations Assistant=3.3
