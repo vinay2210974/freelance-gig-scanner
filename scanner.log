@@ -1,11 +1,3 @@
-2026-12-25 09:15:11 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 09:15:11 IST webhook flush failed, pending kept
-2026-12-25 09:15:11 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 09:17:07 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798159601
-2026-12-25 09:17:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 09:17:07 IST pending: added 0, queue 24
-2026-12-25 09:17:11 IST webhook: flushing 10 (queue had 24)
-2026-12-25 09:17:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 09:17:11 IST webhook flush failed, pending kept
 2026-12-25 09:17:11 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-25 09:19:07 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798159721
@@ -498,3 +490,11 @@
 2026-12-25 10:43:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 10:43:43 IST webhook flush failed, pending kept
 2026-12-25 10:43:43 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Skopje Institution Verification Visit=0.0
+2026-12-25 10:45:39 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798164915
+2026-12-25 10:45:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 10:45:41 IST fit 0.0/10 'Global Business Contact List Research' matched=['website', 'scraping']
+2026-12-25 10:45:41 IST pending: added 0, queue 24
+2026-12-25 10:45:42 IST webhook: flushing 10 (queue had 24)
+2026-12-25 10:45:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 10:45:42 IST webhook flush failed, pending kept
+2026-12-25 10:45:42 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Global Business Contact List Research=0.0
