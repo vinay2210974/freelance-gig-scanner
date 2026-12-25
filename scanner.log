@@ -1,12 +1,3 @@
-2026-12-25 14:33:41 IST webhook flush failed, pending kept
-2026-12-25 14:33:41 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 14:35:39 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798178715
-2026-12-25 14:35:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 14:35:41 IST fit 0.0/10 'E-commerce Website Development' matched=['website']
-2026-12-25 14:35:42 IST fit 0.0/10 'Convert Existing Shopify Website into Android & iOS Mobile App' matched=['api integration', 'api', 'website']
-2026-12-25 14:35:42 IST pending: added 0, queue 23
-2026-12-25 14:35:43 IST webhook: flushing 10 (queue had 23)
-2026-12-25 14:35:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 14:35:43 IST webhook flush failed, pending kept
 2026-12-25 14:35:43 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: E-commerce Website Development=0.0, Convert Existing Shopify Website into An=0.0
 2026-12-25 14:37:39 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798178835
@@ -498,3 +489,12 @@
 2026-12-25 16:04:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 16:04:04 IST webhook flush failed, pending kept
 2026-12-25 16:04:04 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 16:06:02 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798184137
+2026-12-25 16:06:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 16:06:04 IST fit 0.0/10 'NEET Practice App Development' matched=['website']
+2026-12-25 16:06:06 IST fit 0.0/10 'NEET Practice App Development -- 2' matched=['website']
+2026-12-25 16:06:06 IST pending: added 0, queue 22
+2026-12-25 16:06:07 IST webhook: flushing 10 (queue had 22)
+2026-12-25 16:06:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 16:06:08 IST webhook flush failed, pending kept
+2026-12-25 16:06:08 IST scan done: 38 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NEET Practice App Development=0.0, NEET Practice App Development -- 2=0.0
