@@ -1,10 +1,3 @@
-2026-12-25 08:03:30 IST fit 0.0/10 'Update Shopify and Amazon Data' matched=[]
-2026-12-25 08:03:31 IST fit 2.9/10 'Python TCP Decryption and Export Tool' matched=['python']
-2026-12-25 08:03:33 IST fit 0.0/10 'Sell Exhibitor Booth Space' matched=[]
-2026-12-25 08:03:34 IST fit 0.0/10 'Drive Sales for Global Virtual Events' matched=[]
-2026-12-25 08:03:36 IST fit 0.0/10 'Stylized 3D Game Environment' matched=[]
-2026-12-25 08:03:36 IST pending: added 3, queue 26
-2026-12-25 08:03:39 IST webhook: drop ai-development/Build-OMNILIFE-Mission-Platform live bids 48 status active
 2026-12-25 08:03:40 IST webhook: flushing 10 (queue had 25)
 2026-12-25 08:03:40 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 08:03:40 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-25 09:27:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 09:27:11 IST webhook flush failed, pending kept
 2026-12-25 09:27:11 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 09:29:07 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798160321
+2026-12-25 09:29:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 09:29:07 IST pending: added 0, queue 24
+2026-12-25 09:29:11 IST webhook: flushing 10 (queue had 24)
+2026-12-25 09:29:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 09:29:11 IST webhook flush failed, pending kept
+2026-12-25 09:29:11 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
