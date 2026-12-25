@@ -1,12 +1,3 @@
-2026-12-25 15:27:40 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 15:27:40 IST webhook flush failed, pending kept
-2026-12-25 15:27:40 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 15:29:39 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798181956
-2026-12-25 15:29:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 15:29:41 IST fit 4.6/10 'Writing Blog Posts Using chatgpt' matched=['gpt', 'website', 'ai']
-2026-12-25 15:29:41 IST pending: added 0, queue 22
-2026-12-25 15:29:42 IST webhook: flushing 10 (queue had 22)
-2026-12-25 15:29:42 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 15:29:42 IST webhook flush failed, pending kept
 2026-12-25 15:29:42 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Writing Blog Posts Using chatgpt=4.6
 2026-12-25 15:31:39 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798182075
@@ -498,3 +489,12 @@
 2026-12-25 17:02:03 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 17:02:03 IST webhook flush failed, pending kept
 2026-12-25 17:02:03 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 17:04:01 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798187617
+2026-12-25 17:04:01 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 17:04:03 IST fit 5.6/10 'Student Admissions Marketing for AI Courses' matched=['genai', 'website', 'automation', 'ai', 'whatsapp']
+2026-12-25 17:04:04 IST fit 7.4/10 'Drive Gen AI Olympiad Registrations' matched=['genai', 'ai lead gen', 'ai']
+2026-12-25 17:04:04 IST pending: added 2, queue 24
+2026-12-25 17:04:06 IST webhook: flushing 10 (queue had 24)
+2026-12-25 17:04:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 17:04:07 IST webhook flush failed, pending kept
+2026-12-25 17:04:07 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 2 shortlisted (>= fit_alert 5.0), scores: Student Admissions Marketing for AI Cour=5.6, Drive Gen AI Olympiad Registrations=7.4
