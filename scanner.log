@@ -1,10 +1,3 @@
-2026-12-25 09:29:11 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 09:31:07 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1798160441
-2026-12-25 09:31:07 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 09:31:09 IST fit 0.0/10 'Build a Business Website' matched=['website']
-2026-12-25 09:31:11 IST fit 0.0/10 'Close Approved MCA Funding Offers' matched=[]
-2026-12-25 09:31:12 IST fit 0.0/10 'Grow Organic Traffic and Brand Reach' matched=['website']
-2026-12-25 09:31:12 IST pending: added 0, queue 24
 2026-12-25 09:31:16 IST webhook: flushing 10 (queue had 24)
 2026-12-25 09:31:16 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 09:31:16 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-25 10:57:41 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 10:57:41 IST webhook flush failed, pending kept
 2026-12-25 10:57:41 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 10:59:40 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798165756
+2026-12-25 10:59:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 10:59:40 IST pending: added 0, queue 24
+2026-12-25 10:59:41 IST webhook: flushing 10 (queue had 24)
+2026-12-25 10:59:41 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 10:59:41 IST webhook flush failed, pending kept
+2026-12-25 10:59:41 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
