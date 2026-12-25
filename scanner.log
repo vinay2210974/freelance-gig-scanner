@@ -1,10 +1,3 @@
-2026-12-25 21:44:23 IST pending: added 0, queue 26
-2026-12-25 21:44:27 IST webhook: flushing 10 (queue had 26)
-2026-12-25 21:44:27 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 21:44:27 IST webhook flush failed, pending kept
-2026-12-25 21:44:27 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 21:46:23 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798204557
-2026-12-25 21:46:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-25 21:46:23 IST pending: added 0, queue 26
 2026-12-25 21:46:27 IST webhook: flushing 10 (queue had 26)
 2026-12-25 21:46:27 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-25 23:06:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 23:06:28 IST webhook flush failed, pending kept
 2026-12-25 23:06:28 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram Reels for Productivity Growth=0.0
+2026-12-25 23:08:23 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798209477
+2026-12-25 23:08:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 23:08:23 IST pending: added 0, queue 27
+2026-12-25 23:08:27 IST webhook: flushing 10 (queue had 27)
+2026-12-25 23:08:27 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 23:08:27 IST webhook flush failed, pending kept
+2026-12-25 23:08:27 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
