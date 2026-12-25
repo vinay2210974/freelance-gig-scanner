@@ -1,11 +1,3 @@
-2026-12-25 20:16:06 IST webhook flush failed, pending kept
-2026-12-25 20:16:06 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Teamspace One Product Demo Videos=0.0
-2026-12-25 20:18:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798199257
-2026-12-25 20:18:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 20:18:02 IST pending: added 0, queue 25
-2026-12-25 20:18:04 IST webhook: flushing 10 (queue had 25)
-2026-12-25 20:18:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 20:18:04 IST webhook flush failed, pending kept
 2026-12-25 20:18:04 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-25 20:20:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798199378
 2026-12-25 20:20:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-25 21:40:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 21:40:08 IST webhook flush failed, pending kept
 2026-12-25 21:40:08 IST scan done: 47 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile Bank Transfer Payments - 25/12/20=0.8, Remote Technical Operations Assistant=3.3
+2026-12-25 21:42:02 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798204297
+2026-12-25 21:42:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 21:42:03 IST fit 0.0/10 'Conference Website and Admin Panel' matched=['dashboard', 'website']
+2026-12-25 21:42:03 IST pending: added 0, queue 26
+2026-12-25 21:42:06 IST webhook: flushing 10 (queue had 26)
+2026-12-25 21:42:06 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 21:42:06 IST webhook flush failed, pending kept
+2026-12-25 21:42:06 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Conference Website and Admin Panel=0.0
