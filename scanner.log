@@ -1,11 +1,3 @@
-2026-12-25 13:23:43 IST webhook: flushing 10 (queue had 24)
-2026-12-25 13:23:43 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 13:23:43 IST webhook flush failed, pending kept
-2026-12-25 13:23:43 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create Practical AI Skill Reels=4.7, Scale AI English App Subscriptions=1.5
-2026-12-25 13:25:39 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798174515
-2026-12-25 13:25:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 13:25:39 IST pending: added 0, queue 24
-2026-12-25 13:25:40 IST webhook: flushing 10 (queue had 24)
 2026-12-25 13:25:40 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 13:25:40 IST webhook flush failed, pending kept
 2026-12-25 13:25:40 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-25 14:51:41 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 14:51:41 IST webhook flush failed, pending kept
 2026-12-25 14:51:41 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 14:53:39 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1798179795
+2026-12-25 14:53:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 14:53:41 IST fit 0.0/10 'Authorized Website & YouTube Removal' matched=['website']
+2026-12-25 14:53:41 IST pending: added 0, queue 23
+2026-12-25 14:53:42 IST webhook: flushing 10 (queue had 23)
+2026-12-25 14:53:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 14:53:42 IST webhook flush failed, pending kept
+2026-12-25 14:53:42 IST scan done: 31 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Authorized Website & YouTube Removal=0.0
