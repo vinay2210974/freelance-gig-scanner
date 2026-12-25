@@ -1,11 +1,3 @@
-2026-12-25 18:18:02 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1798192057
-2026-12-25 18:18:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-25 18:18:02 IST pending: added 0, queue 24
-2026-12-25 18:18:04 IST webhook: flushing 10 (queue had 24)
-2026-12-25 18:18:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-25 18:18:04 IST webhook flush failed, pending kept
-2026-12-25 18:18:04 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-25 18:20:02 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798192177
 2026-12-25 18:20:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-25 18:20:02 IST pending: added 0, queue 24
 2026-12-25 18:20:04 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +490,11 @@
 2026-12-25 19:42:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-25 19:42:04 IST webhook flush failed, pending kept
 2026-12-25 19:42:04 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-25 19:44:02 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798197218
+2026-12-25 19:44:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-25 19:44:04 IST fit 0.0/10 'Test our notes app and give honest feedback' matched=[]
+2026-12-25 19:44:04 IST pending: added 0, queue 25
+2026-12-25 19:44:06 IST webhook: flushing 10 (queue had 25)
+2026-12-25 19:44:06 IST webhook HTTP 401 (10 gig(s))
+2026-12-25 19:44:06 IST webhook flush failed, pending kept
+2026-12-25 19:44:06 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Test our notes app and give honest feedb=0.0
