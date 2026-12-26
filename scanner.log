@@ -1,12 +1,3 @@
-2026-12-26 09:31:07 IST webhook: flushing 10 (queue had 27)
-2026-12-26 09:31:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 09:31:08 IST webhook flush failed, pending kept
-2026-12-26 09:31:08 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 09:33:05 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798246961
-2026-12-26 09:33:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 09:33:05 IST pending: added 0, queue 27
-2026-12-26 09:33:07 IST webhook: flushing 10 (queue had 27)
-2026-12-26 09:33:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 09:33:08 IST webhook flush failed, pending kept
 2026-12-26 09:33:08 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 09:35:06 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798247081
@@ -498,3 +489,12 @@
 2026-12-26 10:51:10 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 10:51:10 IST webhook flush failed, pending kept
 2026-12-26 10:51:10 IST scan done: 31 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Power Automate AI Document Processing=4.2
+2026-12-26 10:53:06 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798251761
+2026-12-26 10:53:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 10:53:08 IST fit 0.0/10 'Redesign SEO Website for Leads' matched=['website', 'whatsapp']
+2026-12-26 10:53:09 IST fit 0.0/10 'Fire Sprinkler Design Package' matched=[]
+2026-12-26 10:53:09 IST pending: added 0, queue 26
+2026-12-26 10:53:11 IST webhook: flushing 10 (queue had 26)
+2026-12-26 10:53:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 10:53:11 IST webhook flush failed, pending kept
+2026-12-26 10:53:11 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Redesign SEO Website for Leads=0.0, Fire Sprinkler Design Package=0.0
