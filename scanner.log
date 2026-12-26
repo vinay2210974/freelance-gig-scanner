@@ -1,10 +1,3 @@
-2026-12-26 19:05:25 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798281300
-2026-12-26 19:05:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 19:05:25 IST pending: added 0, queue 22
-2026-12-26 19:05:26 IST webhook: flushing 10 (queue had 22)
-2026-12-26 19:05:27 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 19:05:27 IST webhook flush failed, pending kept
-2026-12-26 19:05:27 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 19:07:26 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798281419
 2026-12-26 19:07:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 19:07:28 IST fit 0.0/10 'Growth project: "10 growth cards + 7 free data features' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-26 20:40:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 20:40:04 IST webhook flush failed, pending kept
 2026-12-26 20:40:04 IST scan done: 19 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 20:42:00 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1798287094
+2026-12-26 20:42:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 20:42:00 IST pending: added 0, queue 22
+2026-12-26 20:42:03 IST webhook: flushing 10 (queue had 22)
+2026-12-26 20:42:04 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 20:42:04 IST webhook flush failed, pending kept
+2026-12-26 20:42:04 IST scan done: 20 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
