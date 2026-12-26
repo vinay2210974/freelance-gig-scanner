@@ -1,11 +1,3 @@
-2026-12-26 13:37:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 13:37:08 IST webhook flush failed, pending kept
-2026-12-26 13:37:08 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 13:39:06 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1798261721
-2026-12-26 13:39:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 13:39:07 IST fit 0.0/10 'Study Abroad Consultancy Website' matched=['website']
-2026-12-26 13:39:07 IST pending: added 0, queue 24
-2026-12-26 13:39:09 IST webhook: flushing 10 (queue had 24)
 2026-12-26 13:39:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 13:39:09 IST webhook flush failed, pending kept
 2026-12-26 13:39:09 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Study Abroad Consultancy Website=0.0
@@ -498,3 +490,11 @@
 2026-12-26 15:05:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 15:05:27 IST webhook flush failed, pending kept
 2026-12-26 15:05:27 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 15:07:25 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798267019
+2026-12-26 15:07:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 15:07:27 IST fit 1.2/10 'I’m looking to obtain an Apple App Store Organization Developer Account to publish my app. We will handle the entire app submission and upload process using our Grok bot. You’ll need to invite our account to the developer team and provide the necessary ac' matched=[]
+2026-12-26 15:07:27 IST pending: added 0, queue 24
+2026-12-26 15:07:29 IST webhook: flushing 10 (queue had 24)
+2026-12-26 15:07:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 15:07:29 IST webhook flush failed, pending kept
+2026-12-26 15:07:29 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: I’m looking to obtain an Apple App Store=1.2
