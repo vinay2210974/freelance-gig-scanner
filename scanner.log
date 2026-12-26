@@ -1,10 +1,3 @@
-2026-12-26 09:17:11 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 09:17:11 IST webhook flush failed, pending kept
-2026-12-26 09:17:11 IST scan done: 23 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Management Apps and Website=0.0, Build an Online Saree Store=0.0
-2026-12-26 09:19:05 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798246121
-2026-12-26 09:19:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 09:19:05 IST pending: added 0, queue 27
-2026-12-26 09:19:07 IST webhook: flushing 10 (queue had 27)
 2026-12-26 09:19:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 09:19:07 IST webhook flush failed, pending kept
 2026-12-26 09:19:07 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-12-26 10:37:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 10:37:07 IST webhook flush failed, pending kept
 2026-12-26 10:37:07 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 10:39:06 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1798250921
+2026-12-26 10:39:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 10:39:06 IST pending: added 0, queue 26
+2026-12-26 10:39:07 IST webhook: flushing 10 (queue had 26)
+2026-12-26 10:39:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 10:39:07 IST webhook flush failed, pending kept
+2026-12-26 10:39:07 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
