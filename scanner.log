@@ -1,15 +1,3 @@
-2026-12-26 12:25:07 IST webhook flush failed, pending kept
-2026-12-26 12:25:07 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 12:27:06 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798257402
-2026-12-26 12:27:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 12:27:08 IST fit 0.0/10 'Web Page and Simple Mobile App' matched=['website']
-2026-12-26 12:27:10 IST fit 0.0/10 'Food Delivery Mobile App' matched=[]
-2026-12-26 12:27:10 IST pending: added 0, queue 25
-2026-12-26 12:27:11 IST webhook: flushing 10 (queue had 25)
-2026-12-26 12:27:11 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 12:27:11 IST webhook flush failed, pending kept
-2026-12-26 12:27:11 IST scan done: 44 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Web Page and Simple Mobile App=0.0, Food Delivery Mobile App=0.0
-2026-12-26 12:29:05 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798257521
 2026-12-26 12:29:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 12:29:05 IST pending: added 0, queue 25
 2026-12-26 12:29:07 IST webhook: flushing 10 (queue had 25)
@@ -498,3 +486,15 @@
 2026-12-26 13:51:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 13:51:09 IST webhook flush failed, pending kept
 2026-12-26 13:51:09 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 13:53:05 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798262561
+2026-12-26 13:53:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 13:53:07 IST fit 3.0/10 'Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST' matched=['dashboard', 'automation']
+2026-12-26 13:53:08 IST fit 0.0/10 'Exclusive Residence Website Customization' matched=['website']
+2026-12-26 13:53:10 IST fit 3.0/10 'Expert Assistance with Saudi Government Platforms' matched=['dashboard', 'automation']
+2026-12-26 13:53:12 IST fit 1.4/10 'Responsive Business Website with Mobile-Optimized Shop' matched=['gpt', 'dashboard', 'website', 'ai', 'prompt engineering']
+2026-12-26 13:53:13 IST fit 3.8/10 'AI/GPU Infrastructure Specialist Required' matched=['machine learning', 'ai']
+2026-12-26 13:53:13 IST pending: added 0, queue 24
+2026-12-26 13:53:16 IST webhook: flushing 10 (queue had 24)
+2026-12-26 13:53:16 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 13:53:16 IST webhook flush failed, pending kept
+2026-12-26 13:53:16 IST scan done: 56 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Expert Assistance with Saudi Government =3.0, Exclusive Residence Website Customizatio=0.0, Expert Assistance with Saudi Government =3.0, Responsive Business Website with Mobile-=1.4, AI/GPU Infrastructure Specialist Require=3.8
