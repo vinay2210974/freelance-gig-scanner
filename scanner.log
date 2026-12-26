@@ -1,10 +1,3 @@
-2026-12-26 12:11:05 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798256441
-2026-12-26 12:11:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 12:11:05 IST pending: added 0, queue 27
-2026-12-26 12:11:06 IST webhook: flushing 10 (queue had 27)
-2026-12-26 12:11:07 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 12:11:07 IST webhook flush failed, pending kept
-2026-12-26 12:11:07 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 12:13:05 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798256561
 2026-12-26 12:13:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 12:13:07 IST fit 3.8/10 'KeywordWriter AI Content Generator' matched=['python', 'web app', 'website', 'flask', 'ai']
@@ -498,3 +491,10 @@
 2026-12-26 13:35:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 13:35:09 IST webhook flush failed, pending kept
 2026-12-26 13:35:09 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Delhi Software Demo Presenter Needed=0.0
+2026-12-26 13:37:06 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798261601
+2026-12-26 13:37:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 13:37:06 IST pending: added 0, queue 24
+2026-12-26 13:37:08 IST webhook: flushing 10 (queue had 24)
+2026-12-26 13:37:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 13:37:08 IST webhook flush failed, pending kept
+2026-12-26 13:37:08 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
