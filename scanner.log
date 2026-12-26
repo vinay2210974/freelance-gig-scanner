@@ -1,11 +1,3 @@
-2026-12-26 13:11:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 13:11:04 IST pending: added 0, queue 24
-2026-12-26 13:11:06 IST webhook: flushing 10 (queue had 24)
-2026-12-26 13:11:06 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 13:11:06 IST webhook flush failed, pending kept
-2026-12-26 13:11:06 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 13:13:05 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798260161
-2026-12-26 13:13:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 13:13:06 IST fit 0.0/10 'Virtual Assistant for Custom Gifts' matched=['website']
 2026-12-26 13:13:08 IST fit 1.3/10 'Motorized MK7 Iron Man Suit' matched=['automation']
 2026-12-26 13:13:08 IST pending: added 0, queue 24
@@ -498,3 +490,11 @@
 2026-12-26 14:37:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 14:37:08 IST webhook flush failed, pending kept
 2026-12-26 14:37:08 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 14:39:05 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798265321
+2026-12-26 14:39:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 14:39:08 IST fit 0.0/10 'Hyderabad Metro Ride App Testers' matched=[]
+2026-12-26 14:39:08 IST pending: added 0, queue 24
+2026-12-26 14:39:10 IST webhook: flushing 10 (queue had 24)
+2026-12-26 14:39:10 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 14:39:10 IST webhook flush failed, pending kept
+2026-12-26 14:39:10 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hyderabad Metro Ride App Testers=0.0
