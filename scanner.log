@@ -1,11 +1,3 @@
-2026-12-26 08:03:20 IST scan done: 66 fetched, 18 page-checked, 18 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Engaging YouTube Story Scriptwriter Need=0.0, Job Bidder for Writing Projects=0.8, Prepare Website for Google AdSense=0.0, Tokyo Real Estate Video Tours=0.0, Hindi Documentary Editor for YouTube=0.0, Gmail Account Recovery Assistance=0.0, Sales Data Trends Analysis=3.4, CAN bus, CAN FD, LIN, CANoe, CANalyzer, =0.0, Commission Sales for Birth Charts=1.2, Multilingual Indian Voice Recording Proj=0.0, TallyPrime Bookkeeping for Multiple Comp=1.1, Spanish Language Freelance Talent Pool=0.7, Lead Viral Founder Content Growth=0.0, ITSM Consulting Client Acquisition Speci=0.0, Spanish-English Conversational Audio Rec=0.8, Looking for Commission-Based Agents to F=1.7, Resolve Late Partnership Filings and Dis=0.0, Redesign Reditoe’s food delivery app - u=0.0
-2026-12-26 08:04:45 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1798241659
-2026-12-26 08:04:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 08:04:45 IST pending: added 0, queue 27
-2026-12-26 08:04:49 IST webhook: flushing 10 (queue had 27)
-2026-12-26 08:04:49 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 08:04:49 IST webhook flush failed, pending kept
-2026-12-26 08:04:49 IST scan done: 20 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 08:06:46 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1798241780
 2026-12-26 08:06:46 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 08:06:46 IST pending: added 0, queue 27
@@ -498,3 +490,11 @@
 2026-12-26 09:27:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 09:27:09 IST webhook flush failed, pending kept
 2026-12-26 09:27:09 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 09:29:05 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798246721
+2026-12-26 09:29:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 09:29:07 IST fit 2.2/10 'AI Workshop Referral Partner Program' matched=['ai agent', 'ai']
+2026-12-26 09:29:07 IST pending: added 0, queue 27
+2026-12-26 09:29:11 IST webhook: flushing 10 (queue had 27)
+2026-12-26 09:29:11 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 09:29:11 IST webhook flush failed, pending kept
+2026-12-26 09:29:11 IST scan done: 26 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Workshop Referral Partner Program=2.2
