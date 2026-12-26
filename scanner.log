@@ -1,11 +1,3 @@
-2026-12-26 13:39:09 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 13:39:09 IST webhook flush failed, pending kept
-2026-12-26 13:39:09 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Study Abroad Consultancy Website=0.0
-2026-12-26 13:41:06 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798261841
-2026-12-26 13:41:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 13:41:06 IST pending: added 0, queue 24
-2026-12-26 13:41:07 IST webhook: flushing 10 (queue had 24)
-2026-12-26 13:41:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 13:41:07 IST webhook flush failed, pending kept
 2026-12-26 13:41:07 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 13:43:05 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1798261961
@@ -498,3 +490,11 @@
 2026-12-26 15:07:29 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 15:07:29 IST webhook flush failed, pending kept
 2026-12-26 15:07:29 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: I’m looking to obtain an Apple App Store=1.2
+2026-12-26 15:09:24 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798267139
+2026-12-26 15:09:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 15:09:26 IST fit 0.0/10 'Build PCM Notes Practice Platform' matched=['website']
+2026-12-26 15:09:26 IST pending: added 0, queue 24
+2026-12-26 15:09:28 IST webhook: flushing 10 (queue had 24)
+2026-12-26 15:09:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 15:09:29 IST webhook flush failed, pending kept
+2026-12-26 15:09:29 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build PCM Notes Practice Platform=0.0
