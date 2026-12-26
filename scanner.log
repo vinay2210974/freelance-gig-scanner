@@ -1,10 +1,3 @@
-2026-12-26 13:27:10 IST scan done: 51 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Expand Global Organic Brand Reach=0.0, Fire Sprinkler Design Package -- 2=0.0
-2026-12-26 13:29:05 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798261121
-2026-12-26 13:29:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 13:29:07 IST fit 0.0/10 'Trust-Building Website Content' matched=['website']
-2026-12-26 13:29:07 IST pending: added 0, queue 24
-2026-12-26 13:29:08 IST webhook: flushing 10 (queue had 24)
-2026-12-26 13:29:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 13:29:08 IST webhook flush failed, pending kept
 2026-12-26 13:29:08 IST scan done: 51 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Trust-Building Website Content=0.0
 2026-12-26 13:31:05 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798261241
@@ -498,3 +491,10 @@
 2026-12-26 14:55:27 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 14:55:27 IST webhook flush failed, pending kept
 2026-12-26 14:55:27 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 14:57:26 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798266420
+2026-12-26 14:57:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 14:57:26 IST pending: added 0, queue 24
+2026-12-26 14:57:31 IST webhook: flushing 10 (queue had 24)
+2026-12-26 14:57:31 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 14:57:31 IST webhook flush failed, pending kept
+2026-12-26 14:57:31 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
