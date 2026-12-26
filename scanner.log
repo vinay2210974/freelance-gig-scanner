@@ -1,11 +1,3 @@
-2026-12-26 17:55:26 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 17:57:23 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798277219
-2026-12-26 17:57:23 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 17:57:23 IST pending: added 0, queue 24
-2026-12-26 17:57:25 IST webhook: flushing 10 (queue had 24)
-2026-12-26 17:57:25 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 17:57:25 IST webhook flush failed, pending kept
-2026-12-26 17:57:25 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-26 17:59:24 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798277339
 2026-12-26 17:59:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 17:59:24 IST pending: added 0, queue 24
@@ -498,3 +490,11 @@
 2026-12-26 19:25:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 19:25:33 IST webhook flush failed, pending kept
 2026-12-26 19:25:33 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 19:27:26 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798282619
+2026-12-26 19:27:26 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 19:27:27 IST fit 1.2/10 'Language Professionals Needed – Multiple Languages' matched=[]
+2026-12-26 19:27:27 IST pending: added 0, queue 22
+2026-12-26 19:27:29 IST webhook: flushing 10 (queue had 22)
+2026-12-26 19:27:29 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 19:27:29 IST webhook flush failed, pending kept
+2026-12-26 19:27:29 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Language Professionals Needed – Multiple=1.2
