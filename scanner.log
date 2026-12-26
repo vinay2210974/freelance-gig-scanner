@@ -1,11 +1,3 @@
-2026-12-26 11:19:06 IST pending: added 0, queue 27
-2026-12-26 11:19:08 IST webhook: flushing 10 (queue had 27)
-2026-12-26 11:19:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 11:19:08 IST webhook flush failed, pending kept
-2026-12-26 11:19:08 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 11:21:06 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798253442
-2026-12-26 11:21:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 11:21:06 IST pending: added 0, queue 27
 2026-12-26 11:21:08 IST webhook: flushing 10 (queue had 27)
 2026-12-26 11:21:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 11:21:08 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-26 12:37:09 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 12:37:09 IST webhook flush failed, pending kept
 2026-12-26 12:37:09 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Training Video Generator=0.8
+2026-12-26 12:39:05 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798258121
+2026-12-26 12:39:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 12:39:07 IST fit 0.3/10 'Scrape Product Prices and Details' matched=['website', 'scraping']
+2026-12-26 12:39:07 IST pending: added 0, queue 24
+2026-12-26 12:39:09 IST webhook: flushing 10 (queue had 24)
+2026-12-26 12:39:09 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 12:39:09 IST webhook flush failed, pending kept
+2026-12-26 12:39:09 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Scrape Product Prices and Details=0.3
