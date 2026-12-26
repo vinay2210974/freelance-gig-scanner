@@ -1,10 +1,3 @@
-2026-12-26 09:15:08 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 09:17:06 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798246001
-2026-12-26 09:17:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 09:17:08 IST fit 0.0/10 'Business Management Apps and Website' matched=['website']
-2026-12-26 09:17:09 IST fit 0.0/10 'Build an Online Saree Store' matched=['website']
-2026-12-26 09:17:09 IST pending: added 0, queue 27
-2026-12-26 09:17:11 IST webhook: flushing 10 (queue had 27)
 2026-12-26 09:17:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 09:17:11 IST webhook flush failed, pending kept
 2026-12-26 09:17:11 IST scan done: 23 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Management Apps and Website=0.0, Build an Online Saree Store=0.0
@@ -498,3 +491,10 @@
 2026-12-26 10:35:10 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 10:35:10 IST webhook flush failed, pending kept
 2026-12-26 10:35:10 IST scan done: 31 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 15-Second AI Rooftop Walkthrough Video=2.0
+2026-12-26 10:37:05 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798250801
+2026-12-26 10:37:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 10:37:05 IST pending: added 0, queue 26
+2026-12-26 10:37:07 IST webhook: flushing 10 (queue had 26)
+2026-12-26 10:37:07 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 10:37:07 IST webhook flush failed, pending kept
+2026-12-26 10:37:07 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
