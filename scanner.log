@@ -1,10 +1,3 @@
-2026-12-26 10:11:06 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 10:11:06 IST webhook flush failed, pending kept
-2026-12-26 10:11:06 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 10:13:05 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798249361
-2026-12-26 10:13:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 10:13:07 IST fit 2.1/10 'Facebook Monetization Support' matched=['api', 'ai']
-2026-12-26 10:13:07 IST pending: added 0, queue 26
 2026-12-26 10:13:07 IST webhook: drop system-admin/Job-Title-Senior-Endpoint-Management live bids 33 status frozen
 2026-12-26 10:13:09 IST webhook: flushing 10 (queue had 25)
 2026-12-26 10:13:09 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-26 11:31:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 11:31:07 IST webhook flush failed, pending kept
 2026-12-26 11:31:07 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 11:33:06 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798254162
+2026-12-26 11:33:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 11:33:06 IST pending: added 0, queue 28
+2026-12-26 11:33:08 IST webhook: flushing 10 (queue had 28)
+2026-12-26 11:33:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 11:33:08 IST webhook flush failed, pending kept
+2026-12-26 11:33:08 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
