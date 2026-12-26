@@ -1,10 +1,3 @@
-2026-12-26 14:41:05 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 14:41:07 IST fit 1.3/10 'Professional ATS-Friendly Resume Design and Formatting' matched=['ai']
-2026-12-26 14:41:07 IST pending: added 0, queue 24
-2026-12-26 14:41:08 IST webhook: flushing 10 (queue had 24)
-2026-12-26 14:41:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 14:41:08 IST webhook flush failed, pending kept
-2026-12-26 14:41:08 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Professional ATS-Friendly Resume Design =1.3
 2026-12-26 14:43:06 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798265561
 2026-12-26 14:43:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 14:43:06 IST pending: added 0, queue 24
@@ -498,3 +491,10 @@
 2026-12-26 16:07:29 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 16:07:29 IST webhook flush failed, pending kept
 2026-12-26 16:07:29 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern Professional Website Redesign=0.0
+2026-12-26 16:09:25 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798270740
+2026-12-26 16:09:25 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 16:09:25 IST pending: added 0, queue 24
+2026-12-26 16:09:27 IST webhook: flushing 10 (queue had 24)
+2026-12-26 16:09:27 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 16:09:27 IST webhook flush failed, pending kept
+2026-12-26 16:09:27 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
