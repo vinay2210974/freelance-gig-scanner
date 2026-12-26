@@ -1,11 +1,3 @@
-2026-12-26 08:10:45 IST freelancer.in API: 22/22 queries ok, 19 unique projects since 1798242020
-2026-12-26 08:10:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 08:10:45 IST pending: added 0, queue 27
-2026-12-26 08:10:48 IST webhook: flushing 10 (queue had 27)
-2026-12-26 08:10:48 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 08:10:48 IST webhook flush failed, pending kept
-2026-12-26 08:10:48 IST scan done: 19 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 08:12:45 IST freelancer.in API: 22/22 queries ok, 19 unique projects since 1798242139
 2026-12-26 08:12:45 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 08:12:45 IST pending: added 0, queue 27
 2026-12-26 08:12:48 IST webhook: flushing 10 (queue had 27)
@@ -498,3 +490,11 @@
 2026-12-26 09:33:08 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 09:33:08 IST webhook flush failed, pending kept
 2026-12-26 09:33:08 IST scan done: 26 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-26 09:35:06 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798247081
+2026-12-26 09:35:06 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 09:35:08 IST fit 0.2/10 'Research County-Level 211 Data and put it in a spreadsheet' matched=['ai']
+2026-12-26 09:35:08 IST pending: added 0, queue 27
+2026-12-26 09:35:10 IST webhook: flushing 10 (queue had 27)
+2026-12-26 09:35:10 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 09:35:10 IST webhook flush failed, pending kept
+2026-12-26 09:35:10 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Research County-Level 211 Data and put i=0.2
