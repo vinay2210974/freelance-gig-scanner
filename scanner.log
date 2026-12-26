@@ -1,10 +1,3 @@
-2026-12-26 16:03:30 IST webhook flush failed, pending kept
-2026-12-26 16:03:30 IST scan done: 45 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Ads Setup Needed=0.0, I'm seeking help. Attackers got into my =0.8
-2026-12-26 16:05:24 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798270500
-2026-12-26 16:05:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 16:05:26 IST fit 0.0/10 'Generate Web Development Client Leads -- 4' matched=['web app', 'website']
-2026-12-26 16:05:26 IST pending: added 0, queue 24
-2026-12-26 16:05:30 IST webhook: flushing 10 (queue had 24)
 2026-12-26 16:05:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 16:05:30 IST webhook flush failed, pending kept
 2026-12-26 16:05:30 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Generate Web Development Client Leads --=0.0
@@ -498,3 +491,10 @@
 2026-12-26 17:31:28 IST webhook HTTP 401 (10 gig(s))
 2026-12-26 17:31:28 IST webhook flush failed, pending kept
 2026-12-26 17:31:28 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Broker Needed to Sell AI Platform=2.8
+2026-12-26 17:33:24 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798275779
+2026-12-26 17:33:24 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-26 17:33:24 IST pending: added 0, queue 24
+2026-12-26 17:33:25 IST webhook: flushing 10 (queue had 24)
+2026-12-26 17:33:26 IST webhook HTTP 401 (10 gig(s))
+2026-12-26 17:33:26 IST webhook flush failed, pending kept
+2026-12-26 17:33:26 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
