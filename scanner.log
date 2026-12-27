@@ -1,11 +1,3 @@
-2026-12-27 16:53:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 16:53:31 IST fit 0.8/10 'Cybersecurity Research Engineer - SAST Detection Engine, Vulnerability Rules & Security Benchmarking' matched=['python']
-2026-12-27 16:53:31 IST pending: added 0, queue 24
-2026-12-27 16:53:34 IST webhook: flushing 10 (queue had 24)
-2026-12-27 16:53:34 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 16:53:34 IST webhook flush failed, pending kept
-2026-12-27 16:53:34 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Cybersecurity Research Engineer - SAST D=0.8
-2026-12-27 16:55:29 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798359903
 2026-12-27 16:55:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 16:55:29 IST pending: added 0, queue 24
 2026-12-27 16:55:32 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +490,11 @@
 2026-12-27 18:17:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 18:17:32 IST webhook flush failed, pending kept
 2026-12-27 18:17:32 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 18:19:29 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798364943
+2026-12-27 18:19:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 18:19:31 IST fit 0.0/10 'Excel Date Entry Validation' matched=[]
+2026-12-27 18:19:31 IST pending: added 0, queue 23
+2026-12-27 18:19:34 IST webhook: flushing 10 (queue had 23)
+2026-12-27 18:19:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 18:19:34 IST webhook flush failed, pending kept
+2026-12-27 18:19:34 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Excel Date Entry Validation=0.0
