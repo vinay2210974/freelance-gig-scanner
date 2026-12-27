@@ -1,14 +1,3 @@
-2026-12-27 21:15:48 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375530
-2026-12-27 21:15:49 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375530
-2026-12-27 21:15:50 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375530
-2026-12-27 21:15:51 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375530
-2026-12-27 21:15:52 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375530
-2026-12-27 21:15:53 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798375530
-2026-12-27 21:15:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 21:15:53 IST pending: added 0, queue 24
-2026-12-27 21:15:55 IST webhook: flushing 10 (queue had 24)
-2026-12-27 21:15:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 21:15:56 IST webhook flush failed, pending kept
 2026-12-27 21:15:56 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-27 21:17:30 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375650
 2026-12-27 21:17:31 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798375650
@@ -498,3 +487,14 @@
 2026-12-27 22:21:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 22:21:56 IST webhook flush failed, pending kept
 2026-12-27 22:21:56 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 22:23:54 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798379610
+2026-12-27 22:23:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 22:23:56 IST fit 0.0/10 'Affiliate Sales Reps for YouTube Video Ads' matched=['ai']
+2026-12-27 22:23:57 IST fit 0.0/10 'Clear Service Description Writing' matched=['website']
+2026-12-27 22:23:59 IST fit 0.0/10 'No-Code Website Update Specialist' matched=['website']
+2026-12-27 22:23:59 IST pending: added 0, queue 26
+2026-12-27 22:24:01 IST webhook: drop erp/Complete-Frappe-ERP-full-setup live bids 71 status active
+2026-12-27 22:24:01 IST webhook: flushing 10 (queue had 25)
+2026-12-27 22:24:01 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 22:24:01 IST webhook flush failed, pending kept
+2026-12-27 22:24:01 IST scan done: 40 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affiliate Sales Reps for YouTube Video A=0.0, Clear Service Description Writing=0.0, No-Code Website Update Specialist=0.0
