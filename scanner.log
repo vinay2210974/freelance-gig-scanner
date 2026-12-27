@@ -1,10 +1,3 @@
-2026-12-27 16:37:31 IST fit 6.4/10 'AI Automation for Education Operations' matched=['llm', 'openai', 'n8n', 'dashboard', 'api', 'website', 'automation', 'ai', 'whatsapp', 'prompt engineering']
-2026-12-27 16:37:31 IST pending: added 1, queue 25
-2026-12-27 16:37:34 IST webhook: flushing 10 (queue had 25)
-2026-12-27 16:37:34 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 16:37:34 IST webhook flush failed, pending kept
-2026-12-27 16:37:34 IST scan done: 35 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Automation for Education Operations=6.4
-2026-12-27 16:39:29 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798358944
 2026-12-27 16:39:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 16:39:29 IST pending: added 0, queue 25
 2026-12-27 16:39:33 IST webhook: flushing 10 (queue had 25)
@@ -498,3 +491,10 @@
 2026-12-27 18:01:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 18:01:32 IST webhook flush failed, pending kept
 2026-12-27 18:01:32 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 18:03:30 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798363984
+2026-12-27 18:03:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 18:03:30 IST pending: added 0, queue 23
+2026-12-27 18:03:33 IST webhook: flushing 10 (queue had 23)
+2026-12-27 18:03:33 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 18:03:33 IST webhook flush failed, pending kept
+2026-12-27 18:03:33 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
