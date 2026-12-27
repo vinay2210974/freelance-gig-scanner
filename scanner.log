@@ -1,10 +1,3 @@
-2026-12-27 12:04:51 IST webhook: flushing 10 (queue had 22)
-2026-12-27 12:04:51 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 12:04:51 IST webhook flush failed, pending kept
-2026-12-27 12:04:51 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 12:06:48 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798342582
-2026-12-27 12:06:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 12:06:48 IST pending: added 0, queue 22
 2026-12-27 12:06:51 IST webhook: drop web-development/Build-Management-ERP-Marketplace live bids 41 status active
 2026-12-27 12:06:51 IST webhook: flushing 10 (queue had 21)
 2026-12-27 12:06:52 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-27 13:38:53 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 13:38:53 IST webhook flush failed, pending kept
 2026-12-27 13:38:53 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Product Videos for Reels=0.2
+2026-12-27 13:40:48 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798348223
+2026-12-27 13:40:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 13:40:49 IST pending: added 0, queue 22
+2026-12-27 13:40:51 IST webhook: flushing 10 (queue had 22)
+2026-12-27 13:40:51 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 13:40:51 IST webhook flush failed, pending kept
+2026-12-27 13:40:51 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
