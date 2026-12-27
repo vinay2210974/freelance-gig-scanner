@@ -1,10 +1,3 @@
-2026-12-27 13:08:52 IST webhook: flushing 10 (queue had 22)
-2026-12-27 13:08:52 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 13:08:52 IST webhook flush failed, pending kept
-2026-12-27 13:08:52 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Slovenian Voice Recording Contributors=0.8
-2026-12-27 13:10:48 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798346423
-2026-12-27 13:10:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 13:10:50 IST fit 1.8/10 'Lab Water Purification Controller' matched=['automation']
 2026-12-27 13:10:51 IST fit 0.8/10 'Primavera P6 Airport Device Schedule' matched=[]
 2026-12-27 13:10:51 IST pending: added 0, queue 22
 2026-12-27 13:10:54 IST webhook: flushing 10 (queue had 22)
@@ -498,3 +491,10 @@
 2026-12-27 14:57:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 14:57:33 IST webhook flush failed, pending kept
 2026-12-27 14:57:33 IST scan done: 40 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Bold Instagram Captions That Engage=0.0
+2026-12-27 14:59:29 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798352943
+2026-12-27 14:59:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 14:59:29 IST pending: added 0, queue 24
+2026-12-27 14:59:32 IST webhook: flushing 10 (queue had 24)
+2026-12-27 14:59:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 14:59:32 IST webhook flush failed, pending kept
+2026-12-27 14:59:32 IST scan done: 40 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
