@@ -1,11 +1,3 @@
-2026-12-27 19:11:33 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 19:13:29 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798368184
-2026-12-27 19:13:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 19:13:29 IST pending: added 0, queue 24
-2026-12-27 19:13:33 IST webhook: flushing 10 (queue had 24)
-2026-12-27 19:13:33 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 19:13:33 IST webhook flush failed, pending kept
-2026-12-27 19:13:33 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-27 19:15:30 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1798368304
 2026-12-27 19:15:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 19:15:30 IST pending: added 0, queue 24
@@ -498,3 +490,11 @@
 2026-12-27 20:31:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 20:31:56 IST webhook flush failed, pending kept
 2026-12-27 20:31:56 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 20:33:54 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798373009
+2026-12-27 20:33:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 20:33:56 IST fit 0.0/10 'Clean Sales Data Power BI Dashboard' matched=['dashboard']
+2026-12-27 20:33:56 IST pending: added 0, queue 24
+2026-12-27 20:33:58 IST webhook: flushing 10 (queue had 24)
+2026-12-27 20:33:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 20:33:58 IST webhook flush failed, pending kept
+2026-12-27 20:33:58 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Clean Sales Data Power BI Dashboard=0.0
