@@ -1,11 +1,3 @@
-2026-12-27 06:12:01 IST outside scan window (now 2026-12-27 06:12 IST), skipping
-2026-12-27 06:22:01 IST outside scan window (now 2026-12-27 06:22 IST), skipping
-2026-12-27 06:32:00 IST outside scan window (now 2026-12-27 06:32 IST), skipping
-2026-12-27 06:42:00 IST outside scan window (now 2026-12-27 06:42 IST), skipping
-2026-12-27 06:52:00 IST outside scan window (now 2026-12-27 06:52 IST), skipping
-2026-12-27 07:02:00 IST outside scan window (now 2026-12-27 07:02 IST), skipping
-2026-12-27 07:12:00 IST outside scan window (now 2026-12-27 07:12 IST), skipping
-2026-12-27 07:22:00 IST outside scan window (now 2026-12-27 07:22 IST), skipping
 2026-12-27 07:32:01 IST outside scan window (now 2026-12-27 07:32 IST), skipping
 2026-12-27 07:42:01 IST outside scan window (now 2026-12-27 07:42 IST), skipping
 2026-12-27 07:52:01 IST outside scan window (now 2026-12-27 07:52 IST), skipping
@@ -498,3 +490,11 @@
 2026-12-27 09:34:55 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 09:34:55 IST webhook flush failed, pending kept
 2026-12-27 09:34:55 IST scan done: 22 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: YouTube Gaming Highlights Editor=0.0, Facebook Ads for Diclofenac Sales=0.0
+2026-12-27 09:36:49 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1798333583
+2026-12-27 09:36:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 09:36:51 IST fit 1.0/10 'Build Physical Products Ecommerce Store' matched=['web app', 'website']
+2026-12-27 09:36:51 IST pending: added 0, queue 20
+2026-12-27 09:36:54 IST webhook: flushing 10 (queue had 20)
+2026-12-27 09:36:54 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 09:36:54 IST webhook flush failed, pending kept
+2026-12-27 09:36:54 IST scan done: 22 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Physical Products Ecommerce Store=1.0
