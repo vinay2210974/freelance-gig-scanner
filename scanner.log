@@ -1,11 +1,3 @@
-2026-12-26 22:54:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-26 22:54:00 IST pending: added 0, queue 22
-2026-12-26 22:54:03 IST webhook: flushing 10 (queue had 22)
-2026-12-26 22:54:03 IST webhook HTTP 401 (10 gig(s))
-2026-12-26 22:54:03 IST webhook flush failed, pending kept
-2026-12-26 22:54:03 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-26 22:56:00 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798295134
-2026-12-26 22:56:00 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-26 22:56:00 IST pending: added 0, queue 22
 2026-12-26 22:56:03 IST webhook: flushing 10 (queue had 22)
 2026-12-26 22:56:03 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2026-12-27 08:40:53 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 08:40:53 IST webhook flush failed, pending kept
 2026-12-27 08:40:53 IST scan done: 15 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 08:42:48 IST freelancer.in API: 22/22 queries ok, 17 unique projects since 1798330343
+2026-12-27 08:42:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 08:42:50 IST fit 1.3/10 'Voice license - American woman 55+, YOUR OWN voice, private non-commercial app' matched=['ai']
+2026-12-27 08:42:50 IST pending: added 0, queue 20
+2026-12-27 08:42:53 IST webhook: flushing 10 (queue had 20)
+2026-12-27 08:42:53 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 08:42:53 IST webhook flush failed, pending kept
+2026-12-27 08:42:53 IST scan done: 17 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Voice license - American woman 55+, YOUR=1.3
