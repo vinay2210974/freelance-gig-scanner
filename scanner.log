@@ -1,14 +1,3 @@
-2026-12-27 20:25:54 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798372530
-2026-12-27 20:25:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 20:25:54 IST pending: added 0, queue 24
-2026-12-27 20:25:56 IST webhook: flushing 10 (queue had 24)
-2026-12-27 20:25:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 20:25:56 IST webhook flush failed, pending kept
-2026-12-27 20:25:56 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 20:27:54 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798372649
-2026-12-27 20:27:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 20:27:54 IST pending: added 0, queue 24
-2026-12-27 20:27:56 IST webhook: flushing 10 (queue had 24)
 2026-12-27 20:27:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 20:27:56 IST webhook flush failed, pending kept
 2026-12-27 20:27:56 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +487,14 @@
 2026-12-27 21:51:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 21:51:56 IST webhook flush failed, pending kept
 2026-12-27 21:51:56 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 21:53:54 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798377809
+2026-12-27 21:53:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 21:53:55 IST fit 0.0/10 'Colombia Asset Owner Lead Generation' matched=[]
+2026-12-27 21:53:57 IST fit 0.0/10 'Facebook Marketplace VIN Lead Automation' matched=['chatbot', 'api', 'automation', 'ai']
+2026-12-27 21:53:59 IST fit 0.0/10 'Website Copy for Online Sales' matched=['website']
+2026-12-27 21:54:00 IST fit 0.0/10 'Data Export and Analysis' matched=[]
+2026-12-27 21:54:00 IST pending: added 0, queue 25
+2026-12-27 21:54:02 IST webhook: flushing 10 (queue had 25)
+2026-12-27 21:54:03 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 21:54:03 IST webhook flush failed, pending kept
+2026-12-27 21:54:03 IST scan done: 40 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Colombia Asset Owner Lead Generation=0.0, Facebook Marketplace VIN Lead Automation=0.0, Website Copy for Online Sales=0.0, Data Export and Analysis=0.0
