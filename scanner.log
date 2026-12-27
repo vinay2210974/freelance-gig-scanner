@@ -1,10 +1,3 @@
-2026-12-27 10:06:55 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 10:06:55 IST webhook flush failed, pending kept
-2026-12-27 10:06:55 IST scan done: 29 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: UK Full-Stack Developer for Technical Ca=1.1, PlacePro project=0.0
-2026-12-27 10:08:50 IST freelancer.in API: 22/22 queries ok, 29 unique projects since 1798335502
-2026-12-27 10:08:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 10:08:50 IST pending: added 0, queue 21
-2026-12-27 10:08:53 IST webhook: flushing 10 (queue had 21)
 2026-12-27 10:08:54 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 10:08:54 IST webhook flush failed, pending kept
 2026-12-27 10:08:54 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-12-27 11:42:53 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 11:42:53 IST webhook flush failed, pending kept
 2026-12-27 11:42:53 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission Sales for Maths App=0.0
+2026-12-27 11:44:48 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798341262
+2026-12-27 11:44:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 11:44:48 IST pending: added 0, queue 22
+2026-12-27 11:44:51 IST webhook: flushing 10 (queue had 22)
+2026-12-27 11:44:51 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 11:44:51 IST webhook flush failed, pending kept
+2026-12-27 11:44:51 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
