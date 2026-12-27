@@ -1,10 +1,3 @@
-2026-12-27 13:24:53 IST webhook: flushing 10 (queue had 22)
-2026-12-27 13:24:54 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 13:24:54 IST webhook flush failed, pending kept
-2026-12-27 13:24:54 IST scan done: 38 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Athlete Creator Partners Wanted=0.0
-2026-12-27 13:26:48 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798347382
-2026-12-27 13:26:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 13:26:50 IST fit 0.0/10 'Philippines Factory Contact Research' matched=['website']
 2026-12-27 13:26:50 IST pending: added 0, queue 22
 2026-12-27 13:26:52 IST webhook: flushing 10 (queue had 22)
 2026-12-27 13:26:52 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-27 15:13:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 15:13:32 IST webhook flush failed, pending kept
 2026-12-27 15:13:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 15:15:29 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798353903
+2026-12-27 15:15:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 15:15:29 IST pending: added 0, queue 24
+2026-12-27 15:15:32 IST webhook: flushing 10 (queue had 24)
+2026-12-27 15:15:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 15:15:32 IST webhook flush failed, pending kept
+2026-12-27 15:15:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
