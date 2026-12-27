@@ -1,10 +1,3 @@
-2026-12-27 13:26:50 IST pending: added 0, queue 22
-2026-12-27 13:26:52 IST webhook: flushing 10 (queue had 22)
-2026-12-27 13:26:52 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 13:26:52 IST webhook flush failed, pending kept
-2026-12-27 13:26:52 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Philippines Factory Contact Research=0.0
-2026-12-27 13:28:49 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798347503
-2026-12-27 13:28:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 13:28:49 IST pending: added 0, queue 22
 2026-12-27 13:28:52 IST webhook: flushing 10 (queue had 22)
 2026-12-27 13:28:52 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-27 15:15:32 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 15:15:32 IST webhook flush failed, pending kept
 2026-12-27 15:15:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 15:17:28 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798354022
+2026-12-27 15:17:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 15:17:28 IST pending: added 0, queue 24
+2026-12-27 15:17:32 IST webhook: flushing 10 (queue had 24)
+2026-12-27 15:17:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 15:17:32 IST webhook flush failed, pending kept
+2026-12-27 15:17:32 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
