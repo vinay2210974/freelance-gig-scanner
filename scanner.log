@@ -1,10 +1,3 @@
-2026-12-27 17:37:32 IST fit 0.0/10 'Connect Adult Cam Sites to OBS' matched=[]
-2026-12-27 17:37:32 IST pending: added 0, queue 24
-2026-12-27 17:37:36 IST webhook: flushing 10 (queue had 24)
-2026-12-27 17:37:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 17:37:36 IST webhook flush failed, pending kept
-2026-12-27 17:37:36 IST scan done: 33 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Instagram AI Makeup Preview Filter=4.3, Connect Adult Cam Sites to OBS=0.0
-2026-12-27 17:39:29 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798362544
 2026-12-27 17:39:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 17:39:29 IST pending: added 0, queue 24
 2026-12-27 17:39:33 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +491,10 @@
 2026-12-27 19:05:33 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 19:05:33 IST webhook flush failed, pending kept
 2026-12-27 19:05:33 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 19:07:29 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798367823
+2026-12-27 19:07:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 19:07:29 IST pending: added 0, queue 24
+2026-12-27 19:07:32 IST webhook: flushing 10 (queue had 24)
+2026-12-27 19:07:33 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 19:07:33 IST webhook flush failed, pending kept
+2026-12-27 19:07:33 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
