@@ -1,10 +1,3 @@
-2026-12-27 16:47:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 16:47:29 IST pending: added 0, queue 24
-2026-12-27 16:47:32 IST webhook: flushing 10 (queue had 24)
-2026-12-27 16:47:33 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 16:47:33 IST webhook flush failed, pending kept
-2026-12-27 16:47:33 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 16:49:29 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798359544
 2026-12-27 16:49:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 16:49:29 IST pending: added 0, queue 24
 2026-12-27 16:49:32 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +491,10 @@
 2026-12-27 18:11:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 18:11:34 IST webhook flush failed, pending kept
 2026-12-27 18:11:34 IST scan done: 29 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Informational Website Development - 27/1=0.0
+2026-12-27 18:13:28 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798364583
+2026-12-27 18:13:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 18:13:28 IST pending: added 0, queue 23
+2026-12-27 18:13:31 IST webhook: flushing 10 (queue had 23)
+2026-12-27 18:13:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 18:13:32 IST webhook flush failed, pending kept
+2026-12-27 18:13:32 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
