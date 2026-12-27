@@ -1,10 +1,3 @@
-2026-12-27 21:23:57 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Local Networking App Development=0.0
-2026-12-27 21:25:54 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798376130
-2026-12-27 21:25:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 21:25:54 IST pending: added 0, queue 24
-2026-12-27 21:25:56 IST webhook: flushing 10 (queue had 24)
-2026-12-27 21:25:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 21:25:56 IST webhook flush failed, pending kept
 2026-12-27 21:25:56 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-27 21:27:53 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798376249
 2026-12-27 21:27:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-27 22:49:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 22:49:56 IST webhook flush failed, pending kept
 2026-12-27 22:49:56 IST scan done: 41 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 22:51:53 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798381289
+2026-12-27 22:51:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 22:51:53 IST pending: added 0, queue 25
+2026-12-27 22:51:56 IST webhook: flushing 10 (queue had 25)
+2026-12-27 22:51:56 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 22:51:56 IST webhook flush failed, pending kept
+2026-12-27 22:51:56 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
