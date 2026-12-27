@@ -1,10 +1,3 @@
-2026-12-27 20:21:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 20:21:53 IST pending: added 0, queue 24
-2026-12-27 20:21:55 IST webhook: flushing 10 (queue had 24)
-2026-12-27 20:21:55 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 20:21:55 IST webhook flush failed, pending kept
-2026-12-27 20:21:55 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 20:23:54 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798372409
 2026-12-27 20:23:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 20:23:55 IST fit 0.0/10 'Manual Vyapar Sales Invoice Creation' matched=[]
 2026-12-27 20:23:55 IST pending: added 0, queue 24
@@ -498,3 +491,10 @@
 2026-12-27 21:47:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 21:47:56 IST webhook flush failed, pending kept
 2026-12-27 21:47:56 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-27 21:49:53 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798377569
+2026-12-27 21:49:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-27 21:49:53 IST pending: added 0, queue 25
+2026-12-27 21:49:55 IST webhook: flushing 10 (queue had 25)
+2026-12-27 21:49:56 IST webhook HTTP 401 (10 gig(s))
+2026-12-27 21:49:56 IST webhook flush failed, pending kept
+2026-12-27 21:49:56 IST scan done: 37 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
