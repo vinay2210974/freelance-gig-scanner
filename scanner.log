@@ -1,10 +1,3 @@
-2026-12-28 17:55:17 IST scan done: 93 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Wholesale Mobile App Development=3.8
-2026-12-28 17:57:10 IST freelancer.in API: 22/22 queries ok, 95 unique projects since 1798450004
-2026-12-28 17:57:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 17:57:12 IST fit 0.0/10 'Colour Prediction Game Platform' matched=['dashboard', 'website']
-2026-12-28 17:57:14 IST fit 0.0/10 'Colour Prediction Game Platform -- 2' matched=['dashboard', 'website']
-2026-12-28 17:57:14 IST pending: added 0, queue 24
-2026-12-28 17:57:17 IST webhook: flushing 10 (queue had 24)
 2026-12-28 17:57:17 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 17:57:17 IST webhook flush failed, pending kept
 2026-12-28 17:57:17 IST scan done: 95 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Colour Prediction Game Platform=0.0, Colour Prediction Game Platform -- 2=0.0
@@ -498,3 +491,10 @@
 2026-12-28 19:23:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 19:23:34 IST webhook flush failed, pending kept
 2026-12-28 19:23:34 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 19:25:32 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1798455307
+2026-12-28 19:25:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 19:25:32 IST pending: added 0, queue 24
+2026-12-28 19:25:34 IST webhook: flushing 10 (queue had 24)
+2026-12-28 19:25:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 19:25:34 IST webhook flush failed, pending kept
+2026-12-28 19:25:34 IST scan done: 79 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
