@@ -1,10 +1,3 @@
-2026-12-28 15:33:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 15:33:12 IST fit 1.0/10 'Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa' matched=['ai lead gen', 'website', 'scraping', 'ai']
-2026-12-28 15:33:13 IST fit 1.1/10 'Realistic AI Reels for Help App' matched=['ai']
-2026-12-28 15:33:15 IST fit 0.0/10 'Create 3 Video Reels for Facebook -- 2' matched=['ai']
-2026-12-28 15:33:17 IST fit 0.6/10 'Source Authentic Estonian Documents' matched=['website', 'ai']
-2026-12-28 15:33:18 IST fit 0.0/10 'Create Faceless Casino YouTube Videos' matched=['ai']
-2026-12-28 15:33:18 IST pending: added 0, queue 25
 2026-12-28 15:33:22 IST webhook: flushing 10 (queue had 25)
 2026-12-28 15:33:22 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 15:33:22 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-28 16:55:16 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 16:55:16 IST webhook flush failed, pending kept
 2026-12-28 16:55:16 IST scan done: 88 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Source Authentic Khmer Documents for AI=0.9, Custom Client Investment & Portfolio Man=0.0
+2026-12-28 16:57:12 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1798446404
+2026-12-28 16:57:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 16:57:12 IST pending: added 0, queue 24
+2026-12-28 16:57:16 IST webhook: flushing 10 (queue had 24)
+2026-12-28 16:57:16 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 16:57:16 IST webhook flush failed, pending kept
+2026-12-28 16:57:16 IST scan done: 88 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
