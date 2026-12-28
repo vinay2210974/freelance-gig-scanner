@@ -1,11 +1,3 @@
-2026-12-28 11:40:38 IST pending: added 0, queue 25
-2026-12-28 11:40:42 IST webhook: flushing 10 (queue had 25)
-2026-12-28 11:40:42 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 11:40:42 IST webhook flush failed, pending kept
-2026-12-28 11:40:42 IST scan done: 38 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 11:42:39 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798427533
-2026-12-28 11:42:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 11:42:39 IST pending: added 0, queue 25
 2026-12-28 11:42:42 IST webhook: flushing 10 (queue had 25)
 2026-12-28 11:42:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 11:42:43 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-28 13:03:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 13:03:13 IST webhook flush failed, pending kept
 2026-12-28 13:03:13 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 13:05:08 IST freelancer.in API: 22/22 queries ok, 70 unique projects since 1798432483
+2026-12-28 13:05:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 13:05:10 IST fit 0.8/10 'Outbound Telecom Sales Agent — $100 First Sale, $50 Per Sale After' matched=[]
+2026-12-28 13:05:10 IST pending: added 0, queue 25
+2026-12-28 13:05:14 IST webhook: flushing 10 (queue had 25)
+2026-12-28 13:05:14 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 13:05:14 IST webhook flush failed, pending kept
+2026-12-28 13:05:14 IST scan done: 70 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Outbound Telecom Sales Agent — $100 Firs=0.8
