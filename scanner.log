@@ -1,10 +1,3 @@
-2026-12-28 08:03:07 IST fit 0.0/10 'Insta 360° X5/X6 Camera Capture' matched=[]
-2026-12-28 08:03:09 IST fit 0.0/10 'Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads' matched=['website', 'whatsapp']
-2026-12-28 08:03:10 IST fit 2.1/10 'Combine Code Into Complete Workflow' matched=['api', 'automation']
-2026-12-28 08:03:12 IST fit 0.0/10 'Spanish Marketing Content Creation' matched=[]
-2026-12-28 08:03:13 IST fit 1.3/10 'Modest Running Top Product Development' matched=['website', 'ai']
-2026-12-28 08:03:15 IST fit 0.0/10 '500 High-Authority EdTech Backlinks DA 50+' matched=['website']
-2026-12-28 08:03:16 IST fit 0.3/10 'Brazilian Portuguese Audiobook Narration' matched=[]
 2026-12-28 08:03:18 IST fit 0.0/10 'Facebook Ads campaign for Medicine Orders' matched=['whatsapp']
 2026-12-28 08:03:18 IST pending: added 0, queue 26
 2026-12-28 08:03:21 IST webhook: drop oauth/Zero-Trust-Security-Architecture-Expert live bids 41 status active
@@ -498,3 +491,10 @@
 2026-12-28 09:24:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 09:24:43 IST webhook flush failed, pending kept
 2026-12-28 09:24:43 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 09:26:39 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1798419373
+2026-12-28 09:26:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 09:26:39 IST pending: added 0, queue 26
+2026-12-28 09:26:43 IST webhook: flushing 10 (queue had 26)
+2026-12-28 09:26:43 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 09:26:43 IST webhook flush failed, pending kept
+2026-12-28 09:26:43 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
