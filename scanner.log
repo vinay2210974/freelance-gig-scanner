@@ -1,10 +1,3 @@
-2026-12-28 09:00:42 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 09:02:39 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798417933
-2026-12-28 09:02:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 09:02:40 IST fit 1.6/10 'Recruit German Speakers for AI Voices' matched=['ai']
-2026-12-28 09:02:42 IST fit 0.0/10 'US Insta360 X5 or X6 Owners for Paid POV Recording' matched=['ai']
-2026-12-28 09:02:42 IST pending: added 0, queue 26
-2026-12-28 09:02:46 IST webhook: flushing 10 (queue had 26)
 2026-12-28 09:02:46 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 09:02:46 IST webhook flush failed, pending kept
 2026-12-28 09:02:46 IST scan done: 25 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Recruit German Speakers for AI Voices=1.6, US Insta360 X5 or X6 Owners for Paid POV=0.0
@@ -498,3 +491,10 @@
 2026-12-28 10:22:44 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 10:22:44 IST webhook flush failed, pending kept
 2026-12-28 10:22:44 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create High-Converting Performance Video=0.0
+2026-12-28 10:24:39 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1798422853
+2026-12-28 10:24:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 10:24:39 IST pending: added 0, queue 25
+2026-12-28 10:24:42 IST webhook: flushing 10 (queue had 25)
+2026-12-28 10:24:43 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 10:24:43 IST webhook flush failed, pending kept
+2026-12-28 10:24:43 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
