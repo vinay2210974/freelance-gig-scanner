@@ -1,12 +1,3 @@
-2026-12-28 16:53:10 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1798446164
-2026-12-28 16:53:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 16:53:10 IST pending: added 0, queue 25
-2026-12-28 16:53:11 IST webhook: drop business-development/BDM-ERP-Software-Development-Projects live bids 24 status frozen
-2026-12-28 16:53:13 IST webhook: flushing 10 (queue had 24)
-2026-12-28 16:53:13 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 16:53:13 IST webhook flush failed, pending kept
-2026-12-28 16:53:13 IST scan done: 89 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 16:55:09 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1798446283
 2026-12-28 16:55:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-28 16:55:11 IST fit 0.9/10 'Source Authentic Khmer Documents for AI' matched=['website', 'ai']
 2026-12-28 16:55:12 IST fit 0.0/10 'Custom Client Investment & Portfolio Management Software' matched=['dashboard', 'whatsapp']
@@ -498,3 +489,12 @@
 2026-12-28 18:15:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 18:15:35 IST webhook flush failed, pending kept
 2026-12-28 18:15:35 IST scan done: 85 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hotel Listings on Indian Business Direct=1.6
+2026-12-28 18:17:31 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1798451226
+2026-12-28 18:17:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 18:17:32 IST fit 0.0/10 'Secure Website Access Review' matched=['website']
+2026-12-28 18:17:34 IST fit 0.0/10 'Devotional Inspirational Music Streaming App Development' matched=[]
+2026-12-28 18:17:34 IST pending: added 0, queue 24
+2026-12-28 18:17:36 IST webhook: flushing 10 (queue had 24)
+2026-12-28 18:17:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 18:17:36 IST webhook flush failed, pending kept
+2026-12-28 18:17:36 IST scan done: 85 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Secure Website Access Review=0.0, Devotional Inspirational Music Streaming=0.0
