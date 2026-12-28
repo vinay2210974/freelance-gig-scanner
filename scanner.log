@@ -1,11 +1,3 @@
-2026-12-28 18:23:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 18:23:35 IST webhook flush failed, pending kept
-2026-12-28 18:23:35 IST scan done: 82 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Mobile App in Replit=0.0
-2026-12-28 18:25:31 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1798451706
-2026-12-28 18:25:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 18:25:32 IST fit 0.0/10 'High End 3D CGI Jewelry Animation for Luxury Diamond Brand' matched=['website']
-2026-12-28 18:25:32 IST pending: added 0, queue 24
-2026-12-28 18:25:34 IST webhook: flushing 10 (queue had 24)
 2026-12-28 18:25:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 18:25:34 IST webhook flush failed, pending kept
 2026-12-28 18:25:34 IST scan done: 81 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: High End 3D CGI Jewelry Animation for Lu=0.0
@@ -498,3 +490,11 @@
 2026-12-28 19:51:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 19:51:37 IST webhook flush failed, pending kept
 2026-12-28 19:51:37 IST scan done: 90 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Source Māori School Learning Materials=1.4
+2026-12-28 19:53:33 IST freelancer.in API: 22/22 queries ok, 90 unique projects since 1798456988
+2026-12-28 19:53:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 19:53:34 IST fit 0.0/10 'NinjaTrader ATM Alert Automation' matched=['automation']
+2026-12-28 19:53:34 IST pending: added 0, queue 24
+2026-12-28 19:53:36 IST webhook: flushing 10 (queue had 24)
+2026-12-28 19:53:37 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 19:53:37 IST webhook flush failed, pending kept
+2026-12-28 19:53:37 IST scan done: 90 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: NinjaTrader ATM Alert Automation=0.0
