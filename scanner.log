@@ -1,11 +1,3 @@
-2026-12-28 19:21:34 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 19:21:34 IST webhook flush failed, pending kept
-2026-12-28 19:21:34 IST scan done: 77 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 19:23:32 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798455187
-2026-12-28 19:23:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 19:23:32 IST pending: added 0, queue 24
-2026-12-28 19:23:34 IST webhook: flushing 10 (queue had 24)
-2026-12-28 19:23:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 19:23:34 IST webhook flush failed, pending kept
 2026-12-28 19:23:34 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-28 19:25:32 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1798455307
@@ -498,3 +490,11 @@
 2026-12-28 20:49:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 20:49:36 IST webhook flush failed, pending kept
 2026-12-28 20:49:36 IST scan done: 78 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 20:51:33 IST freelancer.in API: 22/22 queries ok, 79 unique projects since 1798460468
+2026-12-28 20:51:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 20:51:34 IST fit 7.8/10 'AI-Powered Task Management App' matched=['chatbot', 'automation workflow', 'automation', 'ai', 'ai integration']
+2026-12-28 20:51:34 IST pending: added 1, queue 26
+2026-12-28 20:51:37 IST webhook: flushing 10 (queue had 26)
+2026-12-28 20:51:37 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 20:51:37 IST webhook flush failed, pending kept
+2026-12-28 20:51:37 IST scan done: 79 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI-Powered Task Management App=7.8
