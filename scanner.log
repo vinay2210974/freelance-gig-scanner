@@ -1,10 +1,3 @@
-2026-12-28 17:55:12 IST freelancer.in API: 22/22 queries ok, 93 unique projects since 1798449883
-2026-12-28 17:55:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 17:55:13 IST fit 3.8/10 'B2B Wholesale Mobile App Development' matched=['dashboard', 'api integration', 'api']
-2026-12-28 17:55:13 IST pending: added 0, queue 24
-2026-12-28 17:55:17 IST webhook: flushing 10 (queue had 24)
-2026-12-28 17:55:17 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 17:55:17 IST webhook flush failed, pending kept
 2026-12-28 17:55:17 IST scan done: 93 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Wholesale Mobile App Development=3.8
 2026-12-28 17:57:10 IST freelancer.in API: 22/22 queries ok, 95 unique projects since 1798450004
 2026-12-28 17:57:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-28 19:21:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 19:21:34 IST webhook flush failed, pending kept
 2026-12-28 19:21:34 IST scan done: 77 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 19:23:32 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798455187
+2026-12-28 19:23:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 19:23:32 IST pending: added 0, queue 24
+2026-12-28 19:23:34 IST webhook: flushing 10 (queue had 24)
+2026-12-28 19:23:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 19:23:34 IST webhook flush failed, pending kept
+2026-12-28 19:23:34 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
