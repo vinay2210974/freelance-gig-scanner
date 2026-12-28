@@ -1,10 +1,3 @@
-2026-12-28 16:35:13 IST fit 2.0/10 'Drive SaaS Paid Customer Growth' matched=['website', 'automation', 'ai']
-2026-12-28 16:35:13 IST pending: added 0, queue 25
-2026-12-28 16:35:17 IST webhook: flushing 10 (queue had 25)
-2026-12-28 16:35:17 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 16:35:17 IST webhook flush failed, pending kept
-2026-12-28 16:35:17 IST scan done: 90 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Professional Recruitment Agency Website=0.0, Drive SaaS Paid Customer Growth=2.0
-2026-12-28 16:37:09 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1798445204
 2026-12-28 16:37:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-28 16:37:09 IST pending: added 0, queue 25
 2026-12-28 16:37:13 IST webhook: flushing 10 (queue had 25)
@@ -498,3 +491,10 @@
 2026-12-28 17:57:17 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 17:57:17 IST webhook flush failed, pending kept
 2026-12-28 17:57:17 IST scan done: 95 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Colour Prediction Game Platform=0.0, Colour Prediction Game Platform -- 2=0.0
+2026-12-28 17:59:10 IST freelancer.in API: 22/22 queries ok, 95 unique projects since 1798450124
+2026-12-28 17:59:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 17:59:10 IST pending: added 0, queue 24
+2026-12-28 17:59:14 IST webhook: flushing 10 (queue had 24)
+2026-12-28 17:59:14 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 17:59:14 IST webhook flush failed, pending kept
+2026-12-28 17:59:14 IST scan done: 95 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
