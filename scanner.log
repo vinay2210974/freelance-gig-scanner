@@ -1,36 +1,3 @@
-2026-12-27 22:23:54 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798379610
-2026-12-27 22:23:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 22:23:56 IST fit 0.0/10 'Affiliate Sales Reps for YouTube Video Ads' matched=['ai']
-2026-12-27 22:23:57 IST fit 0.0/10 'Clear Service Description Writing' matched=['website']
-2026-12-27 22:23:59 IST fit 0.0/10 'No-Code Website Update Specialist' matched=['website']
-2026-12-27 22:23:59 IST pending: added 0, queue 26
-2026-12-27 22:24:01 IST webhook: drop erp/Complete-Frappe-ERP-full-setup live bids 71 status active
-2026-12-27 22:24:01 IST webhook: flushing 10 (queue had 25)
-2026-12-27 22:24:01 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 22:24:01 IST webhook flush failed, pending kept
-2026-12-27 22:24:01 IST scan done: 40 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Affiliate Sales Reps for YouTube Video A=0.0, Clear Service Description Writing=0.0, No-Code Website Update Specialist=0.0
-2026-12-27 22:25:54 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798379730
-2026-12-27 22:25:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 22:25:56 IST fit 1.2/10 'Social Media Growth Specialist' matched=['website', 'ai']
-2026-12-27 22:25:56 IST pending: added 0, queue 25
-2026-12-27 22:25:58 IST webhook: flushing 10 (queue had 25)
-2026-12-27 22:25:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 22:25:58 IST webhook flush failed, pending kept
-2026-12-27 22:25:58 IST scan done: 39 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Social Media Growth Specialist=1.2
-2026-12-27 22:27:54 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798379849
-2026-12-27 22:27:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 22:27:54 IST pending: added 0, queue 25
-2026-12-27 22:27:56 IST webhook: flushing 10 (queue had 25)
-2026-12-27 22:27:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 22:27:56 IST webhook flush failed, pending kept
-2026-12-27 22:27:56 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 22:29:54 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798379970
-2026-12-27 22:29:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 22:29:56 IST fit 0.0/10 'Export and Analyze Financial Data' matched=[]
-2026-12-27 22:29:57 IST fit 0.0/10 'Social Media Growth Campaign' matched=['website']
-2026-12-27 22:29:57 IST pending: added 0, queue 25
-2026-12-27 22:30:00 IST webhook: flushing 10 (queue had 25)
-2026-12-27 22:30:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-27 22:30:00 IST webhook flush failed, pending kept
 2026-12-27 22:30:00 IST scan done: 41 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Export and Analyze Financial Data=0.0, Social Media Growth Campaign=0.0
 2026-12-27 22:31:54 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798380089
@@ -498,3 +465,36 @@
 2026-12-28 07:32:12 IST outside scan window (now 2026-12-28 07:32 IST), skipping
 2026-12-28 07:42:13 IST outside scan window (now 2026-12-28 07:42 IST), skipping
 2026-12-28 07:52:12 IST outside scan window (now 2026-12-28 07:52 IST), skipping
+2026-12-28 08:02:39 IST freelancer.in API: 22/22 queries ok, 86 unique projects since 1798394069
+2026-12-28 08:02:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 08:02:41 IST fit 2.1/10 'Broker Statements and Connection Link' matched=['python', 'api', 'website', 'ai']
+2026-12-28 08:02:42 IST fit 0.0/10 'Commission Sales Rep for Video Clients' matched=['ai']
+2026-12-28 08:02:44 IST fit 0.0/10 'Permit Drawings for Two-Story Home' matched=['ai']
+2026-12-28 08:02:45 IST fit 2.5/10 'Adult Talent Research & Lead Gen' matched=['gpt']
+2026-12-28 08:02:47 IST fit 0.0/10 'Publisher Controller 10 -- 4' matched=['website']
+2026-12-28 08:02:49 IST fit 0.0/10 'Remote Eyewear Affiliate Promoters Wanted' matched=['website']
+2026-12-28 08:02:50 IST fit 0.0/10 'Find Email Newsletter Affiliate Partners' matched=[]
+2026-12-28 08:02:52 IST fit 0.0/10 'Telecaller / Sales Caller for International Clients (Work From Home, Commission Based) -- 2' matched=['website']
+2026-12-28 08:02:53 IST fit 0.0/10 'Technical Lead & B2B Sales: Onboard 10 Paid Software Studio Clients in 30 Days' matched=['ai']
+2026-12-28 08:02:55 IST fit 0.0/10 'Marketers for a new product with worldwide reach' matched=[]
+2026-12-28 08:02:56 IST fit 0.8/10 'Mental Health Program Sales Agent' matched=[]
+2026-12-28 08:02:58 IST fit 1.6/10 "Post the replies we write on our brand's X account, 10 minutes a day" matched=['automation', 'ai']
+2026-12-28 08:02:59 IST fit 1.1/10 'Indonesian CAD/CAM Files for AI Training' matched=['ai']
+2026-12-28 08:03:01 IST fit 0.0/10 'B2B Software Sales Lead Generation' matched=['ai']
+2026-12-28 08:03:02 IST fit 0.0/10 'Funny YouTube Shorts Editing' matched=[]
+2026-12-28 08:03:04 IST fit 0.0/10 'Polish Blender Character for Games' matched=['ai']
+2026-12-28 08:03:06 IST fit 0.0/10 '25 Android testers for my app (Google Play closed test, 14 days)' matched=[]
+2026-12-28 08:03:07 IST fit 0.0/10 'Insta 360° X5/X6 Camera Capture' matched=[]
+2026-12-28 08:03:09 IST fit 0.0/10 'Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads' matched=['website', 'whatsapp']
+2026-12-28 08:03:10 IST fit 2.1/10 'Combine Code Into Complete Workflow' matched=['api', 'automation']
+2026-12-28 08:03:12 IST fit 0.0/10 'Spanish Marketing Content Creation' matched=[]
+2026-12-28 08:03:13 IST fit 1.3/10 'Modest Running Top Product Development' matched=['website', 'ai']
+2026-12-28 08:03:15 IST fit 0.0/10 '500 High-Authority EdTech Backlinks DA 50+' matched=['website']
+2026-12-28 08:03:16 IST fit 0.3/10 'Brazilian Portuguese Audiobook Narration' matched=[]
+2026-12-28 08:03:18 IST fit 0.0/10 'Facebook Ads campaign for Medicine Orders' matched=['whatsapp']
+2026-12-28 08:03:18 IST pending: added 0, queue 26
+2026-12-28 08:03:21 IST webhook: drop oauth/Zero-Trust-Security-Architecture-Expert live bids 41 status active
+2026-12-28 08:03:22 IST webhook: flushing 10 (queue had 25)
+2026-12-28 08:03:22 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 08:03:22 IST webhook flush failed, pending kept
+2026-12-28 08:03:22 IST scan done: 86 fetched, 25 page-checked, 25 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Broker Statements and Connection Link=2.1, Commission Sales Rep for Video Clients=0.0, Permit Drawings for Two-Story Home=0.0, Adult Talent Research & Lead Gen=2.5, Publisher Controller 10 -- 4=0.0, Remote Eyewear Affiliate Promoters Wante=0.0, Find Email Newsletter Affiliate Partners=0.0, Telecaller / Sales Caller for Internatio=0.0, Technical Lead & B2B Sales: Onboard 10 P=0.0, Marketers for a new product with worldwi=0.0, Mental Health Program Sales Agent=0.8, Post the replies we write on our brand's=1.6, Indonesian CAD/CAM Files for AI Training=1.1, B2B Software Sales Lead Generation=0.0, Funny YouTube Shorts Editing=0.0, Polish Blender Character for Games=0.0, 25 Android testers for my app (Google Pl=0.0, Insta 360° X5/X6 Camera Capture=0.0, Meta Ads Pilot for siwan gopalganj chhap=0.0, Combine Code Into Complete Workflow=2.1, Spanish Marketing Content Creation=0.0, Modest Running Top Product Development=1.3, 500 High-Authority EdTech Backlinks DA 5=0.0, Brazilian Portuguese Audiobook Narration=0.3, Facebook Ads campaign for Medicine Order=0.0
