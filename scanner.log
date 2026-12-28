@@ -1,11 +1,3 @@
-2026-12-28 20:17:35 IST webhook: flushing 10 (queue had 25)
-2026-12-28 20:17:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 20:17:35 IST webhook flush failed, pending kept
-2026-12-28 20:17:35 IST scan done: 91 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 20:19:33 IST freelancer.in API: 22/22 queries ok, 93 unique projects since 1798458548
-2026-12-28 20:19:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 20:19:35 IST fit 0.8/10 'Junior to Mid-Level Software Engineer (Remote) -- 2' matched=['api', 'web app', 'ai']
-2026-12-28 20:19:35 IST pending: added 0, queue 25
 2026-12-28 20:19:37 IST webhook: flushing 10 (queue had 25)
 2026-12-28 20:19:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 20:19:37 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-28 21:41:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 21:41:37 IST webhook flush failed, pending kept
 2026-12-28 21:41:37 IST scan done: 84 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 21:43:33 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1798463588
+2026-12-28 21:43:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 21:43:35 IST fit 6.0/10 'Build Long-Running AI Agent Startup' matched=['ai agent', 'chatbot', 'dashboard', 'website', 'automation', 'ai']
+2026-12-28 21:43:35 IST pending: added 1, queue 26
+2026-12-28 21:43:37 IST webhook: flushing 10 (queue had 26)
+2026-12-28 21:43:37 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 21:43:37 IST webhook flush failed, pending kept
+2026-12-28 21:43:37 IST scan done: 85 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Build Long-Running AI Agent Startup=6.0
