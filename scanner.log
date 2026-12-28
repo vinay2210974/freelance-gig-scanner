@@ -1,12 +1,3 @@
-2026-12-28 18:07:13 IST scan done: 90 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 18:09:10 IST freelancer.in API: 22/22 queries ok, 88 unique projects since 1798450724
-2026-12-28 18:09:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 18:09:10 IST pending: added 0, queue 24
-2026-12-28 18:09:13 IST webhook: flushing 10 (queue had 24)
-2026-12-28 18:09:13 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 18:09:13 IST webhook flush failed, pending kept
-2026-12-28 18:09:13 IST scan done: 88 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 18:11:10 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1798450844
 2026-12-28 18:11:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-28 18:11:10 IST pending: added 0, queue 24
 2026-12-28 18:11:14 IST webhook: flushing 10 (queue had 24)
@@ -498,3 +489,12 @@
 2026-12-28 19:35:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 19:35:36 IST webhook flush failed, pending kept
 2026-12-28 19:35:36 IST scan done: 83 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build ShopMitra Fashion Store=0.0
+2026-12-28 19:37:33 IST freelancer.in API: 22/22 queries ok, 84 unique projects since 1798456028
+2026-12-28 19:37:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 19:37:34 IST fit 3.1/10 'Create AcquiGauge Sales Videos' matched=['ai calling']
+2026-12-28 19:37:36 IST fit 0.0/10 'Pixel-Art Sprite Creator Tool' matched=[]
+2026-12-28 19:37:36 IST pending: added 0, queue 24
+2026-12-28 19:37:38 IST webhook: flushing 10 (queue had 24)
+2026-12-28 19:37:38 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 19:37:38 IST webhook flush failed, pending kept
+2026-12-28 19:37:38 IST scan done: 84 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create AcquiGauge Sales Videos=3.1, Pixel-Art Sprite Creator Tool=0.0
