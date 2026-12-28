@@ -1,10 +1,3 @@
-2026-12-28 08:14:39 IST freelancer.in API: 22/22 queries ok, 27 unique projects since 1798415053
-2026-12-28 08:14:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 08:14:41 IST fit 2.0/10 'Tiranga pay' matched=['dashboard', 'api integration', 'api']
-2026-12-28 08:14:41 IST pending: added 0, queue 25
-2026-12-28 08:14:44 IST webhook: flushing 10 (queue had 25)
-2026-12-28 08:14:45 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 08:14:45 IST webhook flush failed, pending kept
 2026-12-28 08:14:45 IST scan done: 27 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tiranga pay=2.0
 2026-12-28 08:16:39 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798415173
 2026-12-28 08:16:39 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-28 09:38:42 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 09:38:42 IST webhook flush failed, pending kept
 2026-12-28 09:38:42 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 09:40:38 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1798420212
+2026-12-28 09:40:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 09:40:38 IST pending: added 0, queue 26
+2026-12-28 09:40:42 IST webhook: flushing 10 (queue had 26)
+2026-12-28 09:40:42 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 09:40:42 IST webhook flush failed, pending kept
+2026-12-28 09:40:42 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
