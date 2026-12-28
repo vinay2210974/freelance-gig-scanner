@@ -1,11 +1,3 @@
-2026-12-28 13:41:13 IST scan done: 81 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 13:43:09 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798434763
-2026-12-28 13:43:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 13:43:11 IST fit 0.0/10 'Shopify Rental Site Development' matched=['web app', 'website']
-2026-12-28 13:43:11 IST pending: added 0, queue 25
-2026-12-28 13:43:15 IST webhook: flushing 10 (queue had 25)
-2026-12-28 13:43:15 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 13:43:15 IST webhook flush failed, pending kept
 2026-12-28 13:43:15 IST scan done: 82 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Shopify Rental Site Development=0.0
 2026-12-28 13:45:10 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798434884
 2026-12-28 13:45:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-28 15:07:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 15:07:13 IST webhook flush failed, pending kept
 2026-12-28 15:07:13 IST scan done: 80 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 15:09:09 IST freelancer.in API: 22/22 queries ok, 81 unique projects since 1798439924
+2026-12-28 15:09:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 15:09:11 IST fit 0.4/10 'Creating Romanian Company Database -- 3' matched=['scraping']
+2026-12-28 15:09:11 IST pending: added 0, queue 25
+2026-12-28 15:09:14 IST webhook: flushing 10 (queue had 25)
+2026-12-28 15:09:14 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 15:09:14 IST webhook flush failed, pending kept
+2026-12-28 15:09:14 IST scan done: 81 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Creating Romanian Company Database -- 3=0.4
