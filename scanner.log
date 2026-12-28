@@ -1,12 +1,3 @@
-2026-12-27 23:01:54 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798381889
-2026-12-27 23:01:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-27 23:01:54 IST pending: added 0, queue 25
-2026-12-27 23:01:56 IST webhook: flushing 10 (queue had 25)
-2026-12-27 23:01:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-27 23:01:56 IST webhook flush failed, pending kept
-2026-12-27 23:01:56 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-27 23:03:53 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798382009
-2026-12-27 23:03:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-27 23:03:55 IST fit 0.0/10 'Professional Product Promotion Banner' matched=['website']
 2026-12-27 23:03:55 IST pending: added 0, queue 25
 2026-12-27 23:03:57 IST webhook: flushing 10 (queue had 25)
@@ -498,3 +489,12 @@
 2026-12-28 08:34:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 08:34:43 IST webhook flush failed, pending kept
 2026-12-28 08:34:43 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 08:36:38 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798416372
+2026-12-28 08:36:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 08:36:40 IST fit 0.0/10 'Google Sheets Payment Totals Button' matched=['website', 'ai']
+2026-12-28 08:36:41 IST fit 0.1/10 'WhatsApp Privacy and Reporting Guidance' matched=['whatsapp']
+2026-12-28 08:36:41 IST pending: added 0, queue 26
+2026-12-28 08:36:45 IST webhook: flushing 10 (queue had 26)
+2026-12-28 08:36:46 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 08:36:46 IST webhook flush failed, pending kept
+2026-12-28 08:36:46 IST scan done: 26 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Google Sheets Payment Totals Button=0.0, WhatsApp Privacy and Reporting Guidance=0.1
