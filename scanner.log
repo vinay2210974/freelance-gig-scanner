@@ -1,10 +1,3 @@
-2026-12-28 13:35:14 IST webhook flush failed, pending kept
-2026-12-28 13:35:14 IST scan done: 82 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Internal Travel CRM=0.0
-2026-12-28 13:37:08 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798434403
-2026-12-28 13:37:08 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 13:37:08 IST pending: added 0, queue 25
-2026-12-28 13:37:11 IST webhook: flushing 10 (queue had 25)
-2026-12-28 13:37:11 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 13:37:11 IST webhook flush failed, pending kept
 2026-12-28 13:37:11 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-28 13:39:09 IST freelancer.in API: 22/22 queries ok, 84 unique projects since 1798434523
@@ -498,3 +491,10 @@
 2026-12-28 15:01:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 15:01:13 IST webhook flush failed, pending kept
 2026-12-28 15:01:13 IST scan done: 83 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 15:03:09 IST freelancer.in API: 22/22 queries ok, 83 unique projects since 1798439563
+2026-12-28 15:03:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 15:03:09 IST pending: added 0, queue 25
+2026-12-28 15:03:13 IST webhook: flushing 10 (queue had 25)
+2026-12-28 15:03:13 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 15:03:13 IST webhook flush failed, pending kept
+2026-12-28 15:03:13 IST scan done: 83 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
