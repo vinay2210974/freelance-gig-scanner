@@ -1,11 +1,3 @@
-2026-12-28 15:41:14 IST webhook flush failed, pending kept
-2026-12-28 15:41:14 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 15:43:10 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798441963
-2026-12-28 15:43:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 15:43:10 IST pending: added 0, queue 25
-2026-12-28 15:43:13 IST webhook: flushing 10 (queue had 25)
-2026-12-28 15:43:13 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 15:43:13 IST webhook flush failed, pending kept
 2026-12-28 15:43:13 IST scan done: 82 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-28 15:45:10 IST freelancer.in API: 22/22 queries ok, 82 unique projects since 1798442084
 2026-12-28 15:45:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-28 17:05:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 17:05:13 IST webhook flush failed, pending kept
 2026-12-28 17:05:13 IST scan done: 91 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-28 17:07:10 IST freelancer.in API: 22/22 queries ok, 92 unique projects since 1798447004
+2026-12-28 17:07:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-28 17:07:12 IST fit 0.6/10 'Source Authentic Armenian Documents' matched=['website', 'ai']
+2026-12-28 17:07:12 IST pending: added 0, queue 24
+2026-12-28 17:07:15 IST webhook: flushing 10 (queue had 24)
+2026-12-28 17:07:16 IST webhook HTTP 401 (10 gig(s))
+2026-12-28 17:07:16 IST webhook flush failed, pending kept
+2026-12-28 17:07:16 IST scan done: 92 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Source Authentic Armenian Documents=0.6
