@@ -1,12 +1,3 @@
-2026-12-29 19:09:03 IST pending: added 0, queue 22
-2026-12-29 19:09:04 IST webhook: flushing 10 (queue had 22)
-2026-12-29 19:09:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 19:09:04 IST webhook flush failed, pending kept
-2026-12-29 19:09:04 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 19:11:03 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798540839
-2026-12-29 19:11:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 19:11:03 IST pending: added 0, queue 22
-2026-12-29 19:11:04 IST webhook: flushing 10 (queue had 22)
 2026-12-29 19:11:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 19:11:04 IST webhook flush failed, pending kept
 2026-12-29 19:11:04 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +489,12 @@
 2026-12-29 20:43:07 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 20:43:07 IST webhook flush failed, pending kept
 2026-12-29 20:43:07 IST scan done: 36 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Creative Architecture Firm Website=0.0
+2026-12-29 20:45:04 IST freelancer.in API: 22/22 queries ok, 38 unique projects since 1798546479
+2026-12-29 20:45:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 20:45:05 IST fit 0.0/10 'Create a Colorful Comic Book' matched=[]
+2026-12-29 20:45:07 IST fit 0.0/10 'Informational Website Design' matched=['website']
+2026-12-29 20:45:07 IST pending: added 0, queue 22
+2026-12-29 20:45:08 IST webhook: flushing 10 (queue had 22)
+2026-12-29 20:45:08 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 20:45:08 IST webhook flush failed, pending kept
+2026-12-29 20:45:08 IST scan done: 38 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Create a Colorful Comic Book=0.0, Informational Website Design=0.0
