@@ -1,11 +1,3 @@
-2026-12-28 23:25:36 IST scan done: 84 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-28 23:27:34 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1798469829
-2026-12-28 23:27:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 23:27:34 IST pending: added 0, queue 25
-2026-12-28 23:27:36 IST webhook: flushing 10 (queue had 25)
-2026-12-28 23:27:37 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 23:27:37 IST webhook flush failed, pending kept
-2026-12-28 23:27:37 IST scan done: 85 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-28 23:29:34 IST freelancer.in API: 22/22 queries ok, 85 unique projects since 1798469949
 2026-12-28 23:29:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-28 23:29:35 IST fit 0.0/10 'Build Basketball Plays Drill Library' matched=[]
@@ -498,3 +490,11 @@
 2026-12-29 09:10:18 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 09:10:18 IST webhook flush failed, pending kept
 2026-12-29 09:10:18 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 09:12:17 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798504909
+2026-12-29 09:12:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 09:12:18 IST fit 0.8/10 'Lead Generation Representative – Property Management' matched=[]
+2026-12-29 09:12:18 IST pending: added 0, queue 24
+2026-12-29 09:12:20 IST webhook: flushing 10 (queue had 24)
+2026-12-29 09:12:20 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 09:12:20 IST webhook flush failed, pending kept
+2026-12-29 09:12:20 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Lead Generation Representative – Propert=0.8
