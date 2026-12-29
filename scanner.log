@@ -1,11 +1,3 @@
-2026-12-29 15:42:44 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 15:42:44 IST webhook flush failed, pending kept
-2026-12-29 15:42:44 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 15:44:40 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798528455
-2026-12-29 15:44:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 15:44:40 IST pending: added 0, queue 22
-2026-12-29 15:44:43 IST webhook: flushing 10 (queue had 22)
-2026-12-29 15:44:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 15:44:43 IST webhook flush failed, pending kept
 2026-12-29 15:44:43 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-29 15:46:41 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798528575
@@ -498,3 +490,11 @@
 2026-12-29 17:17:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 17:17:04 IST webhook flush failed, pending kept
 2026-12-29 17:17:04 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 17:19:03 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798534118
+2026-12-29 17:19:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 17:19:04 IST fit 8.3/10 'Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsApp Follow-ups' matched=['gpt', 'openai', 'ai agent', 'chatbot', 'voice agent', 'ai calling', 'whatsapp bot', 'n8n', 'dashboard', 'ai lead gen', 'api', 'automation', 'ai', 'ai integration', 'whatsapp']
+2026-12-29 17:19:04 IST pending: added 1, queue 23
+2026-12-29 17:19:06 IST webhook: flushing 10 (queue had 23)
+2026-12-29 17:19:06 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 17:19:06 IST webhook flush failed, pending kept
+2026-12-29 17:19:06 IST scan done: 42 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Project Title: AI Voice Calling Agent fo=8.3
