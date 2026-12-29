@@ -1,10 +1,3 @@
-2026-12-29 10:20:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 10:20:17 IST fit 0.0/10 'Website Development with Admin Panel' matched=['api', 'website']
-2026-12-29 10:20:19 IST fit 0.0/10 'Premium Marble Homepage & Promo Video' matched=['website', 'whatsapp']
-2026-12-29 10:20:19 IST pending: added 0, queue 23
-2026-12-29 10:20:20 IST webhook: flushing 10 (queue had 23)
-2026-12-29 10:20:20 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 10:20:20 IST webhook flush failed, pending kept
 2026-12-29 10:20:20 IST scan done: 24 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Development with Admin Panel=0.0, Premium Marble Homepage & Promo Video=0.0
 2026-12-29 10:22:14 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798509110
 2026-12-29 10:22:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-29 11:48:44 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 11:48:44 IST webhook flush failed, pending kept
 2026-12-29 11:48:44 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 11:50:40 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798514414
+2026-12-29 11:50:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 11:50:40 IST pending: added 0, queue 23
+2026-12-29 11:50:43 IST webhook: flushing 10 (queue had 23)
+2026-12-29 11:50:43 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 11:50:43 IST webhook flush failed, pending kept
+2026-12-29 11:50:43 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
