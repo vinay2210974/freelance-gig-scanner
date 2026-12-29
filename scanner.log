@@ -1,11 +1,3 @@
-2026-12-29 11:12:18 IST webhook: flushing 10 (queue had 23)
-2026-12-29 11:12:18 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 11:12:18 IST webhook flush failed, pending kept
-2026-12-29 11:12:18 IST scan done: 37 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Victorian Engraved Mahjong Tile Icons=0.8, Men’s Style Advice Mobile App=0.0
-2026-12-29 11:14:13 IST freelancer.in API: 22/22 queries ok, 36 unique projects since 1798512229
-2026-12-29 11:14:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 11:14:13 IST pending: added 0, queue 23
-2026-12-29 11:14:15 IST webhook: flushing 10 (queue had 23)
 2026-12-29 11:14:15 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 11:14:15 IST webhook flush failed, pending kept
 2026-12-29 11:14:15 IST scan done: 36 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-29 12:40:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 12:40:43 IST webhook flush failed, pending kept
 2026-12-29 12:40:43 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 12:42:40 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798517534
+2026-12-29 12:42:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 12:42:42 IST fit 1.6/10 'Boost Local SEO and AI Visibility' matched=['website', 'ai']
+2026-12-29 12:42:42 IST pending: added 0, queue 23
+2026-12-29 12:42:45 IST webhook: flushing 10 (queue had 23)
+2026-12-29 12:42:45 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 12:42:45 IST webhook flush failed, pending kept
+2026-12-29 12:42:45 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Boost Local SEO and AI Visibility=1.6
