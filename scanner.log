@@ -1,10 +1,3 @@
-2026-12-29 08:02:24 IST fit 0.0/10 'Site Verification in Gemas, Negeri Sembilan, Malaysia' matched=[]
-2026-12-29 08:02:26 IST fit 0.0/10 'University of Djibouti Verification' matched=[]
-2026-12-29 08:02:28 IST fit 0.0/10 'Energetic Roblox Voice Actor' matched=[]
-2026-12-29 08:02:30 IST fit 0.0/10 'sell websites and ai reception' matched=['website', 'ai']
-2026-12-29 08:02:31 IST fit 2.9/10 'Build Clappia Employee Workspace' matched=['automation workflow', 'website', 'automation', 'whatsapp']
-2026-12-29 08:02:33 IST fit 0.9/10 "We're looking for a highly creative, performance-driven Meta Creative Strategist" matched=['ai']
-2026-12-29 08:02:35 IST fit 0.3/10 'YouTube Monetisation Coach for Devotional Channel -- 2' matched=[]
 2026-12-29 08:02:37 IST fit 1.3/10 'Motorized Iron Man MK7 Cosplay Suit' matched=['automation']
 2026-12-29 08:02:39 IST fit 0.0/10 'Instagram DM setter with voice notes (desktop)' matched=[]
 2026-12-29 08:02:41 IST fit 1.8/10 'Fix Sonos Speaker Grouping Issue' matched=['automation']
@@ -498,3 +491,10 @@
 2026-12-29 09:30:17 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 09:30:17 IST webhook flush failed, pending kept
 2026-12-29 09:30:17 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 09:32:13 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798506109
+2026-12-29 09:32:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 09:32:13 IST pending: added 0, queue 24
+2026-12-29 09:32:16 IST webhook: flushing 10 (queue had 24)
+2026-12-29 09:32:16 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 09:32:16 IST webhook flush failed, pending kept
+2026-12-29 09:32:16 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
