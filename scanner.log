@@ -1,11 +1,3 @@
-2026-12-29 21:39:06 IST pending: added 0, queue 22
-2026-12-29 21:39:08 IST webhook: flushing 10 (queue had 22)
-2026-12-29 21:39:08 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 21:39:08 IST webhook flush failed, pending kept
-2026-12-29 21:39:08 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Entry level context writing and blog wri=0.0
-2026-12-29 21:41:03 IST freelancer.in API: 22/22 queries ok, 40 unique projects since 1798549839
-2026-12-29 21:41:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 21:41:03 IST pending: added 0, queue 22
 2026-12-29 21:41:05 IST webhook: flushing 10 (queue had 22)
 2026-12-29 21:41:05 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 21:41:05 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-29 23:11:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 23:11:30 IST webhook flush failed, pending kept
 2026-12-29 23:11:30 IST scan done: 56 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 23:13:28 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798555383
+2026-12-29 23:13:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 23:13:30 IST fit 0.0/10 'Design for our brand.' matched=['website']
+2026-12-29 23:13:30 IST pending: added 0, queue 23
+2026-12-29 23:13:32 IST webhook: flushing 10 (queue had 23)
+2026-12-29 23:13:32 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 23:13:32 IST webhook flush failed, pending kept
+2026-12-29 23:13:32 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Design for our brand.=0.0
