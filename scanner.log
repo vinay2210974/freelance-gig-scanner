@@ -1,11 +1,3 @@
-2026-12-28 22:47:40 IST scan done: 66 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Food Videographer for Recipe Content=1.7, Meta Account Escalation Consultant=0.0
-2026-12-28 22:49:34 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1798467549
-2026-12-28 22:49:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-28 22:49:34 IST pending: added 0, queue 25
-2026-12-28 22:49:36 IST webhook: flushing 10 (queue had 25)
-2026-12-28 22:49:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-28 22:49:36 IST webhook flush failed, pending kept
-2026-12-28 22:49:36 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-28 22:51:34 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1798467669
 2026-12-28 22:51:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-28 22:51:34 IST pending: added 0, queue 25
@@ -498,3 +490,11 @@
 2026-12-29 08:26:19 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 08:26:19 IST webhook flush failed, pending kept
 2026-12-29 08:26:19 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 08:28:13 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798502269
+2026-12-29 08:28:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 08:28:15 IST fit 0.0/10 'Build Multi-Processor Payment Gateway' matched=['api']
+2026-12-29 08:28:15 IST pending: added 0, queue 23
+2026-12-29 08:28:17 IST webhook: flushing 10 (queue had 23)
+2026-12-29 08:28:17 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 08:28:17 IST webhook flush failed, pending kept
+2026-12-29 08:28:17 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Multi-Processor Payment Gateway=0.0
