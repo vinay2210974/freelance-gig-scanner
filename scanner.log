@@ -1,10 +1,3 @@
-2026-12-29 21:33:11 IST webhook: flushing 10 (queue had 22)
-2026-12-29 21:33:11 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 21:33:11 IST webhook flush failed, pending kept
-2026-12-29 21:33:11 IST scan done: 43 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Acquire UE5 Anime RPG Project=1.3, Accountant in the UAE for a 30-minute te=2.2, Enter PDF Data into Excel=0.0
-2026-12-29 21:35:04 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798549479
-2026-12-29 21:35:04 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 21:35:04 IST pending: added 0, queue 22
 2026-12-29 21:35:06 IST webhook: flushing 10 (queue had 22)
 2026-12-29 21:35:06 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 21:35:06 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-29 23:05:30 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 23:05:30 IST webhook flush failed, pending kept
 2026-12-29 23:05:30 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 23:07:28 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1798555023
+2026-12-29 23:07:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 23:07:28 IST pending: added 0, queue 23
+2026-12-29 23:07:30 IST webhook: flushing 10 (queue had 23)
+2026-12-29 23:07:30 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 23:07:30 IST webhook flush failed, pending kept
+2026-12-29 23:07:30 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
