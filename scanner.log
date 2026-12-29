@@ -1,11 +1,3 @@
-2026-12-29 10:20:20 IST scan done: 24 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Website Development with Admin Panel=0.0, Premium Marble Homepage & Promo Video=0.0
-2026-12-29 10:22:14 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798509110
-2026-12-29 10:22:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 10:22:14 IST pending: added 0, queue 23
-2026-12-29 10:22:15 IST webhook: flushing 10 (queue had 23)
-2026-12-29 10:22:16 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 10:22:16 IST webhook flush failed, pending kept
-2026-12-29 10:22:16 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-29 10:24:14 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798509229
 2026-12-29 10:24:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-29 10:24:14 IST pending: added 0, queue 23
@@ -498,3 +490,11 @@
 2026-12-29 11:50:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 11:50:43 IST webhook flush failed, pending kept
 2026-12-29 11:50:43 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 11:52:40 IST freelancer.in API: 22/22 queries ok, 53 unique projects since 1798514534
+2026-12-29 11:52:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 11:52:42 IST fit 0.0/10 'Email Support for Delivery Issues' matched=[]
+2026-12-29 11:52:42 IST pending: added 0, queue 23
+2026-12-29 11:52:45 IST webhook: flushing 10 (queue had 23)
+2026-12-29 11:52:45 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 11:52:45 IST webhook flush failed, pending kept
+2026-12-29 11:52:45 IST scan done: 53 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Email Support for Delivery Issues=0.0
