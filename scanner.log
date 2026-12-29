@@ -1,23 +1,3 @@
-2026-12-29 09:14:18 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 09:16:16 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798505150
-2026-12-29 09:16:16 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 09:16:16 IST pending: added 0, queue 24
-2026-12-29 09:16:18 IST webhook: flushing 10 (queue had 24)
-2026-12-29 09:16:18 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 09:16:18 IST webhook flush failed, pending kept
-2026-12-29 09:16:18 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 09:18:14 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798505270
-2026-12-29 09:18:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 09:18:14 IST pending: added 0, queue 24
-2026-12-29 09:18:16 IST webhook: flushing 10 (queue had 24)
-2026-12-29 09:18:16 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 09:18:16 IST webhook flush failed, pending kept
-2026-12-29 09:18:16 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 09:20:14 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798505390
-2026-12-29 09:20:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 09:20:14 IST pending: added 0, queue 24
-2026-12-29 09:20:16 IST webhook: flushing 10 (queue had 24)
-2026-12-29 09:20:16 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 09:20:16 IST webhook flush failed, pending kept
 2026-12-29 09:20:16 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-29 09:22:14 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798505509
@@ -498,3 +478,23 @@
 2026-12-29 10:44:18 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 10:44:18 IST webhook flush failed, pending kept
 2026-12-29 10:44:18 IST scan done: 26 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Gas City AI Coding Setup=7.8
+2026-12-29 10:46:00 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:02 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:03 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:04 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:05 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:06 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:07 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:08 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:09 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:10 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:11 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:12 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798510549
+2026-12-29 10:46:13 IST freelancer.in API: 10/22 queries ok, 15 unique projects since 1798510549
+2026-12-29 10:46:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 10:46:15 IST fit 0.0/10 'Launch Premium Shopify Coming-Soon Store' matched=['website']
+2026-12-29 10:46:15 IST pending: added 0, queue 24
+2026-12-29 10:46:18 IST webhook: flushing 10 (queue had 24)
+2026-12-29 10:46:18 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 10:46:18 IST webhook flush failed, pending kept
+2026-12-29 10:46:18 IST scan done: 15 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Launch Premium Shopify Coming-Soon Store=0.0
