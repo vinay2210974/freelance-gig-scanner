@@ -1,10 +1,3 @@
-2026-12-29 12:24:44 IST webhook flush failed, pending kept
-2026-12-29 12:24:44 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 12:26:40 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798516574
-2026-12-29 12:26:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 12:26:42 IST fit 0.0/10 'Excel Data Cleaning and Inventory MIS' matched=[]
-2026-12-29 12:26:44 IST fit 0.8/10 'Print Prepress and File Cleanup' matched=[]
-2026-12-29 12:26:44 IST pending: added 0, queue 23
 2026-12-29 12:26:47 IST webhook: flushing 10 (queue had 23)
 2026-12-29 12:26:47 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 12:26:47 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-29 13:54:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 13:54:43 IST webhook flush failed, pending kept
 2026-12-29 13:54:43 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 13:56:40 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1798521974
+2026-12-29 13:56:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 13:56:40 IST pending: added 0, queue 22
+2026-12-29 13:56:43 IST webhook: flushing 10 (queue had 22)
+2026-12-29 13:56:43 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 13:56:43 IST webhook flush failed, pending kept
+2026-12-29 13:56:43 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
