@@ -1,11 +1,3 @@
-2026-12-29 16:42:40 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798531935
-2026-12-29 16:42:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 16:42:40 IST pending: added 0, queue 22
-2026-12-29 16:42:43 IST webhook: flushing 10 (queue had 22)
-2026-12-29 16:42:43 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 16:42:43 IST webhook flush failed, pending kept
-2026-12-29 16:42:43 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 16:44:40 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798532055
 2026-12-29 16:44:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-29 16:44:40 IST pending: added 0, queue 22
 2026-12-29 16:44:43 IST webhook: flushing 10 (queue had 22)
@@ -498,3 +490,11 @@
 2026-12-29 18:15:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 18:15:04 IST webhook flush failed, pending kept
 2026-12-29 18:15:04 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 18:17:02 IST freelancer.in API: 22/22 queries ok, 43 unique projects since 1798537598
+2026-12-29 18:17:02 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 18:17:04 IST fit 1.3/10 'Compose and Produce Authentic Traditional Indian Instrumental Music' matched=['ai']
+2026-12-29 18:17:04 IST pending: added 0, queue 22
+2026-12-29 18:17:05 IST webhook: flushing 10 (queue had 22)
+2026-12-29 18:17:05 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 18:17:05 IST webhook flush failed, pending kept
+2026-12-29 18:17:05 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Compose and Produce Authentic Traditiona=1.3
