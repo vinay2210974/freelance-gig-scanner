@@ -1,10 +1,3 @@
-2026-12-29 07:41:50 IST outside scan window (now 2026-12-29 07:41 IST), skipping
-2026-12-29 07:51:50 IST outside scan window (now 2026-12-29 07:51 IST), skipping
-2026-12-29 08:02:17 IST freelancer.in API: 22/22 queries ok, 109 unique projects since 1798480449
-2026-12-29 08:02:17 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 08:02:19 IST fit 0.0/10 'Australian Holiday Travel Lead Generation' matched=[]
-2026-12-29 08:02:21 IST fit 0.0/10 'On-Site Verification in Las Condes' matched=[]
-2026-12-29 08:02:22 IST fit 0.7/10 'Remote Phone & Admin Assistant' matched=[]
 2026-12-29 08:02:24 IST fit 0.0/10 'Site Verification in Gemas, Negeri Sembilan, Malaysia' matched=[]
 2026-12-29 08:02:26 IST fit 0.0/10 'University of Djibouti Verification' matched=[]
 2026-12-29 08:02:28 IST fit 0.0/10 'Energetic Roblox Voice Actor' matched=[]
@@ -498,3 +491,10 @@
 2026-12-29 09:28:15 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 09:28:15 IST webhook flush failed, pending kept
 2026-12-29 09:28:15 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-29 09:30:15 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798505989
+2026-12-29 09:30:15 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 09:30:15 IST pending: added 0, queue 24
+2026-12-29 09:30:17 IST webhook: flushing 10 (queue had 24)
+2026-12-29 09:30:17 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 09:30:17 IST webhook flush failed, pending kept
+2026-12-29 09:30:17 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
