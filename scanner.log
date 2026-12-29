@@ -1,12 +1,3 @@
-2026-12-29 12:20:42 IST webhook HTTP 401 (10 gig(s))
-2026-12-29 12:20:42 IST webhook flush failed, pending kept
-2026-12-29 12:20:42 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-29 12:22:40 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1798516334
-2026-12-29 12:22:40 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 12:22:42 IST fit 0.7/10 'Tailored Social Enterprise Company Profile' matched=['website']
-2026-12-29 12:22:42 IST pending: added 0, queue 23
-2026-12-29 12:22:45 IST webhook: flushing 10 (queue had 23)
-2026-12-29 12:22:45 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 12:22:45 IST webhook flush failed, pending kept
 2026-12-29 12:22:45 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Tailored Social Enterprise Company Profi=0.7
 2026-12-29 12:24:41 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1798516455
@@ -498,3 +489,12 @@
 2026-12-29 13:50:45 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 13:50:45 IST webhook flush failed, pending kept
 2026-12-29 13:50:45 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: MCP Freelancer Project Management Integr=8.3
+2026-12-29 13:52:41 IST freelancer.in API: 22/22 queries ok, 60 unique projects since 1798521735
+2026-12-29 13:52:41 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-29 13:52:43 IST fit 3.7/10 'Improve My ChatGPT Business Profile' matched=['gpt']
+2026-12-29 13:52:43 IST pending: added 0, queue 23
+2026-12-29 13:52:46 IST webhook: drop ai-chatbot/MCP-Freelancer-Project-Management live bids 124 status active
+2026-12-29 13:52:46 IST webhook: flushing 10 (queue had 22)
+2026-12-29 13:52:46 IST webhook HTTP 401 (10 gig(s))
+2026-12-29 13:52:46 IST webhook flush failed, pending kept
+2026-12-29 13:52:46 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Improve My ChatGPT Business Profile=3.7
