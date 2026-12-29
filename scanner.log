@@ -1,4 +1,3 @@
-2026-12-28 22:15:37 IST webhook: flushing 10 (queue had 25)
 2026-12-28 22:15:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-28 22:15:37 IST webhook flush failed, pending kept
 2026-12-28 22:15:37 IST scan done: 80 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Photography Exhibition Website Developme=0.0
@@ -498,3 +497,4 @@
 2026-12-29 05:41:50 IST outside scan window (now 2026-12-29 05:41 IST), skipping
 2026-12-29 05:51:49 IST outside scan window (now 2026-12-29 05:51 IST), skipping
 2026-12-29 06:01:49 IST outside scan window (now 2026-12-29 06:01 IST), skipping
+2026-12-29 06:11:50 IST outside scan window (now 2026-12-29 06:11 IST), skipping
