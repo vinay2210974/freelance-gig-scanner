@@ -1,10 +1,3 @@
-2026-12-30 10:12:32 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1798594926
-2026-12-30 10:12:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 10:12:32 IST pending: added 0, queue 22
-2026-12-30 10:12:35 IST webhook: flushing 10 (queue had 22)
-2026-12-30 10:12:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 10:12:36 IST webhook flush failed, pending kept
-2026-12-30 10:12:36 IST scan done: 21 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 10:14:31 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798595045
 2026-12-30 10:14:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-30 10:14:33 IST fit 0.0/10 'Off-Page SEO for Business Courses' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-30 11:44:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 11:44:34 IST webhook flush failed, pending kept
 2026-12-30 11:44:34 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 11:46:31 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798600565
+2026-12-30 11:46:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 11:46:31 IST pending: added 0, queue 22
+2026-12-30 11:46:34 IST webhook: flushing 10 (queue had 22)
+2026-12-30 11:46:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 11:46:34 IST webhook flush failed, pending kept
+2026-12-30 11:46:34 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
