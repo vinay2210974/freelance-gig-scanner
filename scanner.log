@@ -1,11 +1,3 @@
-2026-12-30 08:02:12 IST fit 0.0/10 'Partner With Skill Diff Mobile Game' matched=[]
-2026-12-30 08:02:14 IST fit 0.0/10 'Google Ads Setup for B2B Leads' matched=['whatsapp']
-2026-12-30 08:02:15 IST fit 0.0/10 'Energetic Math Voice-Overs Needed' matched=[]
-2026-12-30 08:02:17 IST fit 0.8/10 'Primavera P6 Job Interview Training' matched=[]
-2026-12-30 08:02:19 IST fit 0.0/10 'Urgent VirtualBox / Linux Independent QA Observer — $25 Fixed Price' matched=[]
-2026-12-30 08:02:19 IST pending: added 0, queue 23
-2026-12-30 08:02:21 IST webhook: drop data-extraction/Bulk-Apollo-Hunter-scraping live bids 52 status active
-2026-12-30 08:02:21 IST webhook: flushing 10 (queue had 22)
 2026-12-30 08:02:22 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 08:02:22 IST webhook flush failed, pending kept
 2026-12-30 08:02:22 IST scan done: 80 fetched, 16 page-checked, 16 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: USA Android App Functionality Test=0.0, Online - marketing - branding profession=0.0, Urgent Toronto downtown courier on Dec. =0.8, Chinese-English Interpreter in Nigeria J=0.0, Whiteboard Video for AfroLancers=0.0, Iowa Contractor Dispute Amendment Review=0.3, Amazon India Listing & SEO Expert=0.8, Accountant with UAE experience for a sho=1.8, B2B Leads and Investor Outreach=0.3, Premium WhatsApp Promotional Post Design=0.0, Reader Enthusiast 31 - 7=0.0, Partner With Skill Diff Mobile Game=0.0, Google Ads Setup for B2B Leads=0.0, Energetic Math Voice-Overs Needed=0.0, Primavera P6 Job Interview Training=0.8, Urgent VirtualBox / Linux Independent QA=0.0
@@ -498,3 +490,11 @@
 2026-12-30 09:35:55 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 09:35:55 IST webhook flush failed, pending kept
 2026-12-30 09:35:55 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 09:37:52 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798592846
+2026-12-30 09:37:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 09:37:54 IST fit 0.0/10 'Amazon India Listing & Image Expert' matched=['ai']
+2026-12-30 09:37:54 IST pending: added 0, queue 22
+2026-12-30 09:37:56 IST webhook: flushing 10 (queue had 22)
+2026-12-30 09:37:56 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 09:37:56 IST webhook flush failed, pending kept
+2026-12-30 09:37:56 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Amazon India Listing & Image Expert=0.0
