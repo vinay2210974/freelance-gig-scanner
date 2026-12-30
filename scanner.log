@@ -1,11 +1,3 @@
-2026-12-30 18:50:56 IST webhook: flushing 10 (queue had 25)
-2026-12-30 18:50:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 18:50:56 IST webhook flush failed, pending kept
-2026-12-30 18:50:56 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 18:52:55 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798626150
-2026-12-30 18:52:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 18:52:55 IST pending: added 0, queue 25
-2026-12-30 18:52:57 IST webhook: flushing 10 (queue had 25)
 2026-12-30 18:52:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 18:52:57 IST webhook flush failed, pending kept
 2026-12-30 18:52:57 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2026-12-30 20:16:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 20:16:57 IST webhook flush failed, pending kept
 2026-12-30 20:16:57 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 20:18:54 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798631310
+2026-12-30 20:18:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 20:18:56 IST fit 0.7/10 'Middle East Pharma Logistics Research' matched=['website']
+2026-12-30 20:18:56 IST pending: added 0, queue 25
+2026-12-30 20:18:58 IST webhook: flushing 10 (queue had 25)
+2026-12-30 20:18:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 20:18:58 IST webhook flush failed, pending kept
+2026-12-30 20:18:58 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Middle East Pharma Logistics Research=0.7
