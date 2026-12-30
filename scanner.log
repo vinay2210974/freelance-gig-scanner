@@ -1,11 +1,3 @@
-2026-12-30 08:59:52 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798590566
-2026-12-30 08:59:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 08:59:52 IST pending: added 0, queue 22
-2026-12-30 08:59:53 IST webhook: flushing 10 (queue had 22)
-2026-12-30 08:59:53 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 08:59:53 IST webhook flush failed, pending kept
-2026-12-30 08:59:53 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 09:01:53 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798590687
 2026-12-30 09:01:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-30 09:01:53 IST pending: added 0, queue 22
 2026-12-30 09:01:55 IST webhook: flushing 10 (queue had 22)
@@ -498,3 +490,11 @@
 2026-12-30 10:34:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 10:34:35 IST webhook flush failed, pending kept
 2026-12-30 10:34:35 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 10:36:31 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798596366
+2026-12-30 10:36:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 10:36:33 IST fit 0.0/10 'Digital Marketing AND Social Marketing Assistant' matched=[]
+2026-12-30 10:36:33 IST pending: added 0, queue 22
+2026-12-30 10:36:36 IST webhook: flushing 10 (queue had 22)
+2026-12-30 10:36:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 10:36:36 IST webhook flush failed, pending kept
+2026-12-30 10:36:36 IST scan done: 23 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Marketing AND Social Marketing A=0.0
