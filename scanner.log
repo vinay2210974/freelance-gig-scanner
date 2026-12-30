@@ -1,10 +1,3 @@
-2026-12-30 16:53:02 IST pending: added 0, queue 24
-2026-12-30 16:53:04 IST webhook: flushing 10 (queue had 24)
-2026-12-30 16:53:04 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 16:53:04 IST webhook flush failed, pending kept
-2026-12-30 16:53:04 IST scan done: 56 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Marketing Videos in Gujarati & Hindi=2.1, Hindi Telecaller for Medical Store Sales=0.0, Accurate Virtual Assistant for Blog Task=0.0, Document Zynq Ultrascale+ Bitstream Form=1.7, Enter PDF Invoice Data into Sheets=0.0
-2026-12-30 16:54:55 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798619070
-2026-12-30 16:54:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-30 16:54:55 IST pending: added 0, queue 24
 2026-12-30 16:54:56 IST webhook: flushing 10 (queue had 24)
 2026-12-30 16:54:56 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-30 18:16:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 18:16:59 IST webhook flush failed, pending kept
 2026-12-30 18:16:59 IST scan done: 55 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Regional Gaming Script Adaptation=0.0
+2026-12-30 18:18:55 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1798624111
+2026-12-30 18:18:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 18:18:55 IST pending: added 0, queue 25
+2026-12-30 18:18:57 IST webhook: flushing 10 (queue had 25)
+2026-12-30 18:18:57 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 18:18:57 IST webhook flush failed, pending kept
+2026-12-30 18:18:57 IST scan done: 55 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
