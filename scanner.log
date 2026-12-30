@@ -1,27 +1,3 @@
-2026-12-29 21:56:40 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:41 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:43 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:44 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:45 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:46 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:47 IST query 'data' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=data&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:48 IST query 'intelligence' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=intelligence&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:49 IST query 'workflow' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=workflow&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:50 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:51 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:52 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:53 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:54 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:55 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:56 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:57 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:56:59 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:57:00 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:57:01 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:57:02 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798550799
-2026-12-29 21:57:03 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798550799
-2026-12-29 21:57:03 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-29 21:57:03 IST pending: added 0, queue 22
 2026-12-29 21:57:04 IST webhook: flushing 10 (queue had 22)
 2026-12-29 21:57:04 IST webhook HTTP 401 (10 gig(s))
 2026-12-29 21:57:04 IST webhook flush failed, pending kept
@@ -498,3 +474,27 @@
 2026-12-30 07:31:26 IST outside scan window (now 2026-12-30 07:31 IST), skipping
 2026-12-30 07:41:27 IST outside scan window (now 2026-12-30 07:41 IST), skipping
 2026-12-30 07:51:27 IST outside scan window (now 2026-12-30 07:51 IST), skipping
+2026-12-30 08:01:52 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1798566843
+2026-12-30 08:01:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 08:01:53 IST fit 0.0/10 'USA Android App Functionality Test' matched=[]
+2026-12-30 08:01:55 IST fit 0.0/10 'Online - marketing - branding professional needed' matched=['website']
+2026-12-30 08:01:57 IST fit 0.8/10 'Urgent Toronto downtown courier on Dec. 30' matched=[]
+2026-12-30 08:01:58 IST fit 0.0/10 'Chinese-English Interpreter in Nigeria Jan 18-21, 2027' matched=[]
+2026-12-30 08:02:00 IST fit 0.0/10 'Whiteboard Video for AfroLancers' matched=['website']
+2026-12-30 08:02:02 IST fit 0.3/10 'Iowa Contractor Dispute Amendment Review' matched=[]
+2026-12-30 08:02:03 IST fit 0.8/10 'Amazon India Listing & SEO Expert' matched=['ai']
+2026-12-30 08:02:05 IST fit 1.8/10 'Accountant with UAE experience for a short test, $20' matched=['ai agent', 'ai']
+2026-12-30 08:02:07 IST fit 0.3/10 'B2B Leads and Investor Outreach' matched=[]
+2026-12-30 08:02:08 IST fit 0.0/10 'Premium WhatsApp Promotional Post Design' matched=['website', 'whatsapp']
+2026-12-30 08:02:10 IST fit 0.0/10 'Reader Enthusiast 31 - 7' matched=['website']
+2026-12-30 08:02:12 IST fit 0.0/10 'Partner With Skill Diff Mobile Game' matched=[]
+2026-12-30 08:02:14 IST fit 0.0/10 'Google Ads Setup for B2B Leads' matched=['whatsapp']
+2026-12-30 08:02:15 IST fit 0.0/10 'Energetic Math Voice-Overs Needed' matched=[]
+2026-12-30 08:02:17 IST fit 0.8/10 'Primavera P6 Job Interview Training' matched=[]
+2026-12-30 08:02:19 IST fit 0.0/10 'Urgent VirtualBox / Linux Independent QA Observer — $25 Fixed Price' matched=[]
+2026-12-30 08:02:19 IST pending: added 0, queue 23
+2026-12-30 08:02:21 IST webhook: drop data-extraction/Bulk-Apollo-Hunter-scraping live bids 52 status active
+2026-12-30 08:02:21 IST webhook: flushing 10 (queue had 22)
+2026-12-30 08:02:22 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 08:02:22 IST webhook flush failed, pending kept
+2026-12-30 08:02:22 IST scan done: 80 fetched, 16 page-checked, 16 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: USA Android App Functionality Test=0.0, Online - marketing - branding profession=0.0, Urgent Toronto downtown courier on Dec. =0.8, Chinese-English Interpreter in Nigeria J=0.0, Whiteboard Video for AfroLancers=0.0, Iowa Contractor Dispute Amendment Review=0.3, Amazon India Listing & SEO Expert=0.8, Accountant with UAE experience for a sho=1.8, B2B Leads and Investor Outreach=0.3, Premium WhatsApp Promotional Post Design=0.0, Reader Enthusiast 31 - 7=0.0, Partner With Skill Diff Mobile Game=0.0, Google Ads Setup for B2B Leads=0.0, Energetic Math Voice-Overs Needed=0.0, Primavera P6 Job Interview Training=0.8, Urgent VirtualBox / Linux Independent QA=0.0
