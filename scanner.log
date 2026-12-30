@@ -1,11 +1,3 @@
-2026-12-30 09:59:52 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 10:01:51 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798594287
-2026-12-30 10:01:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 10:01:53 IST fit 0.0/10 'FPGA PCIe Storage Device Emulation' matched=[]
-2026-12-30 10:01:53 IST pending: added 0, queue 22
-2026-12-30 10:01:55 IST webhook: flushing 10 (queue had 22)
-2026-12-30 10:01:55 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 10:01:55 IST webhook flush failed, pending kept
 2026-12-30 10:01:55 IST scan done: 24 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: FPGA PCIe Storage Device Emulation=0.0
 2026-12-30 10:03:50 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1798594406
 2026-12-30 10:03:50 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-30 11:34:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 11:34:37 IST webhook flush failed, pending kept
 2026-12-30 11:34:37 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Replace Firebase OTP and Media Deletion=1.2
+2026-12-30 11:36:32 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798599966
+2026-12-30 11:36:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 11:36:33 IST fit 0.0/10 'Convert PDF Tables to Excel' matched=[]
+2026-12-30 11:36:33 IST pending: added 0, queue 22
+2026-12-30 11:36:36 IST webhook: flushing 10 (queue had 22)
+2026-12-30 11:36:37 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 11:36:37 IST webhook flush failed, pending kept
+2026-12-30 11:36:37 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Convert PDF Tables to Excel=0.0
