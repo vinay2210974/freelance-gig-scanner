@@ -1,15 +1,3 @@
-2026-12-30 21:04:57 IST scan done: 49 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 21:06:55 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798634190
-2026-12-30 21:06:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 21:06:56 IST fit 0.0/10 'Devotional YouTube Video Website' matched=['website']
-2026-12-30 21:06:56 IST pending: added 0, queue 25
-2026-12-30 21:06:58 IST webhook: flushing 10 (queue had 25)
-2026-12-30 21:06:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 21:06:58 IST webhook flush failed, pending kept
-2026-12-30 21:06:58 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Devotional YouTube Video Website=0.0
-2026-12-30 21:08:55 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1798634310
-2026-12-30 21:08:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 21:08:57 IST fit 2.6/10 'AI Video Ads That Convert' matched=['automation', 'ai']
 2026-12-30 21:08:57 IST pending: added 0, queue 25
 2026-12-30 21:08:59 IST webhook: flushing 10 (queue had 25)
 2026-12-30 21:08:59 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +486,15 @@
 2026-12-30 22:31:15 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 22:31:15 IST webhook flush failed, pending kept
 2026-12-30 22:31:15 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 22:33:14 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798639369
+2026-12-30 22:33:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 22:33:15 IST fit 1.6/10 'Commission Sales for New Clients' matched=['automation']
+2026-12-30 22:33:17 IST fit 0.0/10 'Mobile App for Business Management' matched=['website']
+2026-12-30 22:33:18 IST fit 0.7/10 'Connect With European Employers' matched=[]
+2026-12-30 22:33:20 IST fit 0.0/10 'Ongoing Financial Data Analysis' matched=[]
+2026-12-30 22:33:22 IST fit 0.0/10 'Ongoing Virtual Assistant Support' matched=[]
+2026-12-30 22:33:22 IST pending: added 0, queue 25
+2026-12-30 22:33:24 IST webhook: flushing 10 (queue had 25)
+2026-12-30 22:33:24 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 22:33:24 IST webhook flush failed, pending kept
+2026-12-30 22:33:24 IST scan done: 52 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission Sales for New Clients=1.6, Mobile App for Business Management=0.0, Connect With European Employers=0.7, Ongoing Financial Data Analysis=0.0, Ongoing Virtual Assistant Support=0.0
