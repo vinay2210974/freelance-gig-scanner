@@ -1,10 +1,3 @@
-2026-12-30 21:08:57 IST pending: added 0, queue 25
-2026-12-30 21:08:59 IST webhook: flushing 10 (queue had 25)
-2026-12-30 21:08:59 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 21:08:59 IST webhook flush failed, pending kept
-2026-12-30 21:08:59 IST scan done: 50 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI Video Ads That Convert=2.6
-2026-12-30 21:10:55 IST freelancer.in API: 22/22 queries ok, 50 unique projects since 1798634431
-2026-12-30 21:10:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-30 21:10:55 IST pending: added 0, queue 25
 2026-12-30 21:10:57 IST webhook: flushing 10 (queue had 25)
 2026-12-30 21:10:58 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-30 22:33:24 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 22:33:24 IST webhook flush failed, pending kept
 2026-12-30 22:33:24 IST scan done: 52 fetched, 5 page-checked, 5 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission Sales for New Clients=1.6, Mobile App for Business Management=0.0, Connect With European Employers=0.7, Ongoing Financial Data Analysis=0.0, Ongoing Virtual Assistant Support=0.0
+2026-12-30 22:35:13 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798639488
+2026-12-30 22:35:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 22:35:13 IST pending: added 0, queue 25
+2026-12-30 22:35:15 IST webhook: flushing 10 (queue had 25)
+2026-12-30 22:35:15 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 22:35:15 IST webhook flush failed, pending kept
+2026-12-30 22:35:15 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
