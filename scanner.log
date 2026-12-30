@@ -1,11 +1,3 @@
-2026-12-30 09:01:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 09:01:53 IST pending: added 0, queue 22
-2026-12-30 09:01:55 IST webhook: flushing 10 (queue had 22)
-2026-12-30 09:01:55 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 09:01:55 IST webhook flush failed, pending kept
-2026-12-30 09:01:55 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 09:03:51 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798590807
-2026-12-30 09:03:51 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-30 09:03:51 IST pending: added 0, queue 22
 2026-12-30 09:03:55 IST webhook: flushing 10 (queue had 22)
 2026-12-30 09:03:55 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2026-12-30 10:36:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 10:36:36 IST webhook flush failed, pending kept
 2026-12-30 10:36:36 IST scan done: 23 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Marketing AND Social Marketing A=0.0
+2026-12-30 10:38:31 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798596485
+2026-12-30 10:38:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 10:38:32 IST fit 0.8/10 'MapVu Android Usability Testing' matched=[]
+2026-12-30 10:38:32 IST pending: added 0, queue 22
+2026-12-30 10:38:35 IST webhook: flushing 10 (queue had 22)
+2026-12-30 10:38:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 10:38:36 IST webhook flush failed, pending kept
+2026-12-30 10:38:36 IST scan done: 25 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: MapVu Android Usability Testing=0.8
