@@ -1,11 +1,3 @@
-2026-12-30 21:47:17 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 21:47:17 IST webhook flush failed, pending kept
-2026-12-30 21:47:17 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales person for GST billing app=0.0
-2026-12-30 21:49:14 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798636729
-2026-12-30 21:49:14 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 21:49:14 IST pending: added 0, queue 25
-2026-12-30 21:49:16 IST webhook: flushing 10 (queue had 25)
-2026-12-30 21:49:16 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 21:49:16 IST webhook flush failed, pending kept
 2026-12-30 21:49:16 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 21:51:15 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798636848
@@ -498,3 +490,11 @@
 2026-12-30 23:11:15 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 23:11:15 IST webhook flush failed, pending kept
 2026-12-30 23:11:15 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 23:13:13 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798641768
+2026-12-30 23:13:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 23:13:14 IST fit 0.2/10 'Fix Plex TV Streaming Access' matched=['automation']
+2026-12-30 23:13:14 IST pending: added 0, queue 24
+2026-12-30 23:13:17 IST webhook: flushing 10 (queue had 24)
+2026-12-30 23:13:17 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 23:13:17 IST webhook flush failed, pending kept
+2026-12-30 23:13:17 IST scan done: 49 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Fix Plex TV Streaming Access=0.2
