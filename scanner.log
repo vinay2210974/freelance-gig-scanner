@@ -1,11 +1,3 @@
-2026-12-30 14:46:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 14:46:36 IST webhook flush failed, pending kept
-2026-12-30 14:46:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 14:48:32 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798611486
-2026-12-30 14:48:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 14:48:33 IST fit 0.0/10 'Onsite Document Verification in Sevilla' matched=['website']
-2026-12-30 14:48:33 IST pending: added 0, queue 23
-2026-12-30 14:48:37 IST webhook: flushing 10 (queue had 23)
 2026-12-30 14:48:37 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 14:48:37 IST webhook flush failed, pending kept
 2026-12-30 14:48:37 IST scan done: 58 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Onsite Document Verification in Sevilla=0.0
@@ -498,3 +490,11 @@
 2026-12-30 16:14:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 16:14:56 IST webhook flush failed, pending kept
 2026-12-30 16:14:56 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 16:16:54 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798616790
+2026-12-30 16:16:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 16:16:56 IST fit 2.0/10 'Develop a Complete Custom Online Learning, E-Commerce, Secure Video Streaming & Acupressure Management Platform with Advanced Admin Dashboard' matched=['dashboard', 'api', 'website']
+2026-12-30 16:16:56 IST pending: added 0, queue 24
+2026-12-30 16:16:58 IST webhook: flushing 10 (queue had 24)
+2026-12-30 16:16:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 16:16:58 IST webhook flush failed, pending kept
+2026-12-30 16:16:58 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Develop a Complete Custom Online Learnin=2.0
