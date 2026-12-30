@@ -1,10 +1,3 @@
-2026-12-30 13:30:32 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798606806
-2026-12-30 13:30:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 13:30:34 IST fit 0.3/10 'Mobile App Feature Quality Review' matched=[]
-2026-12-30 13:30:35 IST fit 1.3/10 'Instagram facebook Video Content Creator' matched=['ai']
-2026-12-30 13:30:37 IST fit 0.0/10 'Test entry in the Google sheets' matched=[]
-2026-12-30 13:30:38 IST fit 0.0/10 'PhD Solar Cell Research Support' matched=[]
-2026-12-30 13:30:38 IST pending: added 0, queue 22
 2026-12-30 13:30:41 IST webhook: flushing 10 (queue had 22)
 2026-12-30 13:30:42 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 13:30:42 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-30 14:58:38 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 14:58:38 IST webhook flush failed, pending kept
 2026-12-30 14:58:38 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Enhance Android Game Automation=2.0
+2026-12-30 15:00:33 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798612207
+2026-12-30 15:00:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 15:00:33 IST pending: added 0, queue 23
+2026-12-30 15:00:36 IST webhook: flushing 10 (queue had 23)
+2026-12-30 15:00:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 15:00:36 IST webhook flush failed, pending kept
+2026-12-30 15:00:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
