@@ -1,10 +1,3 @@
-2026-12-30 14:28:34 IST webhook flush failed, pending kept
-2026-12-30 14:28:34 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 14:30:32 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798610406
-2026-12-30 14:30:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 14:30:34 IST fit 0.0/10 'Infinite Warfare Campaign AI Spawner' matched=['ai']
-2026-12-30 14:30:35 IST fit 0.0/10 'IEEE IoT Paper Revision Expert' matched=['ai']
-2026-12-30 14:30:37 IST fit 0.0/10 'Add 500 Square Store Products' matched=['ai']
 2026-12-30 14:30:37 IST pending: added 0, queue 23
 2026-12-30 14:30:40 IST webhook: flushing 10 (queue had 23)
 2026-12-30 14:30:40 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-30 15:56:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 15:56:56 IST webhook flush failed, pending kept
 2026-12-30 15:56:56 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 15:58:54 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798615710
+2026-12-30 15:58:54 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 15:58:54 IST pending: added 0, queue 23
+2026-12-30 15:58:56 IST webhook: flushing 10 (queue had 23)
+2026-12-30 15:58:56 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 15:58:56 IST webhook flush failed, pending kept
+2026-12-30 15:58:56 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
