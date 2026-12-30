@@ -1,10 +1,3 @@
-2026-12-30 09:11:56 IST webhook: flushing 10 (queue had 22)
-2026-12-30 09:11:56 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 09:11:56 IST webhook flush failed, pending kept
-2026-12-30 09:11:56 IST scan done: 26 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Business Info Website Development=0.0
-2026-12-30 09:13:53 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798591407
-2026-12-30 09:13:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 09:13:55 IST fit 1.1/10 'AI Manhwa Adaptation of Webcomic' matched=['ai']
 2026-12-30 09:13:55 IST pending: added 0, queue 22
 2026-12-30 09:13:58 IST webhook: flushing 10 (queue had 22)
 2026-12-30 09:13:58 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-30 10:46:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 10:46:35 IST webhook flush failed, pending kept
 2026-12-30 10:46:35 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 10:48:31 IST freelancer.in API: 22/22 queries ok, 24 unique projects since 1798597086
+2026-12-30 10:48:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 10:48:31 IST pending: added 0, queue 22
+2026-12-30 10:48:34 IST webhook: flushing 10 (queue had 22)
+2026-12-30 10:48:35 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 10:48:35 IST webhook flush failed, pending kept
+2026-12-30 10:48:35 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
