@@ -1,10 +1,3 @@
-2026-12-30 10:28:35 IST scan done: 22 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 10:30:31 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798596005
-2026-12-30 10:30:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 10:30:33 IST fit 0.0/10 'Drive Car Bookings With Google & Meta Ads' matched=['website']
-2026-12-30 10:30:35 IST fit 0.0/10 'Manual Academic Management Article Rewrite' matched=['ai']
-2026-12-30 10:30:35 IST pending: added 0, queue 22
-2026-12-30 10:30:38 IST webhook: flushing 10 (queue had 22)
 2026-12-30 10:30:38 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 10:30:38 IST webhook flush failed, pending kept
 2026-12-30 10:30:38 IST scan done: 23 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Drive Car Bookings With Google & Meta Ad=0.0, Manual Academic Management Article Rewri=0.0
@@ -498,3 +491,10 @@
 2026-12-30 12:02:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 12:02:35 IST webhook flush failed, pending kept
 2026-12-30 12:02:35 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 12:04:31 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798601646
+2026-12-30 12:04:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 12:04:31 IST pending: added 0, queue 22
+2026-12-30 12:04:34 IST webhook: flushing 10 (queue had 22)
+2026-12-30 12:04:35 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 12:04:35 IST webhook flush failed, pending kept
+2026-12-30 12:04:35 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
