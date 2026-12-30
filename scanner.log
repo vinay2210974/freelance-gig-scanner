@@ -1,11 +1,3 @@
-2026-12-30 10:24:35 IST webhook flush failed, pending kept
-2026-12-30 10:24:35 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 10:26:31 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798595765
-2026-12-30 10:26:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 10:26:31 IST pending: added 0, queue 22
-2026-12-30 10:26:34 IST webhook: flushing 10 (queue had 22)
-2026-12-30 10:26:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 10:26:35 IST webhook flush failed, pending kept
 2026-12-30 10:26:35 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 10:28:32 IST freelancer.in API: 22/22 queries ok, 22 unique projects since 1798595886
 2026-12-30 10:28:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2026-12-30 11:58:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 11:58:34 IST webhook flush failed, pending kept
 2026-12-30 11:58:34 IST scan done: 32 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 12:00:31 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798601405
+2026-12-30 12:00:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 12:00:32 IST fit 0.0/10 'Build Ecommerce Store for Physical Products (Chips(fruits/vegetables) and Vinegar) -- 2' matched=['website']
+2026-12-30 12:00:32 IST pending: added 0, queue 22
+2026-12-30 12:00:36 IST webhook: flushing 10 (queue had 22)
+2026-12-30 12:00:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 12:00:36 IST webhook flush failed, pending kept
+2026-12-30 12:00:36 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Ecommerce Store for Physical Produ=0.0
