@@ -1,12 +1,3 @@
-2026-12-30 18:56:59 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 18:56:59 IST webhook flush failed, pending kept
-2026-12-30 18:56:59 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 18:58:55 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798626511
-2026-12-30 18:58:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 18:58:57 IST fit 0.0/10 'Local Business Directory Website' matched=['website']
-2026-12-30 18:58:57 IST pending: added 0, queue 25
-2026-12-30 18:58:59 IST webhook: flushing 10 (queue had 25)
-2026-12-30 18:58:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 18:58:59 IST webhook flush failed, pending kept
 2026-12-30 18:58:59 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Local Business Directory Website=0.0
 2026-12-30 19:00:55 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798626631
@@ -498,3 +489,12 @@
 2026-12-30 20:22:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 20:22:56 IST webhook flush failed, pending kept
 2026-12-30 20:22:56 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 20:24:55 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798631670
+2026-12-30 20:24:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 20:24:56 IST fit 0.0/10 'Publish New White Pages Listing' matched=['website']
+2026-12-30 20:24:56 IST pending: added 0, queue 25
+2026-12-30 20:24:58 IST webhook: drop ai-automation/Agent-for-Lead-Generation-LinkedIn live bids 41 status active
+2026-12-30 20:24:58 IST webhook: flushing 10 (queue had 24)
+2026-12-30 20:24:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 20:24:58 IST webhook flush failed, pending kept
+2026-12-30 20:24:58 IST scan done: 46 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Publish New White Pages Listing=0.0
