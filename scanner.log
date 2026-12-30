@@ -1,11 +1,3 @@
-2026-12-30 20:18:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 20:18:58 IST webhook flush failed, pending kept
-2026-12-30 20:18:58 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Middle East Pharma Logistics Research=0.7
-2026-12-30 20:20:55 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798631430
-2026-12-30 20:20:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 20:20:55 IST pending: added 0, queue 25
-2026-12-30 20:20:57 IST webhook: flushing 10 (queue had 25)
-2026-12-30 20:20:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 20:20:57 IST webhook flush failed, pending kept
 2026-12-30 20:20:57 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 20:22:54 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798631550
@@ -498,3 +490,11 @@
 2026-12-30 21:45:15 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 21:45:15 IST webhook flush failed, pending kept
 2026-12-30 21:45:15 IST scan done: 43 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 21:47:13 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798636608
+2026-12-30 21:47:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 21:47:15 IST fit 0.0/10 'Sales person for GST billing app' matched=[]
+2026-12-30 21:47:15 IST pending: added 0, queue 25
+2026-12-30 21:47:17 IST webhook: flushing 10 (queue had 25)
+2026-12-30 21:47:17 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 21:47:17 IST webhook flush failed, pending kept
+2026-12-30 21:47:17 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Sales person for GST billing app=0.0
