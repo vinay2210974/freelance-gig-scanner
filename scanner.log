@@ -1,10 +1,3 @@
-2026-12-30 13:30:41 IST webhook: flushing 10 (queue had 22)
-2026-12-30 13:30:42 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 13:30:42 IST webhook flush failed, pending kept
-2026-12-30 13:30:42 IST scan done: 52 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile App Feature Quality Review=0.3, Instagram facebook Video Content Creator=1.3, Test entry in the Google sheets=0.0, PhD Solar Cell Research Support=0.0
-2026-12-30 13:32:33 IST freelancer.in API: 22/22 queries ok, 51 unique projects since 1798606927
-2026-12-30 13:32:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 13:32:34 IST fit 1.3/10 'Spain Spanish-English Code Switching Conversation Audio Collection' matched=['ai']
 2026-12-30 13:32:34 IST pending: added 0, queue 22
 2026-12-30 13:32:37 IST webhook: flushing 10 (queue had 22)
 2026-12-30 13:32:38 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-30 15:00:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 15:00:36 IST webhook flush failed, pending kept
 2026-12-30 15:00:36 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 15:02:32 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1798612326
+2026-12-30 15:02:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 15:02:32 IST pending: added 0, queue 23
+2026-12-30 15:02:35 IST webhook: flushing 10 (queue had 23)
+2026-12-30 15:02:35 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 15:02:35 IST webhook flush failed, pending kept
+2026-12-30 15:02:35 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
