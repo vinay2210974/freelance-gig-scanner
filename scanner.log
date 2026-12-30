@@ -1,11 +1,3 @@
-2026-12-30 14:42:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 14:42:36 IST webhook flush failed, pending kept
-2026-12-30 14:42:36 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 14:44:32 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798611247
-2026-12-30 14:44:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 14:44:32 IST pending: added 0, queue 24
-2026-12-30 14:44:36 IST webhook: flushing 10 (queue had 24)
-2026-12-30 14:44:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 14:44:36 IST webhook flush failed, pending kept
 2026-12-30 14:44:36 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 14:46:32 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798611367
@@ -498,3 +490,11 @@
 2026-12-30 16:10:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 16:10:57 IST webhook flush failed, pending kept
 2026-12-30 16:10:57 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 16:12:55 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798616550
+2026-12-30 16:12:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 16:12:56 IST fit 0.0/10 'Build a Trustworthy Solar Website' matched=['website']
+2026-12-30 16:12:57 IST pending: added 0, queue 24
+2026-12-30 16:12:58 IST webhook: flushing 10 (queue had 24)
+2026-12-30 16:12:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 16:12:58 IST webhook flush failed, pending kept
+2026-12-30 16:12:58 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build a Trustworthy Solar Website=0.0
