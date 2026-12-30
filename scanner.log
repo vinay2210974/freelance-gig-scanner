@@ -1,10 +1,3 @@
-2026-12-30 07:51:27 IST outside scan window (now 2026-12-30 07:51 IST), skipping
-2026-12-30 08:01:52 IST freelancer.in API: 22/22 queries ok, 80 unique projects since 1798566843
-2026-12-30 08:01:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 08:01:53 IST fit 0.0/10 'USA Android App Functionality Test' matched=[]
-2026-12-30 08:01:55 IST fit 0.0/10 'Online - marketing - branding professional needed' matched=['website']
-2026-12-30 08:01:57 IST fit 0.8/10 'Urgent Toronto downtown courier on Dec. 30' matched=[]
-2026-12-30 08:01:58 IST fit 0.0/10 'Chinese-English Interpreter in Nigeria Jan 18-21, 2027' matched=[]
 2026-12-30 08:02:00 IST fit 0.0/10 'Whiteboard Video for AfroLancers' matched=['website']
 2026-12-30 08:02:02 IST fit 0.3/10 'Iowa Contractor Dispute Amendment Review' matched=[]
 2026-12-30 08:02:03 IST fit 0.8/10 'Amazon India Listing & SEO Expert' matched=['ai']
@@ -498,3 +491,10 @@
 2026-12-30 09:31:54 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 09:31:54 IST webhook flush failed, pending kept
 2026-12-30 09:31:54 IST scan done: 24 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 09:33:52 IST freelancer.in API: 22/22 queries ok, 25 unique projects since 1798592606
+2026-12-30 09:33:52 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 09:33:52 IST pending: added 0, queue 22
+2026-12-30 09:33:55 IST webhook: flushing 10 (queue had 22)
+2026-12-30 09:33:55 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 09:33:55 IST webhook flush failed, pending kept
+2026-12-30 09:33:55 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
