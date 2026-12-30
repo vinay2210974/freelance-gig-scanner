@@ -1,10 +1,3 @@
-2026-12-30 15:46:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 15:46:35 IST webhook flush failed, pending kept
-2026-12-30 15:46:35 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 15:48:32 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798615086
-2026-12-30 15:48:32 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 15:48:32 IST pending: added 0, queue 23
-2026-12-30 15:48:35 IST webhook: flushing 10 (queue had 23)
 2026-12-30 15:48:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 15:48:36 IST webhook flush failed, pending kept
 2026-12-30 15:48:36 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +491,10 @@
 2026-12-30 17:12:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 17:12:59 IST webhook flush failed, pending kept
 2026-12-30 17:12:59 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Commission-Based IT Recruiter for GCC=3.0
+2026-12-30 17:14:55 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798620271
+2026-12-30 17:14:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 17:14:55 IST pending: added 0, queue 25
+2026-12-30 17:14:57 IST webhook: flushing 10 (queue had 25)
+2026-12-30 17:14:57 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 17:14:57 IST webhook flush failed, pending kept
+2026-12-30 17:14:57 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
