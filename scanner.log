@@ -1,11 +1,3 @@
-2026-12-30 09:25:55 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 09:25:55 IST webhook flush failed, pending kept
-2026-12-30 09:25:55 IST scan done: 23 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: MERN Admin Dashboard with Authentication=0.4
-2026-12-30 09:27:53 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798592247
-2026-12-30 09:27:53 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 09:27:53 IST pending: added 0, queue 22
-2026-12-30 09:27:56 IST webhook: flushing 10 (queue had 22)
-2026-12-30 09:27:56 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 09:27:56 IST webhook flush failed, pending kept
 2026-12-30 09:27:56 IST scan done: 23 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-30 09:29:52 IST freelancer.in API: 22/22 queries ok, 23 unique projects since 1798592366
@@ -498,3 +490,11 @@
 2026-12-30 11:00:34 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 11:00:34 IST webhook flush failed, pending kept
 2026-12-30 11:00:34 IST scan done: 27 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 11:02:31 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798597925
+2026-12-30 11:02:31 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 11:02:32 IST fit 0.0/10 'Offline Project Management Website Development' matched=['website']
+2026-12-30 11:02:32 IST pending: added 0, queue 22
+2026-12-30 11:02:36 IST webhook: flushing 10 (queue had 22)
+2026-12-30 11:02:36 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 11:02:36 IST webhook flush failed, pending kept
+2026-12-30 11:02:36 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Offline Project Management Website Devel=0.0
