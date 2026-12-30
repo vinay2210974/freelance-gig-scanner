@@ -1,11 +1,3 @@
-2026-12-30 21:12:56 IST pending: added 0, queue 25
-2026-12-30 21:12:58 IST webhook: flushing 10 (queue had 25)
-2026-12-30 21:12:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 21:12:58 IST webhook flush failed, pending kept
-2026-12-30 21:12:58 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 21:14:56 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798634671
-2026-12-30 21:14:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 21:14:56 IST pending: added 0, queue 25
 2026-12-30 21:14:57 IST webhook: flushing 10 (queue had 25)
 2026-12-30 21:14:58 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 21:14:58 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2026-12-30 22:37:16 IST webhook HTTP 401 (10 gig(s))
 2026-12-30 22:37:16 IST webhook flush failed, pending kept
 2026-12-30 22:37:16 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-30 22:39:13 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798639729
+2026-12-30 22:39:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-30 22:39:15 IST fit 1.6/10 "Post the replies we write on our brand's X account, 10 minutes a day -- 2" matched=['automation', 'ai']
+2026-12-30 22:39:15 IST pending: added 0, queue 25
+2026-12-30 22:39:18 IST webhook: flushing 10 (queue had 25)
+2026-12-30 22:39:18 IST webhook HTTP 401 (10 gig(s))
+2026-12-30 22:39:18 IST webhook flush failed, pending kept
+2026-12-30 22:39:18 IST scan done: 52 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Post the replies we write on our brand's=1.6
