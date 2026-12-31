@@ -1,10 +1,3 @@
-2026-12-31 20:36:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 20:36:50 IST fit 0.0/10 '3 Spanish Animated Reels for Brisona Water Solutions' matched=['ai']
-2026-12-31 20:36:50 IST pending: added 0, queue 26
-2026-12-31 20:36:52 IST webhook: flushing 10 (queue had 26)
-2026-12-31 20:36:52 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 20:36:52 IST webhook flush failed, pending kept
-2026-12-31 20:36:52 IST scan done: 37 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 3 Spanish Animated Reels for Brisona Wat=0.0
 2026-12-31 20:38:48 IST freelancer.in API: 22/22 queries ok, 37 unique projects since 1798718903
 2026-12-31 20:38:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-31 20:38:48 IST pending: added 0, queue 26
@@ -498,3 +491,10 @@
 2026-12-31 21:58:51 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 21:58:51 IST webhook flush failed, pending kept
 2026-12-31 21:58:51 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 22:00:48 IST freelancer.in API: 22/22 queries ok, 46 unique projects since 1798723823
+2026-12-31 22:00:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 22:00:48 IST pending: added 0, queue 28
+2026-12-31 22:00:51 IST webhook: flushing 10 (queue had 28)
+2026-12-31 22:00:51 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 22:00:51 IST webhook flush failed, pending kept
+2026-12-31 22:00:51 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
