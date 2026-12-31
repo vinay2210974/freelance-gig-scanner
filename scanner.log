@@ -1,10 +1,3 @@
-2026-12-31 08:01:42 IST fit 0.0/10 'Costa Rica Verification Assistance' matched=[]
-2026-12-31 08:01:43 IST fit 0.0/10 'Conversion-Focused Website Blog Posts' matched=['website']
-2026-12-31 08:01:45 IST fit 0.7/10 'Urgent Drafting of Subpoenas, Irs potential seizure confirmation, financial abuse...,' matched=['website']
-2026-12-31 08:01:47 IST fit 0.0/10 'Recover Gmail With Email Address' matched=[]
-2026-12-31 08:01:48 IST fit 0.0/10 'Fix Adobe Acrobat Upgrade Installation' matched=['website']
-2026-12-31 08:01:50 IST fit 1.5/10 'UE5 Custom Opaque Glass Shading Model (No AI)' matched=['ai']
-2026-12-31 08:01:52 IST fit 3.1/10 'Nursing Secondary Data Study' matched=['python', 'ai']
 2026-12-31 08:01:53 IST fit 0.0/10 'Staffing Associate Recruiters' matched=[]
 2026-12-31 08:01:55 IST fit 1.2/10 'Register Copyright for Written Work' matched=['website']
 2026-12-31 08:01:57 IST fit 0.0/10 'VialBench Research Community Outreach — New Year follow-up' matched=['website']
@@ -498,3 +491,10 @@
 2026-12-31 09:15:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 09:15:59 IST webhook flush failed, pending kept
 2026-12-31 09:15:59 IST scan done: 50 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 09:17:55 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798678050
+2026-12-31 09:17:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 09:17:55 IST pending: added 0, queue 27
+2026-12-31 09:17:58 IST webhook: flushing 10 (queue had 27)
+2026-12-31 09:17:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 09:17:58 IST webhook flush failed, pending kept
+2026-12-31 09:17:58 IST scan done: 48 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
