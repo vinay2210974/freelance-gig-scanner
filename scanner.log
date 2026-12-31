@@ -1,10 +1,3 @@
-2026-12-31 09:07:58 IST webhook: flushing 10 (queue had 27)
-2026-12-31 09:07:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 09:07:58 IST webhook flush failed, pending kept
-2026-12-31 09:07:58 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 09:09:55 IST freelancer.in API: 22/22 queries ok, 47 unique projects since 1798677570
-2026-12-31 09:09:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 09:09:55 IST pending: added 0, queue 27
 2026-12-31 09:09:57 IST webhook: flushing 10 (queue had 27)
 2026-12-31 09:09:58 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 09:09:58 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-31 10:28:01 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 10:28:01 IST webhook flush failed, pending kept
 2026-12-31 10:28:01 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Site Verification in Kobe, Japan=0.0
+2026-12-31 10:29:56 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798682371
+2026-12-31 10:29:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 10:29:56 IST pending: added 0, queue 27
+2026-12-31 10:29:58 IST webhook: flushing 10 (queue had 27)
+2026-12-31 10:29:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 10:29:58 IST webhook flush failed, pending kept
+2026-12-31 10:29:58 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
