@@ -1,13 +1,3 @@
-2026-12-31 08:17:38 IST pending: added 0, queue 27
-2026-12-31 08:17:43 IST webhook: flushing 10 (queue had 27)
-2026-12-31 08:17:43 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 08:17:43 IST webhook flush failed, pending kept
-2026-12-31 08:17:43 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 08:19:38 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798674553
-2026-12-31 08:19:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 08:19:40 IST fit 0.0/10 'On-Site Verification in Côte d’Ivoire' matched=[]
-2026-12-31 08:19:40 IST pending: added 0, queue 27
-2026-12-31 08:19:43 IST webhook: flushing 10 (queue had 27)
 2026-12-31 08:19:43 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 08:19:43 IST webhook flush failed, pending kept
 2026-12-31 08:19:43 IST scan done: 32 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: On-Site Verification in Côte d’Ivoire=0.0
@@ -498,3 +488,13 @@
 2026-12-31 09:39:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 09:39:59 IST webhook flush failed, pending kept
 2026-12-31 09:39:59 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 09:41:54 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798679491
+2026-12-31 09:41:55 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798679491
+2026-12-31 09:41:56 IST freelancer.in API: 20/22 queries ok, 48 unique projects since 1798679491
+2026-12-31 09:41:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 09:41:58 IST fit 0.0/10 'Dog Grooming Website Development' matched=['website']
+2026-12-31 09:41:58 IST pending: added 0, queue 27
+2026-12-31 09:42:00 IST webhook: flushing 10 (queue had 27)
+2026-12-31 09:42:00 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 09:42:00 IST webhook flush failed, pending kept
+2026-12-31 09:42:00 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Dog Grooming Website Development=0.0
