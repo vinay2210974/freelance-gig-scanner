@@ -1,12 +1,3 @@
-2026-12-31 11:17:59 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 11:19:56 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798685371
-2026-12-31 11:19:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 11:19:56 IST pending: added 0, queue 28
-2026-12-31 11:19:59 IST webhook: drop software-development/Build-Comprehensive-HRMS-Workflow-System live bids 41 status active
-2026-12-31 11:19:59 IST webhook: flushing 10 (queue had 27)
-2026-12-31 11:19:59 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 11:19:59 IST webhook flush failed, pending kept
-2026-12-31 11:19:59 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-31 11:21:56 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798685491
 2026-12-31 11:21:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-31 11:21:56 IST pending: added 0, queue 27
@@ -498,3 +489,12 @@
 2026-12-31 12:35:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 12:35:59 IST webhook flush failed, pending kept
 2026-12-31 12:35:59 IST scan done: 53 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 12:37:56 IST freelancer.in API: 22/22 queries ok, 55 unique projects since 1798690051
+2026-12-31 12:37:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 12:37:58 IST fit 0.0/10 'Mobile Calling CRM with Web Panel' matched=['website']
+2026-12-31 12:37:59 IST fit 0.1/10 'Healing and Renewal Web App' matched=['web app']
+2026-12-31 12:37:59 IST pending: added 0, queue 27
+2026-12-31 12:38:01 IST webhook: flushing 10 (queue had 27)
+2026-12-31 12:38:02 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 12:38:02 IST webhook flush failed, pending kept
+2026-12-31 12:38:02 IST scan done: 55 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Mobile Calling CRM with Web Panel=0.0, Healing and Renewal Web App=0.1
