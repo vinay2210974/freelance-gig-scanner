@@ -1,4 +1,3 @@
-2026-12-31 22:22:52 IST webhook: flushing 10 (queue had 28)
 2026-12-31 22:22:52 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 22:22:52 IST webhook flush failed, pending kept
 2026-12-31 22:22:52 IST scan done: 43 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Chilling Horror Story=0.0
@@ -498,3 +497,4 @@
 2027-01-01 04:12:46 IST outside scan window (now 2027-01-01 04:12 IST), skipping
 2027-01-01 04:22:47 IST outside scan window (now 2027-01-01 04:22 IST), skipping
 2027-01-01 04:32:46 IST outside scan window (now 2027-01-01 04:32 IST), skipping
+2027-01-01 04:42:46 IST outside scan window (now 2027-01-01 04:42 IST), skipping
