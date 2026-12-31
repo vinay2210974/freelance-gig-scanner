@@ -1,10 +1,3 @@
-2026-12-31 09:11:58 IST webhook: flushing 10 (queue had 27)
-2026-12-31 09:11:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 09:11:58 IST webhook flush failed, pending kept
-2026-12-31 09:11:58 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 09:13:55 IST freelancer.in API: 22/22 queries ok, 49 unique projects since 1798677810
-2026-12-31 09:13:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 09:13:57 IST fit 0.6/10 'Business Workflow Audit for RoscaApp' matched=['web app', 'website']
 2026-12-31 09:13:57 IST pending: added 0, queue 27
 2026-12-31 09:14:00 IST webhook: flushing 10 (queue had 27)
 2026-12-31 09:14:00 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-31 10:31:59 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 10:31:59 IST webhook flush failed, pending kept
 2026-12-31 10:31:59 IST scan done: 60 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 10:33:57 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1798682611
+2026-12-31 10:33:57 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 10:33:57 IST pending: added 0, queue 27
+2026-12-31 10:33:59 IST webhook: flushing 10 (queue had 27)
+2026-12-31 10:33:59 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 10:33:59 IST webhook flush failed, pending kept
+2026-12-31 10:33:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
