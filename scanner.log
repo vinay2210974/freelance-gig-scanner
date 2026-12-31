@@ -1,10 +1,3 @@
-2026-12-31 08:59:41 IST webhook flush failed, pending kept
-2026-12-31 08:59:41 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 09:01:55 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798677091
-2026-12-31 09:01:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 09:01:57 IST fit 0.0/10 'Chalimbana University , Verification' matched=[]
-2026-12-31 09:01:57 IST pending: added 0, queue 27
-2026-12-31 09:01:59 IST webhook: flushing 10 (queue had 27)
 2026-12-31 09:02:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 09:02:00 IST webhook flush failed, pending kept
 2026-12-31 09:02:00 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Chalimbana University , Verification=0.0
@@ -498,3 +491,10 @@
 2026-12-31 10:20:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 10:20:00 IST webhook flush failed, pending kept
 2026-12-31 10:20:00 IST scan done: 57 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Build Nexora SaaS Workflow Platform=0.0
+2026-12-31 10:21:56 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798681891
+2026-12-31 10:21:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 10:21:56 IST pending: added 0, queue 27
+2026-12-31 10:21:59 IST webhook: flushing 10 (queue had 27)
+2026-12-31 10:21:59 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 10:21:59 IST webhook flush failed, pending kept
+2026-12-31 10:21:59 IST scan done: 57 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
