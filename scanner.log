@@ -1,10 +1,3 @@
-2026-12-31 10:11:59 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 10:13:56 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798681411
-2026-12-31 10:13:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 10:13:57 IST fit 1.3/10 'Hand-Drawn Children’s Book Illustrations' matched=['ai']
-2026-12-31 10:13:57 IST pending: added 0, queue 27
-2026-12-31 10:14:00 IST webhook: flushing 10 (queue had 27)
-2026-12-31 10:14:00 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 10:14:00 IST webhook flush failed, pending kept
 2026-12-31 10:14:00 IST scan done: 56 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Hand-Drawn Children’s Book Illustrations=1.3
 2026-12-31 10:15:56 IST freelancer.in API: 22/22 queries ok, 56 unique projects since 1798681531
@@ -498,3 +491,10 @@
 2026-12-31 11:32:13 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 11:32:13 IST webhook flush failed, pending kept
 2026-12-31 11:32:13 IST scan done: 60 fetched, 9 page-checked, 9 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Adnan shahariar abid  - 14/01/2026 12:15=0.0, Fitness App Development=0.0, Fitness App Development -- 2=0.0, ADNAN SHAHARIAR ABID CEO2 - 09/11/2026 0=0.0, Business Employee Management App - 07/11=0.0, ADNAN SHAHARIAR ABID CEO2=0.0, ADNAN SHAHARIAR ABID CEO2 - 13/12/2026 1=0.0, Business Employee Management App - 06/11=0.0, Business Employee Management App=0.0
+2026-12-31 11:33:57 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1798686212
+2026-12-31 11:33:57 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 11:33:57 IST pending: added 0, queue 27
+2026-12-31 11:33:59 IST webhook: flushing 10 (queue had 27)
+2026-12-31 11:33:59 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 11:33:59 IST webhook flush failed, pending kept
+2026-12-31 11:33:59 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
