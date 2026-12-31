@@ -1,35 +1,3 @@
-2026-12-30 22:29:04 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:05 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:06 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:07 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:08 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:09 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:10 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:12 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639129
-2026-12-30 22:29:13 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798639129
-2026-12-30 22:29:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-30 22:29:13 IST pending: added 0, queue 25
-2026-12-30 22:29:15 IST webhook: flushing 10 (queue had 25)
-2026-12-30 22:29:15 IST webhook HTTP 401 (10 gig(s))
-2026-12-30 22:29:15 IST webhook flush failed, pending kept
-2026-12-30 22:29:15 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-30 22:30:49 IST query 'ai' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:50 IST query 'llm' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=llm&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:51 IST query 'chatbot' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatbot&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:52 IST query 'automation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=automation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:53 IST query 'agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:54 IST query 'voice' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:56 IST query 'speech' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=speech&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:57 IST query 'data' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=data&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:58 IST query 'intelligence' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=intelligence&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:30:59 IST query 'workflow' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=workflow&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:00 IST query 'python' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=python&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:01 IST query 'n8n' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=n8n&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:02 IST query 'chatgpt' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=chatgpt&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:03 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:04 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:05 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
-2026-12-30 22:31:07 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
 2026-12-30 22:31:08 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
 2026-12-30 22:31:09 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
 2026-12-30 22:31:10 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798639249
@@ -498,3 +466,35 @@
 2026-12-31 07:31:12 IST outside scan window (now 2026-12-31 07:31 IST), skipping
 2026-12-31 07:41:13 IST outside scan window (now 2026-12-31 07:41 IST), skipping
 2026-12-31 07:51:13 IST outside scan window (now 2026-12-31 07:51 IST), skipping
+2026-12-31 08:01:38 IST freelancer.in API: 22/22 queries ok, 89 unique projects since 1798653348
+2026-12-31 08:01:38 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 08:01:40 IST fit 0.0/10 'Build 30 Singapore Local Citations' matched=['website']
+2026-12-31 08:01:42 IST fit 0.0/10 'Costa Rica Verification Assistance' matched=[]
+2026-12-31 08:01:43 IST fit 0.0/10 'Conversion-Focused Website Blog Posts' matched=['website']
+2026-12-31 08:01:45 IST fit 0.7/10 'Urgent Drafting of Subpoenas, Irs potential seizure confirmation, financial abuse...,' matched=['website']
+2026-12-31 08:01:47 IST fit 0.0/10 'Recover Gmail With Email Address' matched=[]
+2026-12-31 08:01:48 IST fit 0.0/10 'Fix Adobe Acrobat Upgrade Installation' matched=['website']
+2026-12-31 08:01:50 IST fit 1.5/10 'UE5 Custom Opaque Glass Shading Model (No AI)' matched=['ai']
+2026-12-31 08:01:52 IST fit 3.1/10 'Nursing Secondary Data Study' matched=['python', 'ai']
+2026-12-31 08:01:53 IST fit 0.0/10 'Staffing Associate Recruiters' matched=[]
+2026-12-31 08:01:55 IST fit 1.2/10 'Register Copyright for Written Work' matched=['website']
+2026-12-31 08:01:57 IST fit 0.0/10 'VialBench Research Community Outreach — New Year follow-up' matched=['website']
+2026-12-31 08:01:58 IST fit 0.0/10 'Close B2B Deals for Revenue Studio -- 2' matched=['website']
+2026-12-31 08:02:00 IST fit 0.0/10 'HVAC / VRF Engineer – Full Design, Load Calculations, BOQ and Shop Drawings for Wedding Hall' matched=[]
+2026-12-31 08:02:01 IST fit 1.1/10 'SaaS Account Manager Needed' matched=['website']
+2026-12-31 08:02:03 IST fit 0.0/10 'Dedicated Administrative Support Agency Partner' matched=[]
+2026-12-31 08:02:05 IST fit 0.3/10 'UK Recruitment Research and Outreach Specialist' matched=[]
+2026-12-31 08:02:07 IST fit 1.2/10 'Graphic Designer (Branding, Packaging & E-commerce Creatives) | Full-Time | Delhi NCR' matched=['website', 'ai']
+2026-12-31 08:02:08 IST fit 5.1/10 'AI Research Writing Training -- 2' matched=['chatbot', 'ai', 'prompt engineering']
+2026-12-31 08:02:10 IST fit 0.0/10 'Boat-Building Content Capture' matched=['website']
+2026-12-31 08:02:12 IST fit 0.8/10 'Premium Tracksuit and Jacket Design Collection for Sportswear Brand' matched=['ai']
+2026-12-31 08:02:13 IST fit 0.8/10 'Kannada Bible Film Pronunciation Review' matched=[]
+2026-12-31 08:02:15 IST fit 1.7/10 'Mexican Spanish Voice Talent Required – 668 Sentence Recording Task -- 3' matched=['ai']
+2026-12-31 08:02:17 IST fit 5.3/10 'Registered Nurse to Create One AI Agent Clinical Task Package (Paid Sample)' matched=['ai agent', 'ai']
+2026-12-31 08:02:19 IST fit 6.3/10 'US Attorney to Create One AI Agent Legal Task Package (Paid Sample)' matched=['ai agent', 'automation', 'ai']
+2026-12-31 08:02:19 IST pending: added 3, queue 27
+2026-12-31 08:02:22 IST webhook: drop ai-chatbot-development/Improve-Hindi-English-Real-Estate live bids 43 status active
+2026-12-31 08:02:23 IST webhook: flushing 10 (queue had 26)
+2026-12-31 08:02:23 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 08:02:23 IST webhook flush failed, pending kept
+2026-12-31 08:02:23 IST scan done: 89 fetched, 24 page-checked, 24 passed hard filters, 3 shortlisted (>= fit_alert 5.0), scores: Build 30 Singapore Local Citations=0.0, Costa Rica Verification Assistance=0.0, Conversion-Focused Website Blog Posts=0.0, Urgent Drafting of Subpoenas, Irs potent=0.7, Recover Gmail With Email Address=0.0, Fix Adobe Acrobat Upgrade Installation=0.0, UE5 Custom Opaque Glass Shading Model (N=1.5, Nursing Secondary Data Study=3.1, Staffing Associate Recruiters=0.0, Register Copyright for Written Work=1.2, VialBench Research Community Outreach — =0.0, Close B2B Deals for Revenue Studio -- 2=0.0, HVAC / VRF Engineer – Full Design, Load =0.0, SaaS Account Manager Needed=1.1, Dedicated Administrative Support Agency =0.0, UK Recruitment Research and Outreach Spe=0.3, Graphic Designer (Branding, Packaging & =1.2, AI Research Writing Training -- 2=5.1, Boat-Building Content Capture=0.0, Premium Tracksuit and Jacket Design Coll=0.8, Kannada Bible Film Pronunciation Review=0.8, Mexican Spanish Voice Talent Required – =1.7, Registered Nurse to Create One AI Agent =5.3, US Attorney to Create One AI Agent Legal=6.3
