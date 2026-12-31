@@ -1,10 +1,3 @@
-2026-12-31 21:32:48 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798722143
-2026-12-31 21:32:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 21:32:49 IST fit 2.0/10 'ERP implementation partner: go-live through our platform (ERPNext / Odoo / NetSuite / SAP B1, India)' matched=['api', 'ai']
-2026-12-31 21:32:49 IST pending: added 0, queue 27
-2026-12-31 21:32:52 IST webhook: flushing 10 (queue had 27)
-2026-12-31 21:32:52 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 21:32:52 IST webhook flush failed, pending kept
 2026-12-31 21:32:52 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: ERP implementation partner: go-live thro=2.0
 2026-12-31 21:34:48 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798722263
 2026-12-31 21:34:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-31 22:52:51 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 22:52:51 IST webhook flush failed, pending kept
 2026-12-31 22:52:51 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 22:54:48 IST freelancer.in API: 22/22 queries ok, 44 unique projects since 1798727063
+2026-12-31 22:54:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 22:54:48 IST pending: added 0, queue 28
+2026-12-31 22:54:51 IST webhook: flushing 10 (queue had 28)
+2026-12-31 22:54:51 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 22:54:51 IST webhook flush failed, pending kept
+2026-12-31 22:54:51 IST scan done: 44 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
