@@ -1,11 +1,3 @@
-2026-12-31 08:02:05 IST fit 0.3/10 'UK Recruitment Research and Outreach Specialist' matched=[]
-2026-12-31 08:02:07 IST fit 1.2/10 'Graphic Designer (Branding, Packaging & E-commerce Creatives) | Full-Time | Delhi NCR' matched=['website', 'ai']
-2026-12-31 08:02:08 IST fit 5.1/10 'AI Research Writing Training -- 2' matched=['chatbot', 'ai', 'prompt engineering']
-2026-12-31 08:02:10 IST fit 0.0/10 'Boat-Building Content Capture' matched=['website']
-2026-12-31 08:02:12 IST fit 0.8/10 'Premium Tracksuit and Jacket Design Collection for Sportswear Brand' matched=['ai']
-2026-12-31 08:02:13 IST fit 0.8/10 'Kannada Bible Film Pronunciation Review' matched=[]
-2026-12-31 08:02:15 IST fit 1.7/10 'Mexican Spanish Voice Talent Required – 668 Sentence Recording Task -- 3' matched=['ai']
-2026-12-31 08:02:17 IST fit 5.3/10 'Registered Nurse to Create One AI Agent Clinical Task Package (Paid Sample)' matched=['ai agent', 'ai']
 2026-12-31 08:02:19 IST fit 6.3/10 'US Attorney to Create One AI Agent Legal Task Package (Paid Sample)' matched=['ai agent', 'automation', 'ai']
 2026-12-31 08:02:19 IST pending: added 3, queue 27
 2026-12-31 08:02:22 IST webhook: drop ai-chatbot-development/Improve-Hindi-English-Real-Estate live bids 43 status active
@@ -498,3 +490,11 @@
 2026-12-31 09:19:57 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 09:19:57 IST webhook flush failed, pending kept
 2026-12-31 09:19:57 IST scan done: 47 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 09:21:55 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798678290
+2026-12-31 09:21:55 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 09:21:56 IST fit 0.0/10 'Historical Equity Estimates Data Sourcing' matched=['api']
+2026-12-31 09:21:56 IST pending: added 0, queue 27
+2026-12-31 09:21:59 IST webhook: flushing 10 (queue had 27)
+2026-12-31 09:21:59 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 09:21:59 IST webhook flush failed, pending kept
+2026-12-31 09:21:59 IST scan done: 48 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Historical Equity Estimates Data Sourcin=0.0
