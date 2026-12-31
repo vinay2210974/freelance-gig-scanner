@@ -1,10 +1,3 @@
-2026-12-31 12:02:02 IST scan done: 63 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: On-Site Shopify UI/UX Developer Mumbai=0.0, Authorized Virtual Card Supplier Needed=2.0
-2026-12-31 12:03:56 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798688011
-2026-12-31 12:03:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 12:03:56 IST pending: added 0, queue 27
-2026-12-31 12:03:58 IST webhook: flushing 10 (queue had 27)
-2026-12-31 12:03:58 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 12:03:58 IST webhook flush failed, pending kept
 2026-12-31 12:03:58 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2026-12-31 12:05:56 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798688131
 2026-12-31 12:05:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +491,10 @@
 2026-12-31 13:23:58 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 13:23:58 IST webhook flush failed, pending kept
 2026-12-31 13:23:58 IST scan done: 51 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2026-12-31 13:25:56 IST freelancer.in API: 22/22 queries ok, 52 unique projects since 1798692931
+2026-12-31 13:25:56 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 13:25:56 IST pending: added 0, queue 27
+2026-12-31 13:25:58 IST webhook: flushing 10 (queue had 27)
+2026-12-31 13:25:58 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 13:25:58 IST webhook flush failed, pending kept
+2026-12-31 13:25:58 IST scan done: 52 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
