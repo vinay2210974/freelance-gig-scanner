@@ -1,10 +1,3 @@
-2026-12-31 14:52:35 IST webhook: flushing 10 (queue had 27)
-2026-12-31 14:52:35 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 14:52:35 IST webhook flush failed, pending kept
-2026-12-31 14:52:35 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 14:54:33 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798698249
-2026-12-31 14:54:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 14:54:33 IST pending: added 0, queue 27
 2026-12-31 14:54:35 IST webhook: flushing 10 (queue had 27)
 2026-12-31 14:54:35 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 14:54:35 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2026-12-31 16:12:36 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 16:12:36 IST webhook flush failed, pending kept
 2026-12-31 16:12:36 IST scan done: 69 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Delivery Executives Needed in Savanur=1.6
+2026-12-31 16:14:33 IST freelancer.in API: 22/22 queries ok, 69 unique projects since 1798703049
+2026-12-31 16:14:33 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 16:14:33 IST pending: added 0, queue 28
+2026-12-31 16:14:34 IST webhook: flushing 10 (queue had 28)
+2026-12-31 16:14:34 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 16:14:34 IST webhook flush failed, pending kept
+2026-12-31 16:14:34 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
