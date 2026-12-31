@@ -1,10 +1,3 @@
-2026-12-31 14:58:34 IST pending: added 0, queue 27
-2026-12-31 14:58:36 IST webhook: flushing 10 (queue had 27)
-2026-12-31 14:58:36 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 14:58:36 IST webhook flush failed, pending kept
-2026-12-31 14:58:36 IST scan done: 60 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 1-hour CPD course content review and sig=0.0
-2026-12-31 15:00:34 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1798698610
-2026-12-31 15:00:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-31 15:00:34 IST pending: added 0, queue 27
 2026-12-31 15:00:35 IST webhook: flushing 10 (queue had 27)
 2026-12-31 15:00:35 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2026-12-31 16:18:38 IST webhook HTTP 401 (10 gig(s))
 2026-12-31 16:18:38 IST webhook flush failed, pending kept
 2026-12-31 16:18:38 IST scan done: 68 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Part-Time Community Audio Host (Voice Ta=1.1, ಕನ್ನಡ WhatsApp ಡೆಲಿವರಿ ಜಾಹೀರಾತು=0.0
+2026-12-31 16:20:34 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1798703410
+2026-12-31 16:20:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2026-12-31 16:20:34 IST pending: added 0, queue 28
+2026-12-31 16:20:35 IST webhook: flushing 10 (queue had 28)
+2026-12-31 16:20:35 IST webhook HTTP 401 (10 gig(s))
+2026-12-31 16:20:35 IST webhook flush failed, pending kept
+2026-12-31 16:20:35 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
