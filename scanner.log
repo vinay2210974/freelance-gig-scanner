@@ -1,11 +1,3 @@
-2027-01-01 20:18:10 IST pending: added 0, queue 26
-2027-01-01 20:18:13 IST webhook: flushing 10 (queue had 26)
-2027-01-01 20:18:13 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 20:18:13 IST webhook flush failed, pending kept
-2027-01-01 20:18:13 IST scan done: 42 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 20:20:10 IST freelancer.in API: 22/22 queries ok, 42 unique projects since 1798804184
-2027-01-01 20:20:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 20:20:12 IST fit 0.2/10 'Persian Hands-On Tech Review Writers' matched=['ai']
 2027-01-01 20:20:12 IST pending: added 0, queue 26
 2027-01-01 20:20:15 IST webhook: flushing 10 (queue had 26)
 2027-01-01 20:20:15 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2027-01-01 21:38:14 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 21:38:14 IST webhook flush failed, pending kept
 2027-01-01 21:38:14 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 21:40:10 IST freelancer.in API: 22/22 queries ok, 41 unique projects since 1798808985
+2027-01-01 21:40:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 21:40:12 IST fit 0.3/10 'System Recovery Specialist – Regain Access & Secure Our Own System' matched=[]
+2027-01-01 21:40:12 IST pending: added 0, queue 26
+2027-01-01 21:40:15 IST webhook: flushing 10 (queue had 26)
+2027-01-01 21:40:15 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 21:40:15 IST webhook flush failed, pending kept
+2027-01-01 21:40:15 IST scan done: 41 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: System Recovery Specialist – Regain Acce=0.3
