@@ -1,12 +1,3 @@
-2027-01-01 13:05:29 IST freelancer.in API: 22/22 queries ok, 35 unique projects since 1798778104
-2027-01-01 13:05:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 13:05:29 IST pending: added 0, queue 28
-2027-01-01 13:05:33 IST webhook: flushing 10 (queue had 28)
-2027-01-01 13:05:33 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 13:05:33 IST webhook flush failed, pending kept
-2027-01-01 13:05:33 IST scan done: 35 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 13:07:29 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798778223
-2027-01-01 13:07:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 13:07:31 IST fit 2.1/10 'TwinCAT Test Bench Safety Automation' matched=['automation']
 2027-01-01 13:07:31 IST pending: added 0, queue 28
 2027-01-01 13:07:35 IST webhook: flushing 10 (queue had 28)
@@ -498,3 +489,12 @@
 2027-01-01 14:21:53 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 14:21:53 IST webhook flush failed, pending kept
 2027-01-01 14:21:53 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 14:23:49 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798782803
+2027-01-01 14:23:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 14:23:51 IST fit 1.1/10 'Boost F&B Sales on Instagram -- 4' matched=['automation']
+2027-01-01 14:23:52 IST fit 7.8/10 'Recruit Consulting Agency Resellers' matched=['ai agent', 'chatbot', 'ai lead gen', 'ai', 'ai integration']
+2027-01-01 14:23:52 IST pending: added 1, queue 29
+2027-01-01 14:23:56 IST webhook: flushing 10 (queue had 29)
+2027-01-01 14:23:56 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 14:23:56 IST webhook flush failed, pending kept
+2027-01-01 14:23:56 IST scan done: 32 fetched, 2 page-checked, 2 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: Boost F&B Sales on Instagram -- 4=1.1, Recruit Consulting Agency Resellers=7.8
