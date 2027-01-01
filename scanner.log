@@ -1,4 +1,3 @@
-2027-01-01 22:10:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 22:10:12 IST fit 0.0/10 'Digital Mandi Product Showcase Website' matched=['website']
 2027-01-01 22:10:12 IST pending: added 0, queue 25
 2027-01-01 22:10:16 IST webhook: flushing 10 (queue had 25)
@@ -498,3 +497,4 @@
 2027-01-02 01:12:02 IST outside scan window (now 2027-01-02 01:12 IST), skipping
 2027-01-02 01:22:03 IST outside scan window (now 2027-01-02 01:22 IST), skipping
 2027-01-02 01:32:02 IST outside scan window (now 2027-01-02 01:32 IST), skipping
+2027-01-02 01:42:02 IST outside scan window (now 2027-01-02 01:42 IST), skipping
