@@ -1,10 +1,3 @@
-2027-01-01 20:08:10 IST pending: added 0, queue 26
-2027-01-01 20:08:13 IST webhook: flushing 10 (queue had 26)
-2027-01-01 20:08:13 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 20:08:13 IST webhook flush failed, pending kept
-2027-01-01 20:08:13 IST scan done: 46 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 20:10:10 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798803584
-2027-01-01 20:10:10 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 20:10:10 IST pending: added 0, queue 26
 2027-01-01 20:10:13 IST webhook: flushing 10 (queue had 26)
 2027-01-01 20:10:13 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2027-01-01 21:28:17 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 21:28:17 IST webhook flush failed, pending kept
 2027-01-01 21:28:17 IST scan done: 39 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: SEO AEO GEO and SXO for intelisync.io=1.7, Create Premium AI Video Ads=0.0
+2027-01-01 21:30:11 IST freelancer.in API: 22/22 queries ok, 39 unique projects since 1798808385
+2027-01-01 21:30:11 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 21:30:11 IST pending: added 0, queue 26
+2027-01-01 21:30:15 IST webhook: flushing 10 (queue had 26)
+2027-01-01 21:30:15 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 21:30:15 IST webhook flush failed, pending kept
+2027-01-01 21:30:15 IST scan done: 39 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
