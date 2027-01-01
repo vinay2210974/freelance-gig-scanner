@@ -1,11 +1,3 @@
-2027-01-01 06:02:47 IST outside scan window (now 2027-01-01 06:02 IST), skipping
-2027-01-01 06:12:46 IST outside scan window (now 2027-01-01 06:12 IST), skipping
-2027-01-01 06:22:46 IST outside scan window (now 2027-01-01 06:22 IST), skipping
-2027-01-01 06:32:47 IST outside scan window (now 2027-01-01 06:32 IST), skipping
-2027-01-01 06:42:46 IST outside scan window (now 2027-01-01 06:42 IST), skipping
-2027-01-01 06:52:46 IST outside scan window (now 2027-01-01 06:52 IST), skipping
-2027-01-01 07:02:47 IST outside scan window (now 2027-01-01 07:02 IST), skipping
-2027-01-01 07:12:46 IST outside scan window (now 2027-01-01 07:12 IST), skipping
 2027-01-01 07:22:46 IST outside scan window (now 2027-01-01 07:22 IST), skipping
 2027-01-01 07:32:47 IST outside scan window (now 2027-01-01 07:32 IST), skipping
 2027-01-01 07:43:03 IST outside scan window (now 2027-01-01 07:43 IST), skipping
@@ -498,3 +490,11 @@
 2027-01-01 09:15:33 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 09:15:33 IST webhook flush failed, pending kept
 2027-01-01 09:15:33 IST scan done: 18 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 09:17:29 IST freelancer.in API: 22/22 queries ok, 19 unique projects since 1798764423
+2027-01-01 09:17:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 09:17:30 IST fit 1.5/10 'AI UGC Lifestyle Product Videos' matched=['ai']
+2027-01-01 09:17:30 IST pending: added 0, queue 28
+2027-01-01 09:17:34 IST webhook: flushing 10 (queue had 28)
+2027-01-01 09:17:35 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 09:17:35 IST webhook flush failed, pending kept
+2027-01-01 09:17:35 IST scan done: 19 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI UGC Lifestyle Product Videos=1.5
