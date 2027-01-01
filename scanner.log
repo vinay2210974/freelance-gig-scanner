@@ -1,11 +1,3 @@
-2027-01-01 07:22:46 IST outside scan window (now 2027-01-01 07:22 IST), skipping
-2027-01-01 07:32:47 IST outside scan window (now 2027-01-01 07:32 IST), skipping
-2027-01-01 07:43:03 IST outside scan window (now 2027-01-01 07:43 IST), skipping
-2027-01-01 07:53:04 IST outside scan window (now 2027-01-01 07:53 IST), skipping
-2027-01-01 08:03:30 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1798739723
-2027-01-01 08:03:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 08:03:32 IST fit 0.0/10 'Skill Learning App and Website' matched=['website']
-2027-01-01 08:03:34 IST fit 0.8/10 'Android Testers for Play Store Launch' matched=[]
 2027-01-01 08:03:35 IST fit 0.3/10 'Polish Academic and Creative Writing' matched=[]
 2027-01-01 08:03:37 IST fit 0.0/10 'Press Release Writing and Distribution' matched=['website']
 2027-01-01 08:03:39 IST fit 0.0/10 '15 Android Testers for Wirdi' matched=[]
@@ -498,3 +490,11 @@
 2027-01-01 09:17:35 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 09:17:35 IST webhook flush failed, pending kept
 2027-01-01 09:17:35 IST scan done: 19 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: AI UGC Lifestyle Product Videos=1.5
+2027-01-01 09:19:29 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1798764543
+2027-01-01 09:19:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 09:19:30 IST fit 2.1/10 'TwinCAT PLC Programming for Test Bench Automation - 31/12/2026 22:47 EST' matched=['automation']
+2027-01-01 09:19:30 IST pending: added 0, queue 28
+2027-01-01 09:19:34 IST webhook: flushing 10 (queue had 28)
+2027-01-01 09:19:34 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 09:19:34 IST webhook flush failed, pending kept
+2027-01-01 09:19:34 IST scan done: 20 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: TwinCAT PLC Programming for Test Bench A=2.1
