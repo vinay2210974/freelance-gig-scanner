@@ -1,13 +1,3 @@
-2027-01-01 08:57:21 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:22 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:23 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:24 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:25 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:26 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:27 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798763223
-2027-01-01 08:57:28 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798763223
-2027-01-01 08:57:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 08:57:28 IST pending: added 0, queue 27
 2027-01-01 08:57:32 IST webhook: flushing 10 (queue had 27)
 2027-01-01 08:57:32 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 08:57:32 IST webhook flush failed, pending kept
@@ -498,3 +488,13 @@
 2027-01-01 10:01:33 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 10:01:33 IST webhook flush failed, pending kept
 2027-01-01 10:01:33 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 10:03:29 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1798767183
+2027-01-01 10:03:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 10:03:31 IST fit 0.0/10 'Resilient Microgrid Control in Simulink' matched=[]
+2027-01-01 10:03:33 IST fit 1.7/10 'Build AI Companion App for Devices' matched=['chatbot', 'ai']
+2027-01-01 10:03:34 IST fit 0.8/10 'Complete ABDM .NET Core Integration -- 2' matched=['api integration', 'api']
+2027-01-01 10:03:34 IST pending: added 0, queue 27
+2027-01-01 10:03:38 IST webhook: flushing 10 (queue had 27)
+2027-01-01 10:03:38 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 10:03:38 IST webhook flush failed, pending kept
+2027-01-01 10:03:38 IST scan done: 21 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Resilient Microgrid Control in Simulink=0.0, Build AI Companion App for Devices=1.7, Complete ABDM .NET Core Integration -- 2=0.8
