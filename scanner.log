@@ -1,32 +1,3 @@
-2026-12-31 22:28:50 IST fit 2.8/10 'Restore a disabled WhatsApp Business number after a rejected review' matched=['api', 'whatsapp']
-2026-12-31 22:28:50 IST pending: added 0, queue 28
-2026-12-31 22:28:53 IST webhook: flushing 10 (queue had 28)
-2026-12-31 22:28:53 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 22:28:53 IST webhook flush failed, pending kept
-2026-12-31 22:28:53 IST scan done: 44 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Restore a disabled WhatsApp Business num=2.8
-2026-12-31 22:30:48 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798725623
-2026-12-31 22:30:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 22:30:50 IST fit 0.7/10 'Android Microphone Calibration Consultation' matched=[]
-2026-12-31 22:30:50 IST pending: added 0, queue 28
-2026-12-31 22:30:53 IST webhook: flushing 10 (queue had 28)
-2026-12-31 22:30:53 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 22:30:53 IST webhook flush failed, pending kept
-2026-12-31 22:30:53 IST scan done: 45 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Android Microphone Calibration Consultat=0.7
-2026-12-31 22:32:49 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798725743
-2026-12-31 22:32:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 22:32:49 IST pending: added 0, queue 28
-2026-12-31 22:32:51 IST webhook: flushing 10 (queue had 28)
-2026-12-31 22:32:51 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 22:32:51 IST webhook flush failed, pending kept
-2026-12-31 22:32:51 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 22:34:48 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798725863
-2026-12-31 22:34:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2026-12-31 22:34:48 IST pending: added 0, queue 28
-2026-12-31 22:34:51 IST webhook: flushing 10 (queue had 28)
-2026-12-31 22:34:51 IST webhook HTTP 401 (10 gig(s))
-2026-12-31 22:34:51 IST webhook flush failed, pending kept
-2026-12-31 22:34:51 IST scan done: 45 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2026-12-31 22:36:48 IST freelancer.in API: 22/22 queries ok, 45 unique projects since 1798725983
 2026-12-31 22:36:48 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2026-12-31 22:36:48 IST pending: added 0, queue 28
 2026-12-31 22:36:50 IST webhook: flushing 10 (queue had 28)
@@ -498,3 +469,32 @@
 2027-01-01 07:32:47 IST outside scan window (now 2027-01-01 07:32 IST), skipping
 2027-01-01 07:43:03 IST outside scan window (now 2027-01-01 07:43 IST), skipping
 2027-01-01 07:53:04 IST outside scan window (now 2027-01-01 07:53 IST), skipping
+2027-01-01 08:03:30 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1798739723
+2027-01-01 08:03:30 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 08:03:32 IST fit 0.0/10 'Skill Learning App and Website' matched=['website']
+2027-01-01 08:03:34 IST fit 0.8/10 'Android Testers for Play Store Launch' matched=[]
+2027-01-01 08:03:35 IST fit 0.3/10 'Polish Academic and Creative Writing' matched=[]
+2027-01-01 08:03:37 IST fit 0.0/10 'Press Release Writing and Distribution' matched=['website']
+2027-01-01 08:03:39 IST fit 0.0/10 '15 Android Testers for Wirdi' matched=[]
+2027-01-01 08:03:40 IST fit 0.0/10 'Cricket Lovers Needed to Test an Android Cricket App (14 Days)' matched=[]
+2027-01-01 08:03:43 IST fit 1.6/10 'AI Adult Influencer Content Creator' matched=['ai']
+2027-01-01 08:03:44 IST fit 0.0/10 'Realistic AI Adult Influencer Creator -- 2' matched=['ai']
+2027-01-01 08:03:46 IST fit 0.0/10 'Certify Our CMMS App' matched=[]
+2027-01-01 08:03:48 IST fit 0.0/10 'Realistic AI Adult Influencer Creator' matched=['ai']
+2027-01-01 08:03:50 IST fit 0.0/10 'Create Realistic AI Influencer Content' matched=['ai']
+2027-01-01 08:03:52 IST fit 0.3/10 'Remote BAS Integrator – Tridium Niagara 4 (Workbench, PX, JACE, BACnet/Modbus)' matched=[]
+2027-01-01 08:03:53 IST fit 0.0/10 '3D Relief Portrait from Photo' matched=['ai']
+2027-01-01 08:03:55 IST fit 1.3/10 'Design KNX Smart Home System' matched=['automation']
+2027-01-01 08:03:57 IST fit 0.0/10 'Humanize Blog Content With Authenwise' matched=['website', 'ai']
+2027-01-01 08:03:59 IST fit 0.8/10 'Verify Historical Book References' matched=['ai']
+2027-01-01 08:04:01 IST fit 0.0/10 'Grow PrintWithQR Across India' matched=['website']
+2027-01-01 08:04:03 IST fit 2.5/10 'need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON' matched=['automation']
+2027-01-01 08:04:05 IST fit 0.8/10 'Kostikkostik Project Support' matched=['website']
+2027-01-01 08:04:06 IST fit 1.1/10 'AI Cartoon Shorts for Social Media' matched=['ai']
+2027-01-01 08:04:08 IST fit 0.0/10 'Chennai Field Marketer for NEET PG App' matched=[]
+2027-01-01 08:04:08 IST pending: added 0, queue 28
+2027-01-01 08:04:12 IST webhook: drop social-media-management/Social-Media-Growth-WhatsApp-Automation live bids 47 status active
+2027-01-01 08:04:12 IST webhook: flushing 10 (queue had 27)
+2027-01-01 08:04:12 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 08:04:12 IST webhook flush failed, pending kept
+2027-01-01 08:04:12 IST scan done: 64 fetched, 21 page-checked, 21 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Skill Learning App and Website=0.0, Android Testers for Play Store Launch=0.8, Polish Academic and Creative Writing=0.3, Press Release Writing and Distribution=0.0, 15 Android Testers for Wirdi=0.0, Cricket Lovers Needed to Test an Android=0.0, AI Adult Influencer Content Creator=1.6, Realistic AI Adult Influencer Creator --=0.0, Certify Our CMMS App=0.0, Realistic AI Adult Influencer Creator=0.0, Create Realistic AI Influencer Content=0.0, Remote BAS Integrator – Tridium Niagara =0.3, 3D Relief Portrait from Photo=0.0, Design KNX Smart Home System=1.3, Humanize Blog Content With Authenwise=0.0, Verify Historical Book References=0.8, Grow PrintWithQR Across India=0.0, need communication engineer to connect t=2.5, Kostikkostik Project Support=0.8, AI Cartoon Shorts for Social Media=1.1, Chennai Field Marketer for NEET PG App=0.0
