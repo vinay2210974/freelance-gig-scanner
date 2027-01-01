@@ -1,10 +1,3 @@
-2027-01-01 17:21:53 IST webhook: flushing 10 (queue had 29)
-2027-01-01 17:21:53 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 17:21:53 IST webhook flush failed, pending kept
-2027-01-01 17:21:53 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 17:23:49 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798793604
-2027-01-01 17:23:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 17:23:51 IST fit 0.0/10 'Website Date Entry Form -- 2' matched=['website']
 2027-01-01 17:23:52 IST fit 2.7/10 'Canadian Immigration Digital Marketing Partner --' matched=['gpt', 'python', 'ai']
 2027-01-01 17:23:54 IST fit 0.0/10 'Building Materials Email Campaign' matched=[]
 2027-01-01 17:23:56 IST fit 0.0/10 'Set Up 100 Marketing Email Accounts' matched=[]
@@ -498,3 +491,10 @@
 2027-01-01 18:33:55 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 18:33:55 IST webhook flush failed, pending kept
 2027-01-01 18:33:55 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Premium Jewellery Shopify Store=0.2
+2027-01-01 18:35:49 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798797924
+2027-01-01 18:35:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 18:35:49 IST pending: added 0, queue 26
+2027-01-01 18:35:53 IST webhook: flushing 10 (queue had 26)
+2027-01-01 18:35:53 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 18:35:53 IST webhook flush failed, pending kept
+2027-01-01 18:35:53 IST scan done: 34 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
