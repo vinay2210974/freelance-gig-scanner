@@ -1,10 +1,3 @@
-2027-01-01 10:01:33 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 10:03:29 IST freelancer.in API: 22/22 queries ok, 21 unique projects since 1798767183
-2027-01-01 10:03:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 10:03:31 IST fit 0.0/10 'Resilient Microgrid Control in Simulink' matched=[]
-2027-01-01 10:03:33 IST fit 1.7/10 'Build AI Companion App for Devices' matched=['chatbot', 'ai']
-2027-01-01 10:03:34 IST fit 0.8/10 'Complete ABDM .NET Core Integration -- 2' matched=['api integration', 'api']
-2027-01-01 10:03:34 IST pending: added 0, queue 27
 2027-01-01 10:03:38 IST webhook: flushing 10 (queue had 27)
 2027-01-01 10:03:38 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 10:03:38 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2027-01-01 11:23:35 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 11:23:35 IST webhook flush failed, pending kept
 2027-01-01 11:23:35 IST scan done: 28 fetched, 1 page-checked, 1 passed hard filters, 1 shortlisted (>= fit_alert 5.0), scores: AI Short Film Production: THE SUMMER THA=7.3
+2027-01-01 11:25:29 IST freelancer.in API: 22/22 queries ok, 28 unique projects since 1798772103
+2027-01-01 11:25:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 11:25:29 IST pending: added 0, queue 28
+2027-01-01 11:25:33 IST webhook: flushing 10 (queue had 28)
+2027-01-01 11:25:33 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 11:25:33 IST webhook flush failed, pending kept
+2027-01-01 11:25:33 IST scan done: 28 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
