@@ -1,4 +1,3 @@
-2027-01-01 22:10:16 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 22:10:16 IST webhook flush failed, pending kept
 2027-01-01 22:10:16 IST scan done: 47 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Digital Mandi Product Showcase Website=0.0
 2027-01-01 22:12:10 IST freelancer.in API: 22/22 queries ok, 48 unique projects since 1798810904
@@ -498,3 +497,4 @@
 2027-01-02 01:52:02 IST outside scan window (now 2027-01-02 01:52 IST), skipping
 2027-01-02 02:02:03 IST outside scan window (now 2027-01-02 02:02 IST), skipping
 2027-01-02 02:12:02 IST outside scan window (now 2027-01-02 02:12 IST), skipping
+2027-01-02 02:22:02 IST outside scan window (now 2027-01-02 02:22 IST), skipping
