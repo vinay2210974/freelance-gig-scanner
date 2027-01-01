@@ -1,10 +1,3 @@
-2027-01-01 12:27:28 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 12:27:28 IST pending: added 0, queue 28
-2027-01-01 12:27:32 IST webhook: flushing 10 (queue had 28)
-2027-01-01 12:27:32 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 12:27:32 IST webhook flush failed, pending kept
-2027-01-01 12:27:32 IST scan done: 29 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 12:29:29 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798775944
 2027-01-01 12:29:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 12:29:30 IST fit 0.0/10 'Self-Hosted School ERP & Android App' matched=['website']
 2027-01-01 12:29:30 IST pending: added 0, queue 28
@@ -498,3 +491,10 @@
 2027-01-01 13:41:53 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 13:41:53 IST webhook flush failed, pending kept
 2027-01-01 13:41:53 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 13:43:49 IST freelancer.in API: 22/22 queries ok, 30 unique projects since 1798780404
+2027-01-01 13:43:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 13:43:49 IST pending: added 0, queue 28
+2027-01-01 13:43:53 IST webhook: flushing 10 (queue had 28)
+2027-01-01 13:43:53 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 13:43:53 IST webhook flush failed, pending kept
+2027-01-01 13:43:53 IST scan done: 30 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
