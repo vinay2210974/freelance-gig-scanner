@@ -1,11 +1,3 @@
-2027-01-01 09:19:30 IST pending: added 0, queue 28
-2027-01-01 09:19:34 IST webhook: flushing 10 (queue had 28)
-2027-01-01 09:19:34 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 09:19:34 IST webhook flush failed, pending kept
-2027-01-01 09:19:34 IST scan done: 20 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: TwinCAT PLC Programming for Test Bench A=2.1
-2027-01-01 09:21:29 IST freelancer.in API: 22/22 queries ok, 20 unique projects since 1798764664
-2027-01-01 09:21:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 09:21:29 IST pending: added 0, queue 28
 2027-01-01 09:21:32 IST webhook: drop erp/Custom-Optical-Lens-ERP-Portal live bids 41 status active
 2027-01-01 09:21:32 IST webhook: flushing 10 (queue had 27)
 2027-01-01 09:21:33 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +490,11 @@
 2027-01-01 10:39:33 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 10:39:33 IST webhook flush failed, pending kept
 2027-01-01 10:39:33 IST scan done: 25 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 10:41:29 IST freelancer.in API: 22/22 queries ok, 26 unique projects since 1798769464
+2027-01-01 10:41:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 10:41:31 IST fit 0.0/10 'Single-Family Home Site Plan' matched=[]
+2027-01-01 10:41:31 IST pending: added 0, queue 27
+2027-01-01 10:41:35 IST webhook: flushing 10 (queue had 27)
+2027-01-01 10:41:35 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 10:41:35 IST webhook flush failed, pending kept
+2027-01-01 10:41:35 IST scan done: 26 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Single-Family Home Site Plan=0.0
