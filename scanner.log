@@ -1,10 +1,3 @@
-2027-01-01 17:19:43 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798793364
-2027-01-01 17:19:44 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798793364
-2027-01-01 17:19:45 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798793364
-2027-01-01 17:19:47 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798793364
-2027-01-01 17:19:48 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798793364
-2027-01-01 17:19:49 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798793364
-2027-01-01 17:19:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 17:19:49 IST pending: added 0, queue 29
 2027-01-01 17:19:53 IST webhook: flushing 10 (queue had 29)
 2027-01-01 17:19:53 IST webhook HTTP 401 (10 gig(s))
@@ -498,3 +491,10 @@
 2027-01-01 18:23:59 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 18:23:59 IST webhook flush failed, pending kept
 2027-01-01 18:23:59 IST scan done: 33 fetched, 4 page-checked, 4 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Lagos, Nigeria:=1.7, Walking Videos Needed in Johannesburg, S=1.7, Chennai Café Shop Lead Hunters=0.0, Walking Videos Needed in Nairobi, Kenya:=1.7
+2027-01-01 18:25:49 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798797323
+2027-01-01 18:25:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 18:25:49 IST pending: added 0, queue 26
+2027-01-01 18:25:52 IST webhook: flushing 10 (queue had 26)
+2027-01-01 18:25:52 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 18:25:53 IST webhook flush failed, pending kept
+2027-01-01 18:25:53 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
