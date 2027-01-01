@@ -1,10 +1,3 @@
-2027-01-01 14:33:54 IST webhook: flushing 10 (queue had 29)
-2027-01-01 14:33:54 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 14:33:54 IST webhook flush failed, pending kept
-2027-01-01 14:33:54 IST scan done: 34 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: India Supplier Verification and Factory =1.3
-2027-01-01 14:35:49 IST freelancer.in API: 22/22 queries ok, 34 unique projects since 1798783524
-2027-01-01 14:35:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 14:35:49 IST pending: added 0, queue 29
 2027-01-01 14:35:53 IST webhook: flushing 10 (queue had 29)
 2027-01-01 14:35:54 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 14:35:54 IST webhook flush failed, pending kept
@@ -498,3 +491,10 @@
 2027-01-01 15:49:53 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 15:49:53 IST webhook flush failed, pending kept
 2027-01-01 15:49:53 IST scan done: 33 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 15:51:49 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1798788083
+2027-01-01 15:51:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 15:51:49 IST pending: added 0, queue 29
+2027-01-01 15:51:53 IST webhook: flushing 10 (queue had 29)
+2027-01-01 15:51:53 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 15:51:53 IST webhook flush failed, pending kept
+2027-01-01 15:51:53 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
