@@ -1,11 +1,3 @@
-2027-01-01 12:35:33 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-01 12:37:29 IST freelancer.in API: 22/22 queries ok, 31 unique projects since 1798776423
-2027-01-01 12:37:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-01 12:37:29 IST pending: added 0, queue 28
-2027-01-01 12:37:33 IST webhook: flushing 10 (queue had 28)
-2027-01-01 12:37:33 IST webhook HTTP 401 (10 gig(s))
-2027-01-01 12:37:33 IST webhook flush failed, pending kept
-2027-01-01 12:37:33 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-01 12:39:29 IST freelancer.in API: 22/22 queries ok, 32 unique projects since 1798776543
 2027-01-01 12:39:29 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 12:39:31 IST fit 0.0/10 'Android Testers for 14-Day Play Test' matched=['automation']
@@ -498,3 +490,11 @@
 2027-01-01 13:51:53 IST webhook HTTP 401 (10 gig(s))
 2027-01-01 13:51:53 IST webhook flush failed, pending kept
 2027-01-01 13:51:53 IST scan done: 31 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-01 13:53:49 IST freelancer.in API: 22/22 queries ok, 33 unique projects since 1798781003
+2027-01-01 13:53:49 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-01 13:53:50 IST fit 3.9/10 'B2B Leads for AI KYC Platform' matched=['ai lead gen', 'api integration', 'api', 'ai']
+2027-01-01 13:53:50 IST pending: added 0, queue 28
+2027-01-01 13:53:54 IST webhook: flushing 10 (queue had 28)
+2027-01-01 13:53:54 IST webhook HTTP 401 (10 gig(s))
+2027-01-01 13:53:54 IST webhook flush failed, pending kept
+2027-01-01 13:53:54 IST scan done: 33 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Leads for AI KYC Platform=3.9
