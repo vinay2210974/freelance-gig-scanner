@@ -1,10 +1,3 @@
-2027-01-02 16:11:24 IST query 'api' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=api&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:25 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:26 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:28 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:29 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:30 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
-2027-01-02 16:11:31 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
 2027-01-02 16:11:32 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
 2027-01-02 16:11:33 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798875670
 2027-01-02 16:11:34 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798875670
@@ -498,3 +491,10 @@
 2027-01-02 17:31:41 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 17:31:41 IST webhook flush failed, pending kept
 2027-01-02 17:31:41 IST scan done: 68 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Abeokuta, Niger=1.7, Global AI Selfie Verification Testers Ne=1.1
+2027-01-02 17:33:35 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1798880591
+2027-01-02 17:33:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 17:33:35 IST pending: added 0, queue 25
+2027-01-02 17:33:38 IST webhook: flushing 10 (queue had 25)
+2027-01-02 17:33:38 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 17:33:38 IST webhook flush failed, pending kept
+2027-01-02 17:33:38 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
