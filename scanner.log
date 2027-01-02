@@ -1,12 +1,3 @@
-2027-01-02 03:22:03 IST outside scan window (now 2027-01-02 03:22 IST), skipping
-2027-01-02 03:32:02 IST outside scan window (now 2027-01-02 03:32 IST), skipping
-2027-01-02 03:42:03 IST outside scan window (now 2027-01-02 03:42 IST), skipping
-2027-01-02 03:52:02 IST outside scan window (now 2027-01-02 03:52 IST), skipping
-2027-01-02 04:02:02 IST outside scan window (now 2027-01-02 04:02 IST), skipping
-2027-01-02 04:12:03 IST outside scan window (now 2027-01-02 04:12 IST), skipping
-2027-01-02 04:22:02 IST outside scan window (now 2027-01-02 04:22 IST), skipping
-2027-01-02 04:32:02 IST outside scan window (now 2027-01-02 04:32 IST), skipping
-2027-01-02 04:42:02 IST outside scan window (now 2027-01-02 04:42 IST), skipping
 2027-01-02 04:52:02 IST outside scan window (now 2027-01-02 04:52 IST), skipping
 2027-01-02 05:02:02 IST outside scan window (now 2027-01-02 05:02 IST), skipping
 2027-01-02 05:12:02 IST outside scan window (now 2027-01-02 05:12 IST), skipping
@@ -498,3 +489,12 @@
 2027-01-02 09:01:16 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 09:01:16 IST webhook flush failed, pending kept
 2027-01-02 09:01:16 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 09:03:12 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798849966
+2027-01-02 09:03:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 09:03:13 IST fit 1.7/10 'Walking Videos Needed in Jakarta, Indonesia: iPhone 11+ or Samsung S21+ -- 3' matched=['ai']
+2027-01-02 09:03:14 IST pending: added 0, queue 26
+2027-01-02 09:03:17 IST webhook: drop api-integration/Build-Automotive-Parts-Marketplace live bids 44 status active
+2027-01-02 09:03:17 IST webhook: flushing 10 (queue had 25)
+2027-01-02 09:03:18 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 09:03:18 IST webhook flush failed, pending kept
+2027-01-02 09:03:18 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Jakarta, Indone=1.7
