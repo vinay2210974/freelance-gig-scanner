@@ -1,10 +1,3 @@
-2027-01-02 08:03:56 IST fit 1.7/10 'Walking Videos Needed in Port Harcourt, Nigeria: iPhone 11+ or Samsung S21+ -- 3' matched=['ai']
-2027-01-02 08:03:58 IST fit 1.6/10 'Slovenian AI Audio Recording Contributors' matched=['ai']
-2027-01-02 08:04:00 IST fit 1.7/10 'Walking Videos Needed in Banja Luka, Bosnia and Herzegovina: iPhone 11+ or Samsung S21+' matched=['ai']
-2027-01-02 08:04:01 IST fit 1.7/10 'Walking Videos Needed in Bălți, Moldova: iPhone 11+ or Samsung S21+' matched=['ai']
-2027-01-02 08:04:03 IST fit 1.7/10 'Walking Videos Needed in Enugu, Nigeria: iPhone 11+ or Samsung S21+ -- 2' matched=['ai']
-2027-01-02 08:04:04 IST fit 0.0/10 'BIM-to-4D Villa Construction Visualization' matched=[]
-2027-01-02 08:04:06 IST fit 1.7/10 'Walking Videos Needed in Tirana, Albania: iPhone 11+ or Samsung S21+' matched=['ai']
 2027-01-02 08:04:07 IST fit 1.7/10 'Walking Videos Needed in Sarajevo, Bosnia and Herzegovina: iPhone 11+ or Samsung S21+' matched=['ai']
 2027-01-02 08:04:09 IST fit 0.0/10 'Luxury Watch Reels Creator' matched=[]
 2027-01-02 08:04:10 IST fit 1.5/10 'Performance Marketer for AI English Learning App — Paid Subscribers, Not Installs' matched=['ai']
@@ -498,3 +491,10 @@
 2027-01-02 09:17:16 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 09:17:16 IST webhook flush failed, pending kept
 2027-01-02 09:17:16 IST scan done: 64 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 09:19:13 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1798850927
+2027-01-02 09:19:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 09:19:13 IST pending: added 0, queue 25
+2027-01-02 09:19:16 IST webhook: flushing 10 (queue had 25)
+2027-01-02 09:19:17 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 09:19:17 IST webhook flush failed, pending kept
+2027-01-02 09:19:17 IST scan done: 62 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
