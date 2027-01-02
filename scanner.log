@@ -1,12 +1,3 @@
-2027-01-02 19:06:23 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 19:06:23 IST webhook flush failed, pending kept
-2027-01-02 19:06:23 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 19:08:19 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1798886273
-2027-01-02 19:08:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 19:08:19 IST pending: added 0, queue 26
-2027-01-02 19:08:23 IST webhook: flushing 10 (queue had 26)
-2027-01-02 19:08:23 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 19:08:23 IST webhook flush failed, pending kept
 2027-01-02 19:08:23 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-02 19:10:21 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1798886393
 2027-01-02 19:10:21 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +489,12 @@
 2027-01-02 20:28:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 20:28:23 IST webhook flush failed, pending kept
 2027-01-02 20:28:23 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 20:30:20 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1798891194
+2027-01-02 20:30:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 20:30:22 IST fit 1.7/10 'Walking Videos Needed in Ungheni, Moldova: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 20:30:23 IST fit 0.5/10 'UI/UX Designer for Real Estate and Sports' matched=['dashboard', 'website']
+2027-01-02 20:30:23 IST pending: added 0, queue 26
+2027-01-02 20:30:27 IST webhook: flushing 10 (queue had 26)
+2027-01-02 20:30:27 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 20:30:27 IST webhook flush failed, pending kept
+2027-01-02 20:30:27 IST scan done: 71 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Ungheni, Moldov=1.7, UI/UX Designer for Real Estate and Sport=0.5
