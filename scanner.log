@@ -1,11 +1,3 @@
-2027-01-02 15:25:36 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 15:25:36 IST webhook flush failed, pending kept
-2027-01-02 15:25:36 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 15:27:34 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798873030
-2027-01-02 15:27:34 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 15:27:34 IST pending: added 0, queue 25
-2027-01-02 15:27:36 IST webhook: flushing 10 (queue had 25)
-2027-01-02 15:27:37 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 15:27:37 IST webhook flush failed, pending kept
 2027-01-02 15:27:37 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-02 15:29:34 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798873149
@@ -498,3 +490,11 @@
 2027-01-02 16:49:37 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 16:49:37 IST webhook flush failed, pending kept
 2027-01-02 16:49:37 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 16:51:35 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798878071
+2027-01-02 16:51:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 16:51:37 IST fit 2.1/10 'Meta Ads Manager & AI Poster Creation' matched=['automation', 'ai']
+2027-01-02 16:51:37 IST pending: added 0, queue 25
+2027-01-02 16:51:39 IST webhook: flushing 10 (queue had 25)
+2027-01-02 16:51:39 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 16:51:39 IST webhook flush failed, pending kept
+2027-01-02 16:51:39 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Meta Ads Manager & AI Poster Creation=2.1
