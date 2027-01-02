@@ -1,11 +1,3 @@
-2027-01-02 17:33:38 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 17:33:38 IST webhook flush failed, pending kept
-2027-01-02 17:33:38 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 17:35:35 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1798880710
-2027-01-02 17:35:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 17:35:35 IST pending: added 0, queue 25
-2027-01-02 17:35:37 IST webhook: flushing 10 (queue had 25)
-2027-01-02 17:35:38 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 17:35:38 IST webhook flush failed, pending kept
 2027-01-02 17:35:38 IST scan done: 66 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-02 17:37:35 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1798880830
@@ -498,3 +490,11 @@
 2027-01-02 18:54:27 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 18:54:27 IST webhook flush failed, pending kept
 2027-01-02 18:54:27 IST scan done: 63 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Restaurant SaaS Lead Generation=0.7, Walking Videos Needed in Owerri, Nigeria=1.7, Short Vertical Video Production=0.0
+2027-01-02 18:56:20 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798885554
+2027-01-02 18:56:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 18:56:21 IST fit 0.0/10 'Luxury PDF Product Catalog Design' matched=[]
+2027-01-02 18:56:21 IST pending: added 0, queue 26
+2027-01-02 18:56:25 IST webhook: flushing 10 (queue had 26)
+2027-01-02 18:56:25 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 18:56:25 IST webhook flush failed, pending kept
+2027-01-02 18:56:25 IST scan done: 63 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Luxury PDF Product Catalog Design=0.0
