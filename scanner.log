@@ -1,13 +1,3 @@
-2027-01-02 17:31:38 IST fit 1.1/10 'Global AI Selfie Verification Testers Needed' matched=['ai']
-2027-01-02 17:31:38 IST pending: added 0, queue 25
-2027-01-02 17:31:40 IST webhook: flushing 10 (queue had 25)
-2027-01-02 17:31:41 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 17:31:41 IST webhook flush failed, pending kept
-2027-01-02 17:31:41 IST scan done: 68 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Abeokuta, Niger=1.7, Global AI Selfie Verification Testers Ne=1.1
-2027-01-02 17:33:35 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1798880591
-2027-01-02 17:33:35 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 17:33:35 IST pending: added 0, queue 25
-2027-01-02 17:33:38 IST webhook: flushing 10 (queue had 25)
 2027-01-02 17:33:38 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 17:33:38 IST webhook flush failed, pending kept
 2027-01-02 17:33:38 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +488,13 @@
 2027-01-02 18:52:22 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 18:52:22 IST webhook flush failed, pending kept
 2027-01-02 18:52:22 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 18:54:19 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798885433
+2027-01-02 18:54:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 18:54:20 IST fit 0.7/10 'B2B Restaurant SaaS Lead Generation' matched=['website']
+2027-01-02 18:54:22 IST fit 1.7/10 'Walking Videos Needed in Owerri, Nigeria: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 18:54:24 IST fit 0.0/10 'Short Vertical Video Production' matched=[]
+2027-01-02 18:54:24 IST pending: added 0, queue 26
+2027-01-02 18:54:27 IST webhook: flushing 10 (queue had 26)
+2027-01-02 18:54:27 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 18:54:27 IST webhook flush failed, pending kept
+2027-01-02 18:54:27 IST scan done: 63 fetched, 3 page-checked, 3 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: B2B Restaurant SaaS Lead Generation=0.7, Walking Videos Needed in Owerri, Nigeria=1.7, Short Vertical Video Production=0.0
