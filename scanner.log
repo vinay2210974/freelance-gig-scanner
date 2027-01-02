@@ -1,11 +1,3 @@
-2027-01-02 19:54:26 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 19:54:26 IST webhook flush failed, pending kept
-2027-01-02 19:54:26 IST scan done: 64 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Cirebon, Indone=1.7, Hindi + English phone sales caller, part=0.0
-2027-01-02 19:56:19 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1798889153
-2027-01-02 19:56:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 19:56:21 IST fit 1.2/10 'Looking for a Business Partner / Co-Founder to Build Something Together' matched=['ai']
-2027-01-02 19:56:21 IST pending: added 0, queue 26
-2027-01-02 19:56:24 IST webhook: flushing 10 (queue had 26)
 2027-01-02 19:56:25 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 19:56:25 IST webhook flush failed, pending kept
 2027-01-02 19:56:25 IST scan done: 66 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Looking for a Business Partner / Co-Foun=1.2
@@ -498,3 +490,11 @@
 2027-01-02 21:14:24 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 21:14:24 IST webhook flush failed, pending kept
 2027-01-02 21:14:24 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 21:16:20 IST freelancer.in API: 22/22 queries ok, 66 unique projects since 1798893954
+2027-01-02 21:16:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 21:16:21 IST fit 1.7/10 'Walking Videos Needed in Bihać, Bosnia and Herzegovina: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 21:16:21 IST pending: added 0, queue 26
+2027-01-02 21:16:25 IST webhook: flushing 10 (queue had 26)
+2027-01-02 21:16:25 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 21:16:25 IST webhook flush failed, pending kept
+2027-01-02 21:16:25 IST scan done: 66 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Bihać, Bosnia a=1.7
