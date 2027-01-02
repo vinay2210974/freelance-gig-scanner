@@ -1,12 +1,3 @@
-2027-01-02 09:55:05 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:06 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:07 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:08 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:10 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:11 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798853087
-2027-01-02 09:55:12 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798853087
-2027-01-02 09:55:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 09:55:12 IST pending: added 0, queue 25
 2027-01-02 09:55:15 IST webhook: flushing 10 (queue had 25)
 2027-01-02 09:55:15 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 09:55:15 IST webhook flush failed, pending kept
@@ -498,3 +489,12 @@
 2027-01-02 11:01:15 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 11:01:15 IST webhook flush failed, pending kept
 2027-01-02 11:01:15 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 11:03:13 IST freelancer.in API: 22/22 queries ok, 61 unique projects since 1798857167
+2027-01-02 11:03:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 11:03:14 IST fit 1.7/10 'Walking Videos Needed in Depok, Indonesia: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 11:03:16 IST fit 0.0/10 'Match CCTV Records to Spreadsheet' matched=[]
+2027-01-02 11:03:16 IST pending: added 0, queue 24
+2027-01-02 11:03:19 IST webhook: flushing 10 (queue had 24)
+2027-01-02 11:03:19 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 11:03:19 IST webhook flush failed, pending kept
+2027-01-02 11:03:19 IST scan done: 61 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Depok, Indonesi=1.7, Match CCTV Records to Spreadsheet=0.0
