@@ -1,11 +1,3 @@
-2027-01-02 21:08:25 IST webhook: flushing 10 (queue had 26)
-2027-01-02 21:08:25 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 21:08:25 IST webhook flush failed, pending kept
-2027-01-02 21:08:25 IST scan done: 70 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Data-Focused PowerPoint Layout Redesign=0.0
-2027-01-02 21:10:19 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1798893593
-2027-01-02 21:10:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 21:10:22 IST fit 0.0/10 'Client Acquisition Partner for Creative Services' matched=['ai']
-2027-01-02 21:10:22 IST pending: added 0, queue 26
 2027-01-02 21:10:26 IST webhook: flushing 10 (queue had 26)
 2027-01-02 21:10:26 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 21:10:26 IST webhook flush failed, pending kept
@@ -498,3 +490,11 @@
 2027-01-02 22:28:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 22:28:23 IST webhook flush failed, pending kept
 2027-01-02 22:28:23 IST scan done: 72 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 22:30:20 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1798898393
+2027-01-02 22:30:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 22:30:21 IST fit 1.7/10 'Walking Videos Needed in East London, South Africa: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 22:30:21 IST pending: added 0, queue 26
+2027-01-02 22:30:25 IST webhook: flushing 10 (queue had 26)
+2027-01-02 22:30:25 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 22:30:25 IST webhook flush failed, pending kept
+2027-01-02 22:30:25 IST scan done: 72 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in East London, So=1.7
