@@ -1,10 +1,3 @@
-2027-01-02 10:17:18 IST webhook flush failed, pending kept
-2027-01-02 10:17:18 IST scan done: 61 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Restore Expired Website and Google Prese=0.0
-2027-01-02 10:19:12 IST freelancer.in API: 22/22 queries ok, 58 unique projects since 1798854526
-2027-01-02 10:19:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 10:19:12 IST pending: added 0, queue 24
-2027-01-02 10:19:16 IST webhook: flushing 10 (queue had 24)
-2027-01-02 10:19:16 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 10:19:16 IST webhook flush failed, pending kept
 2027-01-02 10:19:16 IST scan done: 58 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-02 10:21:12 IST freelancer.in API: 22/22 queries ok, 57 unique projects since 1798854646
@@ -498,3 +491,10 @@
 2027-01-02 11:43:16 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 11:43:16 IST webhook flush failed, pending kept
 2027-01-02 11:43:16 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 11:45:12 IST freelancer.in API: 22/22 queries ok, 63 unique projects since 1798859686
+2027-01-02 11:45:12 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 11:45:12 IST pending: added 0, queue 24
+2027-01-02 11:45:16 IST webhook: flushing 10 (queue had 24)
+2027-01-02 11:45:16 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 11:45:16 IST webhook flush failed, pending kept
+2027-01-02 11:45:16 IST scan done: 63 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
