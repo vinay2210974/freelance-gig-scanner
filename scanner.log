@@ -1,10 +1,3 @@
-2027-01-02 21:04:23 IST webhook flush failed, pending kept
-2027-01-02 21:04:23 IST scan done: 67 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 21:06:19 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1798893353
-2027-01-02 21:06:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 21:06:21 IST fit 0.0/10 'Neuropsychological Data Analysis Expert Needed' matched=[]
-2027-01-02 21:06:21 IST pending: added 0, queue 26
-2027-01-02 21:06:24 IST webhook: flushing 10 (queue had 26)
 2027-01-02 21:06:25 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 21:06:25 IST webhook flush failed, pending kept
 2027-01-02 21:06:25 IST scan done: 68 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Neuropsychological Data Analysis Expert =0.0
@@ -498,3 +491,10 @@
 2027-01-02 22:24:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 22:24:23 IST webhook flush failed, pending kept
 2027-01-02 22:24:23 IST scan done: 71 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 22:26:19 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1798898153
+2027-01-02 22:26:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 22:26:19 IST pending: added 0, queue 26
+2027-01-02 22:26:23 IST webhook: flushing 10 (queue had 26)
+2027-01-02 22:26:24 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 22:26:24 IST webhook flush failed, pending kept
+2027-01-02 22:26:24 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
