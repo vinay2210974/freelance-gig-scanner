@@ -1,11 +1,3 @@
-2027-01-02 20:54:33 IST webhook flush failed, pending kept
-2027-01-02 20:54:33 IST scan done: 75 fetched, 6 page-checked, 6 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: 14 adult Android phone testers for a 14-=0.7, Nano Health IoT AI Monitoring=4.2, Legal Notice for Instagram Account=0.0, Kanban Board - Project Manager=0.4, Walking Videos Needed in Cape Town, Sout=1.7, Recycling Pickup Rewards App=0.0
-2027-01-02 20:56:20 IST freelancer.in API: 22/22 queries ok, 73 unique projects since 1798892754
-2027-01-02 20:56:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 20:56:20 IST pending: added 0, queue 26
-2027-01-02 20:56:23 IST webhook: flushing 10 (queue had 26)
-2027-01-02 20:56:24 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 20:56:24 IST webhook flush failed, pending kept
 2027-01-02 20:56:24 IST scan done: 73 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
 2027-01-02 20:58:20 IST freelancer.in API: 22/22 queries ok, 72 unique projects since 1798892874
 2027-01-02 20:58:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
@@ -498,3 +490,11 @@
 2027-01-02 22:14:25 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 22:14:25 IST webhook flush failed, pending kept
 2027-01-02 22:14:25 IST scan done: 72 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Orhei, Moldova:=1.7
+2027-01-02 22:16:20 IST freelancer.in API: 22/22 queries ok, 71 unique projects since 1798897554
+2027-01-02 22:16:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 22:16:22 IST fit 1.0/10 'Fitness & Gym Management System' matched=['api']
+2027-01-02 22:16:22 IST pending: added 0, queue 26
+2027-01-02 22:16:25 IST webhook: flushing 10 (queue had 26)
+2027-01-02 22:16:26 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 22:16:26 IST webhook flush failed, pending kept
+2027-01-02 22:16:26 IST scan done: 71 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Fitness & Gym Management System=1.0
