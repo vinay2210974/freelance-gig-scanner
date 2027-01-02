@@ -1,10 +1,3 @@
-2027-01-02 19:52:22 IST scan done: 0 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 19:54:19 IST freelancer.in API: 22/22 queries ok, 64 unique projects since 1798889033
-2027-01-02 19:54:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 19:54:21 IST fit 1.7/10 'Walking Videos Needed in Cirebon, Indonesia: iPhone 11+ or Samsung S21+' matched=['ai']
-2027-01-02 19:54:22 IST fit 0.0/10 'Hindi + English phone sales caller, part-time from home, ₹9,000 per sale' matched=[]
-2027-01-02 19:54:22 IST pending: added 0, queue 26
-2027-01-02 19:54:26 IST webhook: flushing 10 (queue had 26)
 2027-01-02 19:54:26 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 19:54:26 IST webhook flush failed, pending kept
 2027-01-02 19:54:26 IST scan done: 64 fetched, 2 page-checked, 2 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Cirebon, Indone=1.7, Hindi + English phone sales caller, part=0.0
@@ -498,3 +491,10 @@
 2027-01-02 21:12:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 21:12:23 IST webhook flush failed, pending kept
 2027-01-02 21:12:23 IST scan done: 69 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 21:14:20 IST freelancer.in API: 22/22 queries ok, 68 unique projects since 1798893834
+2027-01-02 21:14:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 21:14:20 IST pending: added 0, queue 26
+2027-01-02 21:14:23 IST webhook: flushing 10 (queue had 26)
+2027-01-02 21:14:24 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 21:14:24 IST webhook flush failed, pending kept
+2027-01-02 21:14:24 IST scan done: 68 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
