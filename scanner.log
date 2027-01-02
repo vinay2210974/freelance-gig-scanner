@@ -1,11 +1,3 @@
-2027-01-02 20:06:23 IST webhook: flushing 10 (queue had 26)
-2027-01-02 20:06:23 IST webhook HTTP 401 (10 gig(s))
-2027-01-02 20:06:23 IST webhook flush failed, pending kept
-2027-01-02 20:06:23 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
-2027-01-02 20:08:19 IST freelancer.in API: 22/22 queries ok, 65 unique projects since 1798889873
-2027-01-02 20:08:19 IST whatsapp direct alerts: off (WA_DIRECT=0)
-2027-01-02 20:08:19 IST pending: added 0, queue 26
-2027-01-02 20:08:22 IST webhook: flushing 10 (queue had 26)
 2027-01-02 20:08:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 20:08:23 IST webhook flush failed, pending kept
 2027-01-02 20:08:23 IST scan done: 65 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
@@ -498,3 +490,11 @@
 2027-01-02 21:26:23 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 21:26:23 IST webhook flush failed, pending kept
 2027-01-02 21:26:23 IST scan done: 61 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 21:28:20 IST freelancer.in API: 22/22 queries ok, 62 unique projects since 1798894674
+2027-01-02 21:28:20 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 21:28:21 IST fit 1.6/10 'Modern Interior Design Article Series -- 7' matched=['website', 'ai']
+2027-01-02 21:28:21 IST pending: added 0, queue 26
+2027-01-02 21:28:25 IST webhook: flushing 10 (queue had 26)
+2027-01-02 21:28:25 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 21:28:25 IST webhook flush failed, pending kept
+2027-01-02 21:28:25 IST scan done: 62 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Modern Interior Design Article Series --=1.6
