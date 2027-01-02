@@ -1,11 +1,3 @@
-2027-01-01 22:52:00 IST query 'whatsapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=whatsapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:01 IST query 'email' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=email&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:02 IST query 'website' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=website&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:03 IST query 'webapp' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=webapp&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:04 IST query 'app' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=app&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:06 IST query 'lead generation' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=lead+generation&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:07 IST query 'ai calling' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=ai+calling&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
-2027-01-01 22:52:08 IST query 'voice agent' failed: 429 Client Error: Unknown Error for url: https://www.freelancer.in/api/projects/0.1/projects/active/?query=voice+agent&sort_field=time_submitted&limit=50&full_description=true&job_details=true&from_time=1798813304
 2027-01-01 22:52:09 IST freelancer.in API: 0/22 queries ok, 0 unique projects since 1798813304
 2027-01-01 22:52:09 IST whatsapp direct alerts: off (WA_DIRECT=0)
 2027-01-01 22:52:09 IST pending: added 0, queue 25
@@ -498,3 +490,11 @@
 2027-01-02 08:35:17 IST webhook HTTP 401 (10 gig(s))
 2027-01-02 08:35:17 IST webhook flush failed, pending kept
 2027-01-02 08:35:17 IST scan done: 59 fetched, 0 page-checked, 0 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: none
+2027-01-02 08:37:13 IST freelancer.in API: 22/22 queries ok, 59 unique projects since 1798848406
+2027-01-02 08:37:13 IST whatsapp direct alerts: off (WA_DIRECT=0)
+2027-01-02 08:37:14 IST fit 1.7/10 'Walking Videos Needed in Hue, Vietnam: iPhone 11+ or Samsung S21+' matched=['ai']
+2027-01-02 08:37:14 IST pending: added 0, queue 26
+2027-01-02 08:37:20 IST webhook: flushing 10 (queue had 26)
+2027-01-02 08:37:21 IST webhook HTTP 401 (10 gig(s))
+2027-01-02 08:37:21 IST webhook flush failed, pending kept
+2027-01-02 08:37:21 IST scan done: 59 fetched, 1 page-checked, 1 passed hard filters, 0 shortlisted (>= fit_alert 5.0), scores: Walking Videos Needed in Hue, Vietnam: i=1.7
